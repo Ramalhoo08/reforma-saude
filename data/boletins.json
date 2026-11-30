@@ -66,6 +66,27 @@
       "url": "https://brasilemfolhas.com.br/2026/11/bernard-appy-defende-adiamento-da-reforma-tributaria/"
      }
     ]
+   },
+   {
+    "titulo": "Serpro vai investir R$ 3 bilhões em dois data centers (Brasília e São Paulo) até 2028 para processar os dados da reforma tributária",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-11-29",
+    "oQueMudou": "Segundo entrevista do presidente do Serpro à Folha de S.Paulo, reproduzida por Gazeta do Povo e Tribuna PR, a empresa vai construir dois data centers com recursos próprios, prontos até 2028, para dar conta de cerca de 110 bilhões de transações por ano da reforma. Ainda sem ato oficial.",
+    "impacto": "Mostra o porte do volume de notas e apurações que o sistema vai processar em 2027. Não muda obrigação de nenhuma empresa agora; clientes médicos não têm efeito direto.",
+    "acao": "Nenhuma ação imediata. Acompanhar a estabilidade dos sistemas (NFS-e, apuração assistida) nos testes de dezembro e janeiro.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/governo-preve-gastar-3-bilhoes-data-centers-reforma-tributaria/"
+     },
+     {
+      "nome": "Tribuna PR",
+      "url": "https://www.tribunapr.com.br/noticias/economia/serpro-investira-r-3-bilhoes-em-data-centers-ate-2028/"
+     }
+    ]
    }
   ],
   "agenda": [
