@@ -473,7 +473,8 @@
    "24/11: na audiência da CFT da Câmara, segundo ND Mais e Congresso em Foco, indústria, comércio e agro contestaram os 11,3%; o secretário do TCU disse que o tribunal não escolheu o percentual nem recomendou necessariamente que o Senado o adote. Ainda sem ato oficial.",
    "Em 24/11, segundo a imprensa, frentes parlamentares levaram ao Senado três notas técnicas com alíquota entre 8,6% e 10,5% (diferença no hiato de conformidade: TCU usa 15,9%); Braga pediu à consultoria simulações com 12,5%, 11% e 10%. Ainda sem ato oficial.",
    "Em 25/11, segundo o Jornal de Brasília e a Folha, CNA, CNC e CNT pediram ao STF o adiamento da cobrança efetiva da CBS e do IBS de janeiro de 2027, alegando prazo insuficiente (antecedência de 90 dias). Sem decisão do STF e sem ato oficial; a Receita mantém janeiro de 2027.",
-   "26/11: a IFI (órgão do Senado) entregou a Braga nota técnica: sem as exceções da lei a CBS seria de 7,0% (as exceções somam 4,3 pontos, 1,9 dos alimentos); com a regra atual de exclusão do ICMS da base na média 2012-2021, 10,78% (10,55% a 11,12%). A IFI diz que são cenários, não proposta. Também em 26/11, Braga defendeu medir o hiato de conformidade a cada trimestre e falou em concluir o texto até 9/12 (fontes variam), e as frentes parlamentares defenderam na Fazenda CBS abaixo de 11,3% (Senado Notícias, DGABC, O Antagonista). Sem ato oficial."
+   "26/11: a IFI (órgão do Senado) entregou a Braga nota técnica: sem as exceções da lei a CBS seria de 7,0% (as exceções somam 4,3 pontos, 1,9 dos alimentos); com a regra atual de exclusão do ICMS da base na média 2012-2021, 10,78% (10,55% a 11,12%). A IFI diz que são cenários, não proposta. Também em 26/11, Braga defendeu medir o hiato de conformidade a cada trimestre e falou em concluir o texto até 9/12 (fontes variam), e as frentes parlamentares defenderam na Fazenda CBS abaixo de 11,3% (Senado Notícias, DGABC, O Antagonista). Sem ato oficial.",
+   "Segundo Contábeis e Mix Vale, o CGIBS calculou cerca de 12,3% para a CBS sem a premissa de redução da sonegação, contra 11,3% do TCU; o Senado decide até 15/12 e o relator Braga mira votar até 9/12."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -606,9 +607,13 @@
    {
     "nome": "Senado Notícias – IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga"
+   },
+   {
+    "nome": "Contábeis: CBS pode ter alíquota de 12,3% sem reduzir sonegação",
+    "url": "https://www.contabeis.com.br/noticias/81175/cbs-pode-ter-aliquota-de-12-3-sem-reduzir-sonegacao/"
    }
   ],
-  "atualizadoEm": "2026-11-26"
+  "atualizadoEm": "2026-11-30"
  },
  {
   "id": "renda-lei-15270-dividendos",
@@ -629,7 +634,8 @@
    "Proposta em discussão (18/11/2026): a bancada do PT protocolou projetos para taxar grandes fortunas (PL 5.852/2026) e reter 15% sobre dividendos sem o limite de R$ 50 mil (PL 5.854/2026), segundo a imprensa; sem votação marcada.",
    "19/11/2026: segundo InfoMoney e Metrópoles, o líder do PT, Pedro Uczai, retirou projeto que isentava lucros até R$ 5 mil por mês e previa alíquotas de até 25% (temor de atingir MEIs), para fazer novos estudos técnicos. As reportagens divergem nos detalhes e não confirmam a situação do PL 5.854/2026. Sem efeito sobre a retenção de 10% vigente; sem ato oficial.",
    "23/11/2026: segundo Contábeis e Mix Vale, os autores pediram à Câmara a retirada dos PLs 5.854/2026 e 5.889/2026 (dividendos); a retirada depende da Mesa e o tema pode voltar. A Câmara também aprovou o PLP 299/2026 (ajuste fiscal), que vai à sanção; confirmar na lei sancionada se o acréscimo na presunção do lucro presumido foi mantido.",
-   "25/11/2026: segundo o Contábeis, a LC 239/2026 (ajuste fiscal, sancionada) manteve a elevação de 10% para 20% do acréscimo nos percentuais de presunção do Lucro Presumido sobre a receita acima de R$ 5 milhões: IRPJ a partir de 01/01/2027 e CSLL a partir de 01/03/2027. Texto da lei não lido diretamente."
+   "25/11/2026: segundo o Contábeis, a LC 239/2026 (ajuste fiscal, sancionada) manteve a elevação de 10% para 20% do acréscimo nos percentuais de presunção do Lucro Presumido sobre a receita acima de R$ 5 milhões: IRPJ a partir de 01/01/2027 e CSLL a partir de 01/03/2027. Texto da lei não lido diretamente.",
+   "Em 27/11/2026 a Receita abriu consulta pública sobre a minuta de IN que regulamenta o IR mínimo das altas rendas e os lucros e dividendos; contribuições até 9/12/2026. A minuta ainda não é norma."
   ],
   "impacto": "Médicos sócios de clínicas lucrativas que retiram mais de R$ 50 mil por mês da mesma empresa já têm retenção de 10%. Na declaração de 2027, quem passar de R$ 600 mil anuais poderá ter IR complementar, conforme a carga efetiva da PJ. Clínicas no Lucro Presumido com receita acima de R$ 5 milhões pagam mais IRPJ e CSLL.",
   "acao": "Revisar a política de distribuição de lucros dos clientes (calendário, valores por sócio e por empresa) e controlar os pagamentos de lucros de 2025 aprovados até 31/12/2025 ou 31/01/2026. Calcular a alíquota efetiva da PJ para estimar o redutor e simular o IR mínimo de 2026 de cada sócio. Conferir a EFD-Reinf R-4010 e os DARFs 1841. Simular o Lucro Presumido de 2027 com acréscimo de 20% na presunção para os clientes acima de R$ 5 milhões, já confirmado na LC 239/2026 segundo o Contábeis (conferir o texto).",
@@ -686,8 +692,12 @@
    {
     "nome": "Contábeis – Lucro presumido: lei sancionada aumenta custo em 2027",
     "url": "https://www.contabeis.com.br/noticias/81129/lucro-presumido-lei-sancionada-aumenta-custo-em-2027/"
+   },
+   {
+    "nome": "Receita Federal: Receita abre consulta pública sobre a tributação mínima das altas rendas e de lucros e dividendos",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
    }
   ],
-  "atualizadoEm": "2026-11-25"
+  "atualizadoEm": "2026-11-30"
  }
 ]
