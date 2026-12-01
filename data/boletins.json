@@ -1,5 +1,241 @@
 [
  {
+  "data": "2026-12-01",
+  "edicao": 34,
+  "resumo": "Para clientes médicos: o ambiente de testes da DeRE já recebe os eventos transacionais das operadoras (1ª entrega mensal segue em 15/12) e a CMED faz hoje audiência sobre preços de medicamentos. No geral: Braga propõe fixar a CBS com revisão trimestral do hiato de conformidade, a Câmara ouve a Receita na quarta (2/12) e a Receita criou o código 413-8 do CNPJ para pessoas físicas.",
+  "itens": [
+   {
+    "titulo": "DeRE: Produção Restrita passa a receber os eventos transacionais (testes das operadoras)",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo a Fenacon, desde 30/11/2026 o ambiente de Produção Restrita da DeRE recebe eventos transacionais, para testes de envio e processamento pelas empresas do projeto piloto. O pacote de esquemas XSD inclui o evento D-9209 (retorno). Por ora só uma regra está ativa (campo de ambiente igual a 2); as demais serão ativadas aos poucos. Envios nessa fase não geram efeito fiscal.",
+    "impacto": "Atinge as operadoras de planos de saúde, que são as obrigadas à DeRE; o prestador (clínica, hospital, laboratório) não entrega a declaração. A 1ª entrega mensal segue em 15/12/2026 (Ato Conjunto nº 7).",
+    "acao": "Para clientes operadoras ou cooperativas médicas obrigadas à DeRE: pedir ao fornecedor do sistema que teste os eventos transacionais na Produção Restrita e manter a entrega de 15/12. Conferir o comunicado no portal do SPED/CGIBS (fonte é a Fenacon).",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Fenacon – Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
+      "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/"
+     }
+    ]
+   },
+   {
+    "titulo": "Braga quer fixar a CBS com 'freio de arrumação': Receita, Fazenda e TCU informariam o hiato de conformidade a cada trimestre",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo o Estadão (reproduzido pelo Terra) e o Brasil 247, o relator da alíquota da CBS no Senado, Eduardo Braga, diz tender a usar o estudo técnico do TCU (11,3%), mas com um freio de arrumação: Receita, Fazenda e TCU prestariam contas à CAE a cada trimestre sobre o hiato de conformidade, o que poderia levar a mudanças na alíquota. Braga também questiona se a correção seria possível no mesmo ano, pelo princípio da anualidade. A imprensa cita relatório até 9/12 e decisão do Senado até 14 ou 15/12 (as fontes variam); ainda sem ato oficial.",
+    "impacto": "Para as empresas e os clientes médicos: a alíquota de 2027 pode sair próxima de 11,3% e ser revista depois; vale simular cenários. A redução de 60% da saúde incide sobre a alíquota de referência que for fixada.",
+    "acao": "Manter simulações de 2027 com 11,3% e com 10% e 12,5% (cenários citados por Braga) e revisar quando o Senado votar a resolução.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Terra/Estadão – Relator da reforma tributária defende alíquota da CBS com 'freio de arrumação' a partir de 2027",
+      "url": "https://www.terra.com.br/economia/relator-da-reforma-tributaria-defende-aliquota-da-cbs-com-freio-de-arrumacao-a-partir-de-2027,8198bdf1e13f2c8d3272185348b64203fcvpd7f2.html"
+     },
+     {
+      "nome": "Brasil 247 – Braga propõe revisão trimestral da CBS para medir efeito da queda da sonegação",
+      "url": "https://www.brasil247.com/economia/braga-propoe-revisao-trimestral-da-cbs-para-medir-efeito-da-queda-da-sonegacao/"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita cria a natureza jurídica 413-8 no CNPJ para pessoas físicas contribuintes de CBS e IBS",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "O Ato Declaratório Executivo Cocad nº 96 (datado de 27/11/2026, publicado no DOU em 30/11, segundo o Atlas Público e o Legisweb) instituiu o código 413-8 para pessoas físicas obrigadas a se inscrever no CNPJ só por causa de CBS e IBS (por exemplo, locação de imóveis e arrematantes em leilões). Ficam de fora quem já tem natureza específica, como empresário individual. Segundo a Receita, a inscrição não transforma a pessoa física em empresa nem muda o IR.",
+    "impacto": "Cria o código cadastral para esse tipo de inscrição. A matéria noticiada não cita médicos; o enquadramento de médico PF contribuinte de IBS/CBS deve ser conferido no texto do ato. Fonte secundária diz que a obrigação de inscrição vale a partir de 01/01/2027.",
+    "acao": "Ler o ADE Cocad nº 96 e verificar se algum cliente pessoa física (médico autônomo, locador de imóvel ou sala) precisará da inscrição antes de 2027.",
+    "prazo": "2027-01-01",
+    "fontes": [
+     {
+      "nome": "Atlas Público – Receita Federal cria no CNPJ a natureza jurídica 413-8",
+      "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-no-cnpj-a-natureza-juridica-413-8-para-106115"
+     },
+     {
+      "nome": "Legisweb – Receita cria nova natureza jurídica no CNPJ para pessoas físicas contribuintes do IBS e da CBS",
+      "url": "https://www.legisweb.com.br/noticia/?id=34988"
+     }
+    ]
+   },
+   {
+    "titulo": "Comissão de Finanças da Câmara ouve a Receita sobre a regulamentação da reforma na quarta (2/12), às 10h",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo a Agência Câmara, o secretário especial da Receita, Robinson Barreirinhas, é convidado da audiência pública da CFT sobre a regulamentação: alíquotas, Imposto Seletivo na base da CBS/IBS, adaptação de sistemas, obrigações acessórias, uso de créditos e custo de conformidade para micro e pequenas empresas. Falta ainda a decisão do Senado sobre a alíquota.",
+    "impacto": "Pode trazer sinais da Receita sobre conformidade e prazos de 2027, que afetam todas as empresas, inclusive clínicas e consultórios.",
+    "acao": "Acompanhar a audiência e registrar o que a Receita disser sobre multas, apuração assistida e sistemas.",
+    "prazo": "2026-12-02",
+    "fontes": [
+     {
+      "nome": "Agência Câmara – Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+      "url": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria"
+     }
+    ]
+   },
+   {
+    "titulo": "Comissão mista da MP do Imposto Seletivo (MP 1.399): instalação marcada para 1º/12 pode ter ficado para 2/12",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "A CNN Brasil informou instalação em 1º/12, às 14h, com Reginaldo Lopes (PT-MG) como relator e Eliziane Gama como presidente. Segundo outra reportagem mais recente, a instalação ficou para quarta (2/12); o motivo não foi confirmado. A MP recebeu 179 emendas e precisa virar lei até 31/12 para valer em 2027. Página do Congresso ainda marcava 'aguardando instalação'.",
+    "impacto": "Define alíquotas do Imposto Seletivo (bens prejudiciais à saúde e ao meio ambiente) a partir de 2027. Efeito direto limitado nos serviços médicos.",
+    "acao": "Acompanhar a instalação e as emendas; sem ação imediata para clientes médicos.",
+    "prazo": "2026-12-31",
+    "fontes": [
+     {
+      "nome": "CNN Brasil – Comissão do 'imposto do pecado' será instalada na terça-feira, diz Randolfe",
+      "url": "https://www.cnnbrasil.com.br/politica/comissao-do-imposto-do-pecado-sera-instalada-na-terca-feira-diz-randolfe/"
+     },
+     {
+      "nome": "Metrópoles – Congresso deve instalar comissão da MP do Imposto Seletivo",
+      "url": "https://www.metropoles.com/brasil/congresso-deve-instalar-comissao-da-mp-do-imposto-seletivo-na-terca-feira"
+     }
+    ]
+   },
+   {
+    "titulo": "STJ: ministros propõem usar o valor da causa para dividir disputas de CBS e IBS entre Justiça estadual e federal",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo o JOTA, no Observatório da Reforma Tributária do STJ, os ministros Paulo Sérgio Domingues e Regina Helena Costa propuseram que causas de menor valor fiquem na Justiça estadual e as maiores na federal, além da política do litigante único. A AGU concorda com as premissas, mas prefere IBS na Justiça estadual e CBS na federal. Novas propostas até 11/12; debate em 17/12. É proposta, sem decisão.",
+    "impacto": "Afeta onde as empresas, inclusive clínicas, discutirão judicialmente cobranças de IBS e CBS no futuro.",
+    "acao": "Só acompanhar; sem ação imediata.",
+    "prazo": "2026-12-17",
+    "fontes": [
+     {
+      "nome": "JOTA – STJ propõe valor como critério para definir competência de julgamento de CBS/IBS",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-propoe-valor-como-criterio-para-definir-competencia-de-julgamento-de-cbs-ibs"
+     }
+    ]
+   },
+   {
+    "titulo": "Split payment: Serpro diz que cerca de 20 empresas testam o sistema; implantação depende de ato conjunto",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo a Folha (reproduzida por Mix Vale e Convergência Digital), a diretora do Serpro relatou testes com 20 empresas, sem transações definitivas e sem penalidade aos participantes; a Contábeis cita número menor (cerca de 5, com meta de 20 neste ano). A implantação gradual depende de ato conjunto Receita/CGIBS, ainda não publicado.",
+    "impacto": "O recolhimento automático da CBS/IBS no pagamento ainda não tem data fechada; o caixa das clínicas não muda em janeiro por causa dele.",
+    "acao": "Sem ação imediata; acompanhar o ato conjunto.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Contábeis – Split payment: Serpro relata testes com 20 empresas, mas implantação depende de ato conjunto",
+      "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
+     },
+     {
+      "nome": "Convergência Digital – Serpro testa Split Payment com 20 empresas",
+      "url": "https://convergenciadigital.com.br/governo/serpro-testa-split-payment-com-20-empresas/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-01",
+    "evento": "Audiência pública online da CMED (14h) sobre os impactos da reforma tributária nos preços-teto de medicamentos a partir de 2027 (Abradilan)."
+   },
+   {
+    "data": "2026-12-02",
+    "evento": "Audiência pública da CFT da Câmara com o secretário da Receita sobre a regulamentação (10h, Agência Câmara)."
+   },
+   {
+    "data": "2026-12-02",
+    "evento": "Instalação da comissão mista da MP 1.399 (Imposto Seletivo): imprensa citava 1º/12 às 14h e, depois, 2/12 (sem ato oficial)."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Prazo citado por Durigan (\"duas semanas\", a partir de 23/11) para resolver a alíquota da CBS, a pauta fiscal e as indicações; é expectativa do ministro, sem ato oficial."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Releases 1 e 2 da NT 009 da NFS-e Nacional entram em produção, segundo o cronograma divulgado em 25/11 (Contábeis, Nota Gateway)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Meta de Braga para concluir o texto sobre a alíquota da CBS, segundo a imprensa (outras fontes citam 14 ou 15/12; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre a IN do IR mínimo das altas rendas e de lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Prazo para o Senado fixar a alíquota de referência da CBS de 2027; se não houver resolução, vale a alíquota calculada pelo TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   }
+  ]
+ },
+ {
   "data": "2026-11-30",
   "edicao": 33,
   "resumo": "Sem fato novo específico para clientes médicos hoje. No geral: a Receita abriu consulta pública (até 9/12) sobre o IR mínimo e a tributação de lucros e dividendos, que interessa a médicos sócios; o CGIBS calcula CBS de 12,3% sem a premissa de queda da sonegação (TCU: 11,3%); e a Receita descarta adiar a reforma e promete não punir erro de boa-fé, enquanto Appy fala em adiar por nove meses.",

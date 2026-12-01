@@ -214,7 +214,8 @@
    "Leitura do art. 235: a operadora abate da base o valor pago ao prestador, qualquer que seja o regime dele. Por isso, nas receitas de convênio, o crédito não pesa como argumento para o prestador sair do Simples. Esta é uma análise do texto legal, sem ato oficial específico.",
    "Em 10/11, a Receita e o CGIBS avisaram que o ambiente Beta da DeRE será atualizado em 11/11/2026, às 7h (CRC-MG, reproduzindo o comunicado).",
    "Em 13/11/2026, o CGIBS divulgou a prorrogação da DeRE aprovada pelo Conselho Superior (Joinville/SC). Segundo CGIBS, Fazenda do RS e Contábeis, o Ato Conjunto RFB/CGIBS nº 7/2026 passou a 1ª entrega mensal de 15/11 para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027. Corrige a informação da manhã de que a entrega de 15/11 continuava de pé. Texto do ato não lido diretamente.",
-   "25/11/2026: segundo o NSC Total, liminar da 6ª Vara da Fazenda Pública do DF (22/10/2026) suspendeu o prazo de 31/10 de opção pelo regime específico para as cooperativas do Sistema OCB, até a publicação dos percentuais de crédito presumido de 2027, da revisão do regulamento do IBS e da resolução do Senado sobre a alíquota; depois, novo prazo de igual duração. Cooperativas fora da OCB seguem o prazo original. Decisão provisória, texto não lido."
+   "25/11/2026: segundo o NSC Total, liminar da 6ª Vara da Fazenda Pública do DF (22/10/2026) suspendeu o prazo de 31/10 de opção pelo regime específico para as cooperativas do Sistema OCB, até a publicação dos percentuais de crédito presumido de 2027, da revisão do regulamento do IBS e da resolução do Senado sobre a alíquota; depois, novo prazo de igual duração. Cooperativas fora da OCB seguem o prazo original. Decisão provisória, texto não lido.",
+   "30/11/2026: segundo a Fenacon, a Produção Restrita da DeRE passou a receber eventos transacionais (retorno D-9209), só para testes; envios não geram efeito fiscal e apenas a regra do campo de ambiente está ativa. A obrigação é das operadoras, não dos prestadores (Contábeis)."
   ],
   "impacto": "A relação clínica–operadora não muda na forma de faturar, mas a nota passa a ter IBS/CBS, a glosa não paga sai da base do prestador e a operadora passa a controlar mais os documentos (manifestação do adquirente na NFS-e). Médicos cooperados e cooperativas médicas precisam decidir sobre o regime das cooperativas até 31/10/2026.",
   "acao": "Para clientes que faturam a operadoras: revisar contratos e tabelas, alinhar o tratamento das glosas e avisar que a operadora poderá contestar a NFS-e. Para operadoras e cooperativas obrigadas à DeRE: programar a 1ª entrega mensal para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027, conferindo a data no Ato Conjunto nº 7. Para cooperativas do Sistema OCB, o prazo de opção está suspenso por liminar; confirmar o registro na OCB e acompanhar os atos pendentes.",
@@ -255,9 +256,13 @@
    {
     "nome": "NSC Total: Justiça suspende prazo da reforma tributária para cooperativas escolherem alíquota zero em 2027",
     "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/justica-suspende-prazo-da-reforma-tributaria-para-cooperativas-escolherem-aliquota-zero-em-2027"
+   },
+   {
+    "nome": "Fenacon – Recepção dos eventos transacionais na Produção Restrita da DeRE",
+    "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/"
    }
   ],
-  "atualizadoEm": "2026-11-25"
+  "atualizadoEm": "2026-12-01"
  },
  {
   "id": "simples-nacional-ibs-cbs",
@@ -416,7 +421,8 @@
    "O nanoempreendedor, pessoa física com receita bruta inferior a 50% do limite de adesão ao MEI que não tenha aderido ao MEI, não é contribuinte (LC 214, art. 26, IV).",
    "O Decreto 13.075, de 21/07/2026 (DOU de 22/07/2026), alterou o Regulamento da CBS: inscrição no CNPJ e emissão de documentos fiscais pela PF contribuinte ou responsável só a partir de 01/01/2027.",
    "O serviço médico prestado pela PF também tem a redução de 60% quando está no Anexo III.",
-   "Em 23/10/2026 a Receita divulgou medidas para nanoempreendedores e MEIs; segundo a imprensa contábil, o Decreto 13.140/2026 e a Resolução CGSN 195/2026 dispensam o nanoempreendedor de CNPJ e de nota fiscal eletrônica ligada aos novos tributos. Conferir o texto das normas."
+   "Em 23/10/2026 a Receita divulgou medidas para nanoempreendedores e MEIs; segundo a imprensa contábil, o Decreto 13.140/2026 e a Resolução CGSN 195/2026 dispensam o nanoempreendedor de CNPJ e de nota fiscal eletrônica ligada aos novos tributos. Conferir o texto das normas.",
+   "30/11/2026: o ADE Cocad nº 96 criou a natureza jurídica 413-8 no CNPJ para pessoas físicas obrigadas à inscrição só por CBS/IBS (Atlas Público, Legisweb). As notícias não citam médicos; conferir no ato se o médico PF contribuinte se enquadra."
   ],
   "impacto": "Médicos que atendem como autônomos (carnê-leão) com receita relevante passarão a ter CNPJ para IBS/CBS, a emitir nota e a apurar os tributos a partir de 2027, além do IR. Isso muda a comparação entre atuar como PF ou como PJ.",
   "acao": "Listar os clientes médicos PF com receita de autônomo e estimar se passam do limite de nanoempreendedor. Preparar a inscrição e a emissão de documentos para janeiro de 2027 e reavaliar a migração para PJ.",
@@ -437,9 +443,13 @@
    {
     "nome": "Receita Federal – Novas medidas simplificam obrigações para nanoempreendedores e MEIs (23/10/2026)",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/novas-medidas-simplificam-obrigacoes-da-reforma-tributaria-para-nanoempreendedores-e-meis"
+   },
+   {
+    "nome": "Atlas Público – Receita cria a natureza jurídica 413-8 no CNPJ",
+    "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-no-cnpj-a-natureza-juridica-413-8-para-106115"
    }
   ],
-  "atualizadoEm": "2026-10-31"
+  "atualizadoEm": "2026-12-01"
  },
  {
   "id": "aliquota-referencia-2027",
@@ -474,7 +484,8 @@
    "Em 24/11, segundo a imprensa, frentes parlamentares levaram ao Senado três notas técnicas com alíquota entre 8,6% e 10,5% (diferença no hiato de conformidade: TCU usa 15,9%); Braga pediu à consultoria simulações com 12,5%, 11% e 10%. Ainda sem ato oficial.",
    "Em 25/11, segundo o Jornal de Brasília e a Folha, CNA, CNC e CNT pediram ao STF o adiamento da cobrança efetiva da CBS e do IBS de janeiro de 2027, alegando prazo insuficiente (antecedência de 90 dias). Sem decisão do STF e sem ato oficial; a Receita mantém janeiro de 2027.",
    "26/11: a IFI (órgão do Senado) entregou a Braga nota técnica: sem as exceções da lei a CBS seria de 7,0% (as exceções somam 4,3 pontos, 1,9 dos alimentos); com a regra atual de exclusão do ICMS da base na média 2012-2021, 10,78% (10,55% a 11,12%). A IFI diz que são cenários, não proposta. Também em 26/11, Braga defendeu medir o hiato de conformidade a cada trimestre e falou em concluir o texto até 9/12 (fontes variam), e as frentes parlamentares defenderam na Fazenda CBS abaixo de 11,3% (Senado Notícias, DGABC, O Antagonista). Sem ato oficial.",
-   "Segundo Contábeis e Mix Vale, o CGIBS calculou cerca de 12,3% para a CBS sem a premissa de redução da sonegação, contra 11,3% do TCU; o Senado decide até 15/12 e o relator Braga mira votar até 9/12."
+   "Segundo Contábeis e Mix Vale, o CGIBS calculou cerca de 12,3% para a CBS sem a premissa de redução da sonegação, contra 11,3% do TCU; o Senado decide até 15/12 e o relator Braga mira votar até 9/12.",
+   "01/12/2026: segundo o Estadão (via Terra) e o Brasil 247, Braga tende a adotar o estudo do TCU com um 'freio de arrumação': Receita, Fazenda e TCU informariam à CAE o hiato de conformidade a cada trimestre, o que poderia levar a ajustes; ele questiona a anualidade. Relatório citado para 9/12 e decisão até 14/12 ou 15/12 (fontes variam). Ainda sem ato oficial."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -611,9 +622,13 @@
    {
     "nome": "Contábeis: CBS pode ter alíquota de 12,3% sem reduzir sonegação",
     "url": "https://www.contabeis.com.br/noticias/81175/cbs-pode-ter-aliquota-de-12-3-sem-reduzir-sonegacao/"
+   },
+   {
+    "nome": "Terra/Estadão – Relator defende alíquota da CBS com 'freio de arrumação'",
+    "url": "https://www.terra.com.br/economia/relator-da-reforma-tributaria-defende-aliquota-da-cbs-com-freio-de-arrumacao-a-partir-de-2027,8198bdf1e13f2c8d3272185348b64203fcvpd7f2.html"
    }
   ],
-  "atualizadoEm": "2026-11-30"
+  "atualizadoEm": "2026-12-01"
  },
  {
   "id": "renda-lei-15270-dividendos",
