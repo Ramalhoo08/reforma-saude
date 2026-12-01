@@ -485,7 +485,8 @@
    "Em 25/11, segundo o Jornal de Brasília e a Folha, CNA, CNC e CNT pediram ao STF o adiamento da cobrança efetiva da CBS e do IBS de janeiro de 2027, alegando prazo insuficiente (antecedência de 90 dias). Sem decisão do STF e sem ato oficial; a Receita mantém janeiro de 2027.",
    "26/11: a IFI (órgão do Senado) entregou a Braga nota técnica: sem as exceções da lei a CBS seria de 7,0% (as exceções somam 4,3 pontos, 1,9 dos alimentos); com a regra atual de exclusão do ICMS da base na média 2012-2021, 10,78% (10,55% a 11,12%). A IFI diz que são cenários, não proposta. Também em 26/11, Braga defendeu medir o hiato de conformidade a cada trimestre e falou em concluir o texto até 9/12 (fontes variam), e as frentes parlamentares defenderam na Fazenda CBS abaixo de 11,3% (Senado Notícias, DGABC, O Antagonista). Sem ato oficial.",
    "Segundo Contábeis e Mix Vale, o CGIBS calculou cerca de 12,3% para a CBS sem a premissa de redução da sonegação, contra 11,3% do TCU; o Senado decide até 15/12 e o relator Braga mira votar até 9/12.",
-   "01/12/2026: segundo o Estadão (via Terra) e o Brasil 247, Braga tende a adotar o estudo do TCU com um 'freio de arrumação': Receita, Fazenda e TCU informariam à CAE o hiato de conformidade a cada trimestre, o que poderia levar a ajustes; ele questiona a anualidade. Relatório citado para 9/12 e decisão até 14/12 ou 15/12 (fontes variam). Ainda sem ato oficial."
+   "01/12/2026: segundo o Estadão (via Terra) e o Brasil 247, Braga tende a adotar o estudo do TCU com um 'freio de arrumação': Receita, Fazenda e TCU informariam à CAE o hiato de conformidade a cada trimestre, o que poderia levar a ajustes; ele questiona a anualidade. Relatório citado para 9/12 e decisão até 14/12 ou 15/12 (fontes variam). Ainda sem ato oficial.",
+   "01/12/2026: segundo Times Brasil, Forbes Brasil e Portal IN (nota técnica da IFI de 26/11), das exceções que somam 4,3 pontos na CBS, serviços e dispositivos de saúde respondem por 0,44 ponto (medicamentos 0,55; alimentos 1,9). São cenários da IFI, sem ato oficial."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -626,6 +627,10 @@
    {
     "nome": "Terra/Estadão – Relator defende alíquota da CBS com 'freio de arrumação'",
     "url": "https://www.terra.com.br/economia/relator-da-reforma-tributaria-defende-aliquota-da-cbs-com-freio-de-arrumacao-a-partir-de-2027,8198bdf1e13f2c8d3272185348b64203fcvpd7f2.html"
+   },
+   {
+    "nome": "Times Brasil – Benefícios fiscais elevam alíquota da CBS de 7% para 11,3%",
+    "url": "https://timesbrasil.com.br/brasil/economia-brasileira/beneficios-fiscais-elevam-aliquota-da-cbs-de-7-para-113/"
    }
   ],
   "atualizadoEm": "2026-12-01"

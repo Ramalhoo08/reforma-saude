@@ -2,8 +2,33 @@
  {
   "data": "2026-12-01",
   "edicao": 34,
-  "resumo": "Para clientes médicos: o ambiente de testes da DeRE já recebe os eventos transacionais das operadoras (1ª entrega mensal segue em 15/12) e a CMED faz hoje audiência sobre preços de medicamentos. No geral: Braga propõe fixar a CBS com revisão trimestral do hiato de conformidade, a Câmara ouve a Receita na quarta (2/12) e a Receita criou o código 413-8 do CNPJ para pessoas físicas.",
+  "resumo": "Para clientes médicos: a IFI, órgão do Senado, estima que serviços e dispositivos de saúde pesam 0,44 ponto na CBS de 11,3% (ainda sem ato oficial). No geral: a Câmara cancelou a audiência de 2/12 com a Receita; o Senado segue com meta de votar a alíquota até 9/12 e prazo de 15/12.",
   "itens": [
+   {
+    "titulo": "Fato novo: IFI (Senado) estima que serviços e dispositivos de saúde pesam 0,44 ponto percentual na CBS de 11,3%",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Detalhando a nota técnica da IFI (órgão do Senado) de 26/11, a imprensa (Times Brasil, Forbes Brasil, Portal IN) informa que as exceções da lei elevam a CBS em 4,3 pontos percentuais (de 7,03% para 11,3%). Alimentos respondem por 1,9 ponto, medicamentos por 0,55, bens imóveis por 0,53 e serviços e dispositivos de saúde por 0,44. São cenários da IFI, ainda sem ato oficial.",
+    "impacto": "A redução de 60% da saúde está entre as exceções que o Senado e a Fazenda citam ao discutir como baixar a alíquota. Se a revisão de benefícios avançar (Durigan fala em 2028), o setor pode entrar na discussão. Para 2027 vale a alíquota que o Senado fixar ou, sem resolução até 15/12, o cálculo do TCU (11,3%).",
+    "acao": "Acompanhar a resolução do Senado e avisar os clientes médicos de que a redução de 60% está no radar das exceções, mas segue em vigor pela LC 214.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Times Brasil – Benefícios fiscais elevam alíquota da CBS de 7% para 11,3%",
+      "url": "https://timesbrasil.com.br/brasil/economia-brasileira/beneficios-fiscais-elevam-aliquota-da-cbs-de-7-para-113/"
+     },
+     {
+      "nome": "Forbes Brasil – Isenções e descontos elevam alíquota da CBS em 4,3 pontos, diz IFI",
+      "url": "https://forbes.com.br/forbes-money/2026/11/isencoes-e-descontos-elevam-aliquota-da-cbs-em-43-pontos-diz-ifi/"
+     },
+     {
+      "nome": "Portal IN – Benefícios fiscais elevam em 4,3 pontos percentuais a alíquota de referência da CBS",
+      "url": "https://www.portalin.com.br/business/beneficios-fiscais-elevam-em-43-pontos-percentuais-a-aliquota-de-referencia-da-cbs/"
+     }
+    ]
+   },
    {
     "titulo": "DeRE: Produção Restrita passa a receber os eventos transacionais (testes das operadoras)",
     "alcance": "saúde",
@@ -138,6 +163,23 @@
       "url": "https://convergenciadigital.com.br/governo/serpro-testa-split-payment-com-20-empresas/"
      }
     ]
+   },
+   {
+    "titulo": "Fato novo: Comissão de Finanças da Câmara cancela a audiência com a Receita marcada para 2/12",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo a Agência Câmara, a Comissão de Finanças e Tributação cancelou a audiência pública de quarta (2/12) com o secretário da Receita, Robinson Barreirinhas, sobre a regulamentação da reforma, a alíquota da CBS e o Imposto Seletivo. Os avisos não trazem motivo nem nova data.",
+    "impacto": "As dúvidas operacionais de 2027 (sistemas, créditos, custo de conformidade) não serão debatidas na Câmara nesta semana. Vale o calendário da Receita: apuração assistida em janeiro e regras de conformidade sem punição por erro de boa-fé.",
+    "acao": "Retirar a audiência de 2/12 do radar e acompanhar a nova data na Câmara.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Câmara – Cancelado debate sobre regulamentação da reforma tributária",
+      "url": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria"
+     }
+    ]
    }
   ],
   "agenda": [
@@ -147,7 +189,7 @@
    },
    {
     "data": "2026-12-02",
-    "evento": "Audiência pública da CFT da Câmara com o secretário da Receita sobre a regulamentação (10h, Agência Câmara)."
+    "evento": "Audiência da CFT da Câmara com o secretário da Receita marcada para 2/12 foi cancelada, sem nova data (Agência Câmara)."
    },
    {
     "data": "2026-12-02",
