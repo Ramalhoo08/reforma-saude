@@ -215,7 +215,8 @@
    "Em 10/11, a Receita e o CGIBS avisaram que o ambiente Beta da DeRE será atualizado em 11/11/2026, às 7h (CRC-MG, reproduzindo o comunicado).",
    "Em 13/11/2026, o CGIBS divulgou a prorrogação da DeRE aprovada pelo Conselho Superior (Joinville/SC). Segundo CGIBS, Fazenda do RS e Contábeis, o Ato Conjunto RFB/CGIBS nº 7/2026 passou a 1ª entrega mensal de 15/11 para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027. Corrige a informação da manhã de que a entrega de 15/11 continuava de pé. Texto do ato não lido diretamente.",
    "25/11/2026: segundo o NSC Total, liminar da 6ª Vara da Fazenda Pública do DF (22/10/2026) suspendeu o prazo de 31/10 de opção pelo regime específico para as cooperativas do Sistema OCB, até a publicação dos percentuais de crédito presumido de 2027, da revisão do regulamento do IBS e da resolução do Senado sobre a alíquota; depois, novo prazo de igual duração. Cooperativas fora da OCB seguem o prazo original. Decisão provisória, texto não lido.",
-   "30/11/2026: segundo a Fenacon, a Produção Restrita da DeRE passou a receber eventos transacionais (retorno D-9209), só para testes; envios não geram efeito fiscal e apenas a regra do campo de ambiente está ativa. A obrigação é das operadoras, não dos prestadores (Contábeis)."
+   "30/11/2026: segundo a Fenacon, a Produção Restrita da DeRE passou a receber eventos transacionais (retorno D-9209), só para testes; envios não geram efeito fiscal e apenas a regra do campo de ambiente está ativa. A obrigação é das operadoras, não dos prestadores (Contábeis).",
+   "02/12/2026: segundo o Contábeis, o Ato Técnico Conjunto nº 13 (30/11/2026) aprovou a versão 1.4.0 da documentação técnica da DeRE, com documentação eletrônica interativa no portal do CGIBS. Texto do ato não lido."
   ],
   "impacto": "A relação clínica–operadora não muda na forma de faturar, mas a nota passa a ter IBS/CBS, a glosa não paga sai da base do prestador e a operadora passa a controlar mais os documentos (manifestação do adquirente na NFS-e). Médicos cooperados e cooperativas médicas precisam decidir sobre o regime das cooperativas até 31/10/2026.",
   "acao": "Para clientes que faturam a operadoras: revisar contratos e tabelas, alinhar o tratamento das glosas e avisar que a operadora poderá contestar a NFS-e. Para operadoras e cooperativas obrigadas à DeRE: programar a 1ª entrega mensal para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027, conferindo a data no Ato Conjunto nº 7. Para cooperativas do Sistema OCB, o prazo de opção está suspenso por liminar; confirmar o registro na OCB e acompanhar os atos pendentes.",
@@ -260,9 +261,13 @@
    {
     "nome": "Fenacon – Recepção dos eventos transacionais na Produção Restrita da DeRE",
     "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/"
+   },
+   {
+    "nome": "Contábeis – DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
+    "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
    }
   ],
-  "atualizadoEm": "2026-12-01"
+  "atualizadoEm": "2026-12-02"
  },
  {
   "id": "simples-nacional-ibs-cbs",

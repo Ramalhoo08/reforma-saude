@@ -2,8 +2,109 @@
  {
   "data": "2026-12-02",
   "edicao": 35,
-  "resumo": "Para clientes médicos: a Receita liberou o aplicativo de CNPJ para pessoa física com atividade econômica (PFAE); o médico autônomo precisa se inscrever até 01/01/2027. No geral: Braga quer recalcular a CBS e votar até 9/12 (prazo formal 15/12), e cresce o pedido de adiamento, sem decisão do STF.",
+  "resumo": "Para clientes médicos: a Receita e o CGIBS regulamentaram o programa de conformidade de 2027 (sem multa por interpretação razoável de boa-fé) e aprovaram a DeRE 1.4.0 para operadoras. No geral: comissão mista do Imposto Seletivo instalada, TCU pauta o cálculo da CBS de 2028 e a Receita vê baixa adesão à CBS nas notas; Braga mira votar a CBS até 9/12.",
   "itens": [
+   {
+    "titulo": "DeRE: Receita e CGIBS aprovam a versão 1.4.0 da documentação técnica (Ato Técnico Conjunto nº 13, de 30/11)",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-02",
+    "oQueMudou": "Segundo o Contábeis, o Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 13, de 30/11/2026, aprova a versão 1.4.0 do pacote técnico da Declaração de Regimes Específicos (manual, eventos, tabelas, regras de validação e XSD) e prevê a documentação em formato eletrônico interativo no portal do CGIBS. O ato não detalha uma a uma as mudanças em relação à versão 1.3.0. Texto do ato não lido diretamente.",
+    "impacto": "A DeRE vale para operadoras de planos de saúde (regime específico). Clínicas e hospitais que só faturam às operadoras não entregam a DeRE, mas a operadora pode pedir ajustes de dados e de contratos.",
+    "acao": "Se o escritório atende operadora ou cooperativa médica obrigada à DeRE, avisar o fornecedor do sistema para atualizar para a versão 1.4.0 antes da 1ª entrega mensal de 15/12/2026.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Contábeis – DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
+      "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
+     }
+    ]
+   },
+   {
+    "titulo": "Programa de conformidade de 2027: Ato Conjunto RFB/CGIBS nº 9 protege contribuinte de boa-fé contra multa por divergência de interpretação",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-02",
+    "oQueMudou": "Segundo a Receita e o CGIBS, o Ato Conjunto nº 9, de 01/12/2026, regulamenta o Programa Nacional de Conformidade Tributária para 2027. Quem adotar interpretação razoável e fundamentada não sofre penalidade por divergência interpretativa em obrigações acessórias, se cumprir cinco requisitos cumulativos (entre eles, dúvida relevante sem orientação do Fisco na data do fato gerador e nenhuma omissão de fatos). Todos os contribuintes de IBS e CBS entram automaticamente, salvo manifestação contrária; é preciso responder às comunicações no prazo e corrigir as inconsistências. Dúvidas podem ser levadas por entidades, pelo CFC ou pelo contribuinte (manifestação técnica de conformidade). A vigência vai até 31/12/2027. O contribuinte pode indicar contador do CRC para assistência técnica, sem transferir a ele a responsabilidade. Comunicações por cruzamento de dados não iniciam fiscalização.",
+    "impacto": "Vale para clínicas, consultórios, hospitais, laboratórios e médicos PJ e PF contribuintes: reduz o risco de multa por erro de boa-fé na transição de 2027, mas não afasta o imposto devido.",
+    "acao": "Documentar por escrito a interpretação adotada em cada dúvida (ex.: enquadramento na redução de 60%), acompanhar e responder as comunicações da Receita no prazo e avisar os clientes de que a adesão é automática.",
+    "prazo": "2027-12-31",
+    "fontes": [
+     {
+      "nome": "Receita Federal – Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+     },
+     {
+      "nome": "CGIBS – Programa de conformidade para 2027",
+      "url": "https://cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+     },
+     {
+      "nome": "CGIBS – Ato Conjunto RFB/CGIBS nº 9, de 1º/12/2026 (PDF)",
+      "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: comissão mista da MP 1.399 (Imposto Seletivo) é instalada; Reginaldo Lopes é o relator e deve manter o texto",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-02",
+    "oQueMudou": "Segundo o Senado (TV Senado), a comissão mista foi instalada em 02/12/2026, com a senadora Eliziane Gama (PT-MA) na presidência e o deputado Reginaldo Lopes (PT-MG) como relator. Segundo a imprensa, o relator sinalizou que não deve mudar a MP, salvo pedido da Fazenda ou do Planalto, e a votação na comissão pode ocorrer por volta de 8/12 (fontes divergem). Há mais de 170 emendas, a maioria para reduzir a tributação de produtos nocivos à saúde e ao meio ambiente. Ainda sem aprovação.",
+    "impacto": "O Imposto Seletivo recai sobre bens como cigarros e bebidas, não sobre serviços médicos; o efeito para clientes médicos é indireto.",
+    "acao": "Acompanhar a votação; a MP precisa virar lei até 31/12 para valer em 2027, segundo a imprensa.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "TV Senado – Comissão mista da MP do Imposto Seletivo é instalada",
+      "url": "https://www12.senado.leg.br/tv/plenario-e-comissoes/comissao-mista-medida-provisoria/2026/12/comissao-mista-da-mp-do-imposto-seletivo-e-instalada"
+     },
+     {
+      "nome": "Metrópoles – Congresso instala comissão que analisa a MP do Imposto Seletivo",
+      "url": "https://www.metropoles.com/brasil/congresso-instala-comissao-que-analisa-a-mp-do-imposto-seletivo"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita mede a adesão à CBS: cerca de 600 milhões de documentos emitidos sem destaque da CBS; 45% das notas de mercadorias já trazem o tributo",
+    "alcance": "geral",
+    "tema": "nfse",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-02",
+    "oQueMudou": "Segundo o Contábeis e o Jornal Contábil, a Receita contou cerca de 600 milhões de documentos sem destaque da CBS contra 3,7 bilhões com destaque em 30 dias, e diz que o dado agregado não prova irregularidade em cada nota. Segundo a Agência Brasil, levantamento privado (V360) mostra a CBS em 45,14% das notas de mercadorias em novembro, mas 62% dos fornecedores ainda não destacam; nas NFS-e, só 22,6% destacam. São medições diferentes, não comparáveis.",
+    "impacto": "Serviços (NFS-e) são os que menos destacam a CBS; clínicas e consultórios podem receber cobrança de clientes e operadoras para emitir a nota corretamente em janeiro.",
+    "acao": "Testar a emissão da NFS-e com os campos de IBS/CBS ainda em dezembro e usar o piloto da Receita.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Brasil – CBS aparece em mais notas, mas adesão de empresas avança pouco",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco"
+     },
+     {
+      "nome": "Contábeis – CBS: 600 milhões de notas saíram sem o tributo",
+      "url": "https://www.contabeis.com.br/noticias/80201/cbs-600-milhoes-de-notas-sairam-sem-o-tributo/"
+     }
+    ]
+   },
+   {
+    "titulo": "TCU pauta para 2/12 a metodologia da alíquota de referência da CBS de 2028 e do redutor de compras públicas",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-02",
+    "oQueMudou": "Segundo o Contábeis, o Plenário do TCU tinha na pauta de 2/12 o exame da metodologia da alíquota de referência da CBS para 2028 e do redutor de compras governamentais. A pauta, sozinha, não indica se a alíquota sobe ou cai; não localizei o resultado. Para 2027 vale o cálculo do TCU de 11,3%, salvo resolução do Senado até 15/12.",
+    "impacto": "Define como será calculada a alíquota de 2028, que também afeta o preço dos serviços médicos tributados.",
+    "acao": "Acompanhar o resultado da sessão.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Contábeis – TCU pauta metodologia de cálculo da CBS para 2028",
+      "url": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/"
+     }
+    ]
+   },
    {
     "titulo": "Receita libera o aplicativo de inscrição no CNPJ da pessoa física com atividade econômica (PFAE): médico autônomo já pode se preparar para 2027",
     "alcance": "saúde",
@@ -112,16 +213,16 @@
   ],
   "agenda": [
    {
-    "data": "2026-12-02",
-    "evento": "Instalação da comissão mista da MP 1.399 (Imposto Seletivo): imprensa citava 1º/12 às 14h e, depois, 2/12 (sem ato oficial)."
-   },
-   {
     "data": "2026-12-07",
     "evento": "Prazo citado por Durigan (\"duas semanas\", a partir de 23/11) para resolver a alíquota da CBS, a pauta fiscal e as indicações; é expectativa do ministro, sem ato oficial."
    },
    {
     "data": "2026-12-07",
     "evento": "Releases 1 e 2 da NT 009 da NFS-e Nacional entram em produção, segundo o cronograma divulgado em 25/11 (Contábeis, Nota Gateway)."
+   },
+   {
+    "data": "2026-12-08",
+    "evento": "Possível votação na comissão mista da MP 1.399 (Imposto Seletivo), segundo a imprensa (fontes divergem; sem ato oficial)."
    },
    {
     "data": "2026-12-09",
@@ -198,6 +299,10 @@
    {
     "data": "2027-06-30",
     "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
    }
   ]
  },
