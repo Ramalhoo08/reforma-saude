@@ -422,7 +422,8 @@
    "O Decreto 13.075, de 21/07/2026 (DOU de 22/07/2026), alterou o Regulamento da CBS: inscrição no CNPJ e emissão de documentos fiscais pela PF contribuinte ou responsável só a partir de 01/01/2027.",
    "O serviço médico prestado pela PF também tem a redução de 60% quando está no Anexo III.",
    "Em 23/10/2026 a Receita divulgou medidas para nanoempreendedores e MEIs; segundo a imprensa contábil, o Decreto 13.140/2026 e a Resolução CGSN 195/2026 dispensam o nanoempreendedor de CNPJ e de nota fiscal eletrônica ligada aos novos tributos. Conferir o texto das normas.",
-   "30/11/2026: o ADE Cocad nº 96 criou a natureza jurídica 413-8 no CNPJ para pessoas físicas obrigadas à inscrição só por CBS/IBS (Atlas Público, Legisweb). As notícias não citam médicos; conferir no ato se o médico PF contribuinte se enquadra."
+   "30/11/2026: o ADE Cocad nº 96 criou a natureza jurídica 413-8 no CNPJ para pessoas físicas obrigadas à inscrição só por CBS/IBS (Atlas Público, Legisweb). As notícias não citam médicos; conferir no ato se o médico PF contribuinte se enquadra.",
+   "01/12/2026: a Receita informou a disponibilização de funcionalidades para PFAE; pela página oficial do CNPJ da Pessoa Física, a primeira versão do aplicativo (a partir de 30/11) faz inscrição e alteração de autônomos e profissionais liberais, com Gov.br; a segunda versão trará baixa, consultas e comprovantes. A inscrição não transforma a PF em empresa."
   ],
   "impacto": "Médicos que atendem como autônomos (carnê-leão) com receita relevante passarão a ter CNPJ para IBS/CBS, a emitir nota e a apurar os tributos a partir de 2027, além do IR. Isso muda a comparação entre atuar como PF ou como PJ.",
   "acao": "Listar os clientes médicos PF com receita de autônomo e estimar se passam do limite de nanoempreendedor. Preparar a inscrição e a emissão de documentos para janeiro de 2027 e reavaliar a migração para PJ.",
@@ -447,9 +448,13 @@
    {
     "nome": "Atlas Público – Receita cria a natureza jurídica 413-8 no CNPJ",
     "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-no-cnpj-a-natureza-juridica-413-8-para-106115"
+   },
+   {
+    "nome": "Receita Federal – RFB disponibiliza funcionalidades para PFAE (01/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
    }
   ],
-  "atualizadoEm": "2026-12-01"
+  "atualizadoEm": "2026-12-02"
  },
  {
   "id": "aliquota-referencia-2027",
@@ -486,7 +491,8 @@
    "26/11: a IFI (órgão do Senado) entregou a Braga nota técnica: sem as exceções da lei a CBS seria de 7,0% (as exceções somam 4,3 pontos, 1,9 dos alimentos); com a regra atual de exclusão do ICMS da base na média 2012-2021, 10,78% (10,55% a 11,12%). A IFI diz que são cenários, não proposta. Também em 26/11, Braga defendeu medir o hiato de conformidade a cada trimestre e falou em concluir o texto até 9/12 (fontes variam), e as frentes parlamentares defenderam na Fazenda CBS abaixo de 11,3% (Senado Notícias, DGABC, O Antagonista). Sem ato oficial.",
    "Segundo Contábeis e Mix Vale, o CGIBS calculou cerca de 12,3% para a CBS sem a premissa de redução da sonegação, contra 11,3% do TCU; o Senado decide até 15/12 e o relator Braga mira votar até 9/12.",
    "01/12/2026: segundo o Estadão (via Terra) e o Brasil 247, Braga tende a adotar o estudo do TCU com um 'freio de arrumação': Receita, Fazenda e TCU informariam à CAE o hiato de conformidade a cada trimestre, o que poderia levar a ajustes; ele questiona a anualidade. Relatório citado para 9/12 e decisão até 14/12 ou 15/12 (fontes variam). Ainda sem ato oficial.",
-   "01/12/2026: segundo Times Brasil, Forbes Brasil e Portal IN (nota técnica da IFI de 26/11), das exceções que somam 4,3 pontos na CBS, serviços e dispositivos de saúde respondem por 0,44 ponto (medicamentos 0,55; alimentos 1,9). São cenários da IFI, sem ato oficial."
+   "01/12/2026: segundo Times Brasil, Forbes Brasil e Portal IN (nota técnica da IFI de 26/11), das exceções que somam 4,3 pontos na CBS, serviços e dispositivos de saúde respondem por 0,44 ponto (medicamentos 0,55; alimentos 1,9). São cenários da IFI, sem ato oficial.",
+   "01/12/2026: segundo JOTA e Contábeis, Braga prevê recalcular a CBS com foco no hiato de conformidade de 15,9% do TCU e aprovar até 9/12; a resolução teria revisão trimestral e, pelos cenários da IFI, a alíquota ficaria entre 11,03% e 11,42%. Prazo formal: 15/12 (Agência Senado). Ainda sem ato oficial."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -631,9 +637,13 @@
    {
     "nome": "Times Brasil – Benefícios fiscais elevam alíquota da CBS de 7% para 11,3%",
     "url": "https://timesbrasil.com.br/brasil/economia-brasileira/beneficios-fiscais-elevam-aliquota-da-cbs-de-7-para-113/"
+   },
+   {
+    "nome": "JOTA – relator prevê recálculo e aprovação até 9 de dezembro",
+    "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro"
    }
   ],
-  "atualizadoEm": "2026-12-01"
+  "atualizadoEm": "2026-12-02"
  },
  {
   "id": "renda-lei-15270-dividendos",

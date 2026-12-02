@@ -1,5 +1,207 @@
 [
  {
+  "data": "2026-12-02",
+  "edicao": 35,
+  "resumo": "Para clientes médicos: a Receita liberou o aplicativo de CNPJ para pessoa física com atividade econômica (PFAE); o médico autônomo precisa se inscrever até 01/01/2027. No geral: Braga quer recalcular a CBS e votar até 9/12 (prazo formal 15/12), e cresce o pedido de adiamento, sem decisão do STF.",
+  "itens": [
+   {
+    "titulo": "Receita libera o aplicativo de inscrição no CNPJ da pessoa física com atividade econômica (PFAE): médico autônomo já pode se preparar para 2027",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "A Receita Federal informou, em 01/12, a disponibilização de funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE). Segundo a página oficial do CNPJ da Pessoa Física, a primeira versão do aplicativo (a partir de 30/11/2026) faz inscrição e alteração cadastral de profissionais autônomos e liberais, com login Gov.br; a segunda versão deve incluir baixa, consultas e comprovantes. A inscrição não transforma a pessoa física em empresa e o CPF continua existindo. A obrigação de inscrição e de emissão de documento fiscal vale a partir de 01/01/2027.",
+    "impacto": "Para o médico autônomo (PF) que é contribuinte de IBS/CBS, o CNPJ passa a ser necessário para emitir nota com IBS/CBS a partir de janeiro de 2027. A inscrição é feita pela Receita e, em alguns municípios (ex.: Belo Horizonte), depois na prefeitura. As notícias não detalham o enquadramento de cada médico: conferir no ato da Receita.",
+    "acao": "Listar os clientes médicos PF com receita de autônomo, confirmar se passam do limite de nanoempreendedor e agendar a inscrição no aplicativo da Receita (e na prefeitura, quando exigido) antes de janeiro de 2027.",
+    "prazo": "2027-01-01",
+    "fontes": [
+     {
+      "nome": "Receita Federal – RFB disponibiliza funcionalidades para PFAE (01/12/2026)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+     },
+     {
+      "nome": "Receita Federal – CNPJ da Pessoa Física",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Braga prevê recalcular a CBS com foco no hiato de conformidade (15,9% do TCU) e votar até 9/12; IFI vê cenários de 11,03% a 11,42%",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo o JOTA e o Contábeis (01/12), o relator Eduardo Braga (MDB-AM) quer recalcular a alíquota com modelos econômicos do Senado, concentrando a revisão no hiato de conformidade de 15,9% usado pelo TCU, e aprovar o tema até 9/12. Segundo a imprensa, a resolução teria revisão trimestral e, pelos cenários da IFI, a alíquota iria de 11,03% a 11,42%; Braga disse que o efeito, se houver, é marginal. Pela Agência Senado, o prazo para a resolução é 15/12; sem ela, vale o 11,3% do TCU. Tudo ainda sem ato oficial.",
+    "impacto": "A CBS de 2027 deve ficar perto de 11%, sem queda grande à vista. Vale simular com 11,3%, 11,0% e 11,4%. Para a saúde, a redução de 60% incide sobre a alíquota que for fixada.",
+    "acao": "Manter as simulações dos clientes médicos com a faixa de 11,0% a 11,4% e revisar quando o Senado votar a resolução.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "JOTA – Alíquota da CBS: relator prevê recálculo e aprovação até 9 de dezembro",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro"
+     },
+     {
+      "nome": "Contábeis – relator prevê recálculo e relatório até 9 de dezembro",
+      "url": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/"
+     },
+     {
+      "nome": "Senado Notícias – CAE debate redução da sonegação (prazo de 15/12)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/18/cae-debate-reducao-da-sonegacao-como-saida-para-baixar-aliquota-da-futura-cbs"
+     }
+    ]
+   },
+   {
+    "titulo": "Pressão por adiamento da CBS cresce: Abras pede cobrança em 2028 e setor digital quer 180 dias; ação no STF segue sem decisão",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo o Diário Campineiro, a Abras defende que 2027 seja de testes e que a cobrança efetiva da CBS fique para 01/01/2028. Segundo o Teletime (01/12), entidades de tecnologia pedem calendário público das definições pendentes e prazo mínimo de 180 dias de adaptação. No STF, a ação das confederações (CNA, CNC, CNT) foi distribuída ao ministro Toffoli em 26/11 e, pelas notícias encontradas, não há decisão. A equipe econômica resiste ao adiamento. Tudo sem ato oficial.",
+    "impacto": "Por ora vale o calendário: CBS cobrada de verdade em janeiro de 2027. Um adiamento exigiria lei ou decisão judicial, e nada disso existe ainda.",
+    "acao": "Não suspender a preparação dos clientes. Acompanhar a decisão do STF e a resolução do Senado.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Diário Campineiro – Abras propõe adiar cobrança da CBS",
+      "url": "https://diariocampineiro.com.br/abras-defende-que-2027-seja-dedicado-aos-testes-da-reforma-tributaria-e-propoe-adiar-cobranca-da-cbs/"
+     },
+     {
+      "nome": "Teletime – Setor digital teme descumprimento generalizado",
+      "url": "https://teletime.com.br/01/12/2026/reforma-tributaria-setor-digital/"
+     },
+     {
+      "nome": "STF – Confederações pedem adiamento de nova etapa da reforma",
+      "url": "https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: comissão mista da MP 1.399 (Imposto Seletivo) tem instalação marcada para 2/12, com relator ainda indefinido e 179 emendas",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo o Metrópoles, a instalação da comissão mista foi marcada para 2/12 (reportagens anteriores citavam 1º/12), em reunião semipresencial para eleger presidente e vice. A MP recebeu 179 emendas e a imprensa diverge sobre o relator. Ainda sem ato oficial; a MP precisa virar lei até 31/12 para valer em 2027.",
+    "impacto": "O Imposto Seletivo atinge produtos nocivos à saúde, não serviços médicos. O risco para clientes é de regra ainda mudar perto da virada do ano.",
+    "acao": "Acompanhar a instalação e o relator; sem providência imediata para os clientes médicos.",
+    "prazo": "2026-12-31",
+    "fontes": [
+     {
+      "nome": "Metrópoles – Congresso deve instalar comissão da MP do Imposto Seletivo",
+      "url": "https://www.metropoles.com/brasil/congresso-deve-instalar-comissao-da-mp-do-imposto-seletivo-na-terca-feira"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita abre consulta pública sobre os produtos da Zona Franca de Manaus que seguem com IPI em 2027; contribuições até 9/12",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-01",
+    "oQueMudou": "Segundo a Receita Federal, a consulta (de 01/12 a 09/12/2026) trata de listas preliminares de produtos da ZFM que continuarão sujeitos ao IPI a partir de 2027. As listas são consultivas e podem mudar.",
+    "impacto": "Afeta indústrias de Manaus e quem compra delas; sem efeito direto para serviços médicos.",
+    "acao": "Nenhuma para clientes médicos; avisar apenas clientes com compras da ZFM.",
+    "prazo": "2026-12-09",
+    "fontes": [
+     {
+      "nome": "Receita Federal – consulta pública sobre produtos da ZFM e IPI",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-02",
+    "evento": "Instalação da comissão mista da MP 1.399 (Imposto Seletivo): imprensa citava 1º/12 às 14h e, depois, 2/12 (sem ato oficial)."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Prazo citado por Durigan (\"duas semanas\", a partir de 23/11) para resolver a alíquota da CBS, a pauta fiscal e as indicações; é expectativa do ministro, sem ato oficial."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Releases 1 e 2 da NT 009 da NFS-e Nacional entram em produção, segundo o cronograma divulgado em 25/11 (Contábeis, Nota Gateway)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre produtos da ZFM e IPI em 2027 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Meta de Braga para concluir o texto sobre a alíquota da CBS, segundo a imprensa (outras fontes citam 14 ou 15/12; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre a IN do IR mínimo das altas rendas e de lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Prazo para o Senado fixar a alíquota de referência da CBS de 2027; se não houver resolução, vale a alíquota calculada pelo TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-01",
   "edicao": 34,
   "resumo": "Para clientes médicos: a IFI, órgão do Senado, estima que serviços e dispositivos de saúde pesam 0,44 ponto na CBS de 11,3% (ainda sem ato oficial). No geral: a Câmara cancelou a audiência de 2/12 com a Receita; o Senado segue com meta de votar a alíquota até 9/12 e prazo de 15/12.",
