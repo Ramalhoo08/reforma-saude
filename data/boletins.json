@@ -2,8 +2,113 @@
  {
   "data": "2026-12-03",
   "edicao": 36,
-  "resumo": "Sem fato novo específico para clientes médicos hoje. No geral: o TCU homologou a metodologia da CBS de 2028 e do redutor de compras públicas, e a comissão mista do Imposto Seletivo foi instalada com votação prevista para a próxima semana. Seguem pendentes a resolução do Senado sobre a CBS de 2027 (prazo 15/12) e o pedido de adiamento no STF, sem decisão.",
+  "resumo": "Para clientes médicos: o prazo das cooperativas para optar pelo regime específico de IBS/CBS termina em 15/12 e a OCB critica o novo decreto (nas cooperativas médicas, a base de cálculo). No geral: o Decreto 13.194 revisou o regulamento da CBS em 2/12; Toffoli deu 5 dias a governo e Congresso sobre o adiamento e a CNI pediu adiar para junho de 2027. Edição reforçada às 17h.",
   "itens": [
+   {
+    "titulo": "Prazo das cooperativas para optar pelo regime específico de IBS/CBS termina em 15/12/2026, por decisão judicial",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-02",
+    "oQueMudou": "Segundo a nota da Receita Federal sobre o Decreto 13.194 e a Resolução CGIBS nº 23 (2/12), o prazo foi ampliado e, em função de decisão judicial, a opção das cooperativas termina em 15/12/2026. A opção vale para 2027 e só se completa com o envio da lista de associados. Os resultados da pesquisa não trazem o texto da decisão; um site (Tributa) também cita 15/12.",
+    "impacto": "Cooperativas de trabalho médico e outras cooperativas de saúde têm menos de duas semanas para decidir pela alíquota zero nas operações com cooperados em 2027. Perder a data significa seguir o regime geral.",
+    "acao": "Listar as cooperativas clientes, confirmar se já registraram a opção e a listagem de associados no Portal de Serviços da Receita e fazer isso antes de 15/12. Conferir o texto do decreto e da nota no gov.br.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Receita Federal: MF e CGIBS aperfeiçoam regulamento da CBS e do IBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+     }
+    ]
+   },
+   {
+    "titulo": "Decreto 13.194 (2/12) revisa 81 artigos do regulamento da CBS; Resolução CGIBS nº 23 ajusta o IBS",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-02",
+    "oQueMudou": "O Decreto 13.194 altera o Decreto 12.955 (regulamento da CBS) e a Resolução CGIBS nº 23 trata do IBS. Pelas fontes oficiais e por escritórios que analisaram o texto: pagamento antecipado pode dispensar nota se o fornecimento ocorrer em até 5 dias; débito da antecipação lançado em documento emitido em até 5 dias; regras sobre substituição de nota com erro; crédito presumido do estoque de abertura exige memória de cálculo por item; doação com CBS destacada não gera crédito; quem recebeu ressarcimento de créditos não pode sair do regime regular do Simples. Parte das mudanças atinge planos de saúde (regime específico). Os resultados trazem só trechos; o detalhe depende do texto oficial.",
+    "impacto": "Empresas devem revisar a emissão de notas em adiantamentos e o cálculo do crédito sobre o estoque de 1º/1/2027. Para clientes médicos, vale checar o efeito nas operadoras e cooperativas com quem se relacionam e nos adiantamentos de convênio/particular.",
+    "acao": "Ler o Decreto 13.194 e a Resolução CGIBS 23, atualizar o checklist de notas e adiantamentos e orientar clientes com estoque (medicamentos, materiais) a guardar a memória de cálculo por item.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Planalto: Decreto 13.194/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+     },
+     {
+      "nome": "CGIBS: Resolução CGIBS nº 23/2026",
+      "url": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
+     },
+     {
+      "nome": "CGIBS: MF e CGIBS aperfeiçoam regulamentos",
+      "url": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica"
+     }
+    ]
+   },
+   {
+    "titulo": "OCB diz que o Decreto 13.194 pode inviabilizar cooperativas; nas cooperativas médicas o ponto é a base de cálculo",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-03",
+    "oQueMudou": "Segundo Canal Rural e Exame, o Sistema OCB afirma que o decreto mantém restrições ao ato cooperativo e pode afetar cerca de 29 milhões de pessoas (estimativa da própria OCB, com foco nas cooperativas de crédito). Uma das reportagens cita a base de cálculo como problema das cooperativas médicas, sem detalhar o mecanismo. Ainda sem resposta do governo nos resultados.",
+    "impacto": "Se a OCB não obtiver ajuste, cresce o risco de disputa judicial sobre a tributação das cooperativas médicas em 2027.",
+    "acao": "Acompanhar eventual ajuste do decreto antes de fechar a projeção de carga das cooperativas médicas clientes.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Canal Rural",
+      "url": "https://www.canalrural.com.br/diversos/reforma-tributaria-pode-inviabilizar-cooperativas-e-afetar-29-milhoes-de-brasileiros-alerta-ocb/"
+     },
+     {
+      "nome": "Exame",
+      "url": "https://exame.com/brasil/cooperativas-de-credito-tendem-a-desaparecer-diz-ocb-sobre-decreto-da-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Toffoli dá 5 dias a governo e Congresso sobre o pedido de adiamento da reforma (ADI 8053), sem decidir a liminar",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-03",
+    "oQueMudou": "Segundo O Liberal, ND Mais e Brasil 247, o despacho de 2/12 pediu informações em prazo comum de cinco dias e, depois, AGU e PGR têm três dias corridos cada uma. A ação das confederações CNA, CNC e CNT contesta o afastamento da anterioridade nonagesimal na fixação das alíquotas de referência. Não há liminar.",
+    "impacto": "A decisão sobre adiar a CBS pode sair em dezembro, perto de 1º/1/2027. Hoje o calendário segue valendo.",
+    "acao": "Manter o preparo para 2027 e não suspender ajustes de sistema à espera do STF.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "O Liberal",
+      "url": "https://www.oliberal.com/economia/toffoli-da-5-dias-a-governo-e-congresso-se-manifestarem-sobre-pedido-de-adiamento-da-tributaria-1.1200975"
+     },
+     {
+      "nome": "Brasil 247",
+      "url": "https://www.brasil247.com/economia/toffoli-ouve-governo-e-congresso-sobre-pedido-de-adiamento-da-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "CNI pede a Lula adiar a reforma para junho de 2027 ou, ao menos, seis meses de fiscalização só orientativa, sem multas",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-03",
+    "oQueMudou": "Segundo Exame, BM&C e Brasil 247, a CNI pediu a Lula e ao ministro Durigan o adiamento até junho de 2027 e fiscalização apenas orientativa de janeiro a junho. Segundo a reportagem, o governo não sinalizou adiar. Ainda sem ato oficial.",
+    "impacto": "Aumenta a pressão por adiamento ou carência, mas o calendário oficial (CBS em 1º/1/2027) segue valendo, com o programa de conformidade que já afasta multa por erro de boa-fé.",
+    "acao": "Seguir o calendário oficial e explicar aos clientes o que o programa de conformidade já protege.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Exame",
+      "url": "https://exame.com/economia/cni-pede-a-lula-adiamento-da-reforma-tributaria-para-junho-de-2027/"
+     },
+     {
+      "nome": "BM&C News",
+      "url": "https://bmcnews.com.br/economia/cni-pede-adiamento-da-reforma-tributaria-para-junho-de-2027-e-defende-periodo-sem-multas/"
+     }
+    ]
+   },
    {
     "titulo": "TCU homologa por unanimidade a metodologia da CBS de 2028 e do redutor de compras públicas (aprovação já ocorrida em 2/12)",
     "alcance": "geral",
@@ -58,7 +163,11 @@
    },
    {
     "data": "2026-12-07",
-    "evento": "Releases 1 e 2 da NT 009 da NFS-e Nacional entram em produção, segundo o cronograma divulgado em 25/11 (Contábeis, Nota Gateway)."
+    "evento": "Releases 1, 2 e 3 da NT 009 da NFS-e Nacional entram em produção; o Release 4 (com evoluções do Simples) está previsto para 24/12 (cronograma do Comitê Gestor da NFS-e, segundo Carmelitas e outros)."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Em torno desta data vence o prazo de 5 dias de governo e Congresso no STF (ADI 8053); depois AGU e PGR têm 3 dias cada (segundo imprensa)."
    },
    {
     "data": "2026-12-08",
@@ -89,6 +198,10 @@
     "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
    },
    {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
     "data": "2026-12-17",
     "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
    },
@@ -99,6 +212,10 @@
    {
     "data": "2026-12-20",
     "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
    },
    {
     "data": "2026-12-31",
