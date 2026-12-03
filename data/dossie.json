@@ -497,7 +497,8 @@
    "Segundo Contábeis e Mix Vale, o CGIBS calculou cerca de 12,3% para a CBS sem a premissa de redução da sonegação, contra 11,3% do TCU; o Senado decide até 15/12 e o relator Braga mira votar até 9/12.",
    "01/12/2026: segundo o Estadão (via Terra) e o Brasil 247, Braga tende a adotar o estudo do TCU com um 'freio de arrumação': Receita, Fazenda e TCU informariam à CAE o hiato de conformidade a cada trimestre, o que poderia levar a ajustes; ele questiona a anualidade. Relatório citado para 9/12 e decisão até 14/12 ou 15/12 (fontes variam). Ainda sem ato oficial.",
    "01/12/2026: segundo Times Brasil, Forbes Brasil e Portal IN (nota técnica da IFI de 26/11), das exceções que somam 4,3 pontos na CBS, serviços e dispositivos de saúde respondem por 0,44 ponto (medicamentos 0,55; alimentos 1,9). São cenários da IFI, sem ato oficial.",
-   "01/12/2026: segundo JOTA e Contábeis, Braga prevê recalcular a CBS com foco no hiato de conformidade de 15,9% do TCU e aprovar até 9/12; a resolução teria revisão trimestral e, pelos cenários da IFI, a alíquota ficaria entre 11,03% e 11,42%. Prazo formal: 15/12 (Agência Senado). Ainda sem ato oficial."
+   "01/12/2026: segundo JOTA e Contábeis, Braga prevê recalcular a CBS com foco no hiato de conformidade de 15,9% do TCU e aprovar até 9/12; a resolução teria revisão trimestral e, pelos cenários da IFI, a alíquota ficaria entre 11,03% e 11,42%. Prazo formal: 15/12 (Agência Senado). Ainda sem ato oficial.",
+   "02/12/2026: segundo Mix Vale, Brasil 247 e Agora Litoral, o TCU homologou por unanimidade a metodologia da CBS de 2028 e do redutor de compras públicas (mesma estrutura de 2027, com ajustes sobre evasão); sem número de 2028 e sem acórdão publicado ainda. A alíquota de 2027 segue em 11,3% até a resolução do Senado (15/12). Ainda sem ato oficial do Senado."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -646,9 +647,13 @@
    {
     "nome": "JOTA – relator prevê recálculo e aprovação até 9 de dezembro",
     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro"
+   },
+   {
+    "nome": "Mix Vale – TCU aprova por unanimidade metodologia da CBS de 2028 e redutor de compras públicas",
+    "url": "https://www.mixvale.com.br/2026/12/02/tcu-aprova-por-unanimidade-metodologia-da-cbs-de-2028-e-redutor-de-compras-publicas/"
    }
   ],
-  "atualizadoEm": "2026-12-02"
+  "atualizadoEm": "2026-12-03"
  },
  {
   "id": "renda-lei-15270-dividendos",
