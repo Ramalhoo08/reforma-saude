@@ -230,7 +230,8 @@
    "25/11/2026: segundo o NSC Total, liminar da 6ª Vara da Fazenda Pública do DF (22/10/2026) suspendeu o prazo de 31/10 de opção pelo regime específico para as cooperativas do Sistema OCB, até a publicação dos percentuais de crédito presumido de 2027, da revisão do regulamento do IBS e da resolução do Senado sobre a alíquota; depois, novo prazo de igual duração. Cooperativas fora da OCB seguem o prazo original. Decisão provisória, texto não lido.",
    "30/11/2026: segundo a Fenacon, a Produção Restrita da DeRE passou a receber eventos transacionais (retorno D-9209), só para testes; envios não geram efeito fiscal e apenas a regra do campo de ambiente está ativa. A obrigação é das operadoras, não dos prestadores (Contábeis).",
    "02/12/2026: segundo o Contábeis, o Ato Técnico Conjunto nº 13 (30/11/2026) aprovou a versão 1.4.0 da documentação técnica da DeRE, com documentação eletrônica interativa no portal do CGIBS. Texto do ato não lido.",
-   "02/12/2026: nota da Receita sobre o Decreto 13.194 e a Resolução CGIBS 23 informa que, em função de decisão judicial, a opção das cooperativas pelo regime específico termina em 15/12/2026. O Sistema OCB critica o decreto (segundo Canal Rural e Exame); nas cooperativas médicas, o ponto citado é a base de cálculo, sem detalhe. Texto do decreto não lido diretamente."
+   "02/12/2026: nota da Receita sobre o Decreto 13.194 e a Resolução CGIBS 23 informa que, em função de decisão judicial, a opção das cooperativas pelo regime específico termina em 15/12/2026. O Sistema OCB critica o decreto (segundo Canal Rural e Exame); nas cooperativas médicas, o ponto citado é a base de cálculo, sem detalhe. Texto do decreto não lido diretamente.",
+   "03/12/2026: segundo Gazeta do Povo e Sem Pauta News, a OCB diz que, para cooperativas de saúde, o decreto impede deduzir da base os repasses a médicos e dentistas cooperados; o governo afirma que não cria tributo nem aumenta a carga. Sem ato de ajuste; texto do decreto não lido diretamente."
   ],
   "impacto": "A relação clínica–operadora não muda na forma de faturar, mas a nota passa a ter IBS/CBS, a glosa não paga sai da base do prestador e a operadora passa a controlar mais os documentos (manifestação do adquirente na NFS-e). Médicos cooperados e cooperativas médicas precisam decidir sobre o regime das cooperativas até 31/10/2026.",
   "acao": "Para clientes que faturam a operadoras: revisar contratos e tabelas, alinhar o tratamento das glosas e avisar que a operadora poderá contestar a NFS-e. Para operadoras e cooperativas obrigadas à DeRE: programar a 1ª entrega mensal para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027, conferindo a data no Ato Conjunto nº 7. Para cooperativas do Sistema OCB, o prazo de opção está suspenso por liminar; confirmar o registro na OCB e acompanhar os atos pendentes.",
@@ -283,9 +284,13 @@
    {
     "nome": "Receita Federal: MF e CGIBS aperfeiçoam regulamento da CBS e do IBS",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+   },
+   {
+    "nome": "Sem Pauta News: cooperativas consideram decreto uma ameaça",
+    "url": "https://sempauta.com.br/noticia/54195/reforma-tributaria-cooperativas-consideram-decreto-uma-ameaca-a-29-milhoes-de-pessoas-cooperadas.html"
    }
   ],
-  "atualizadoEm": "2026-12-03"
+  "atualizadoEm": "2026-12-04"
  },
  {
   "id": "simples-nacional-ibs-cbs",
@@ -304,7 +309,8 @@
    "Em 11/11, segundo BPMoney, a Receita anunciou adiar para março de 2027 a exigência de NF-e e NFC-e no novo modelo para o Simples que vende mercadorias; a NFS-e de serviços não muda. Ainda sem ato oficial.",
    "Em 13/11/2026 a Receita informou que o PGDAS-D foi atualizado para a reforma a partir dos períodos 11/2026 e 12/2026: competência obrigatória em 2027, folha de 12 meses (FS12) obrigatória e Defis dentro do PGDAS-D, de janeiro a março.",
    "Em 18/11/2026 a Receita informou 657.355 pedidos de opção pelo Simples (376.551 deferidos, 280.804 indeferidos) e 1.090.080 pelo regime regular de IBS/CBS; 30.370 cancelamentos do regime regular até então.",
-   "24/11/2026: Resolução CGSN nº 196 (de 16/11) reescreve os Anexos I a V com IBS e CBS para 2027, reconhece a receita na emissão do documento fiscal, leva à apuração de dezembro/2026 os valores não recebidos do regime de caixa, exige separar a receita de contratos públicos e faz prevalecer o PGDAS-D em divergência com os documentos fiscais (Receita, Atlas Público)."
+   "24/11/2026: Resolução CGSN nº 196 (de 16/11) reescreve os Anexos I a V com IBS e CBS para 2027, reconhece a receita na emissão do documento fiscal, leva à apuração de dezembro/2026 os valores não recebidos do regime de caixa, exige separar a receita de contratos públicos e faz prevalecer o PGDAS-D em divergência com os documentos fiscais (Receita, Atlas Público).",
+   "03/12/2026: o módulo de Receitas Brutas Anteriores do PGDAS-D permite conferir receita e folha de dez/2025 a nov/2026 até 20/12/2026 (roteiro da Receita de 1º/12); correções de dados vindos do PGDAS-D exigem retificar a declaração."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -353,9 +359,13 @@
    {
     "nome": "Receita Federal – CGSN publica novas regras para o Simples e para a transição (24/11/2026)",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   },
+   {
+    "nome": "Receita Federal – Roteiro do Módulo de Receitas Brutas Anteriores",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf"
    }
   ],
-  "atualizadoEm": "2026-11-24"
+  "atualizadoEm": "2026-12-04"
  },
  {
   "id": "creditos-split-payment",

@@ -1,5 +1,189 @@
 [
  {
+  "data": "2026-12-04",
+  "edicao": 37,
+  "resumo": "Para clientes médicos: a OCB detalha que o Decreto 13.194 impede as cooperativas de saúde de deduzir os repasses a médicos da base (o governo diz que não há aumento de carga; prazo de opção até 15/12), e Lula descarta mexer nos pisos de saúde e educação na nova PEC. No geral: a Receita libera o módulo de receitas anteriores do PGDAS-D (conferência até 20/12). Sem novidade sobre a alíquota da CBS no Senado nem decisão do STF até agora.",
+  "itens": [
+   {
+    "titulo": "Fato novo: OCB detalha que o Decreto 13.194 impede cooperativas de saúde de deduzir da base os repasses a médicos; governo diz que não há aumento de carga",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-03",
+    "oQueMudou": "Segundo a cobertura da reação da OCB (Gazeta do Povo, Sem Pauta News), para as cooperativas de saúde o decreto impede a dedução da base de cálculo dos valores repassados a médicos e dentistas cooperados pelos atendimentos. O governo (Receita e CGIBS) afirma que os atos não criam tributo nem aumentam a carga. A OCB diz que seguirá pedindo ajustes ao governo, ao CGIBS e ao Congresso e alerta para judicialização. Ainda sem ato oficial de ajuste; o texto do decreto não foi lido diretamente.",
+    "impacto": "Se a leitura da OCB estiver certa, a base de IBS/CBS das cooperativas médicas fica maior em 2027, o que muda a decisão entre o regime específico e o regime geral e o repasse ao cooperado.",
+    "acao": "Cooperativas médicas clientes: ler o decreto e simular a carga com e sem a dedução dos repasses antes de 15/12 (fim do prazo de opção). Acompanhar eventual ajuste do decreto.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Gazeta do Povo: Decreto favorece bancos e ameaça cooperativas de crédito (reação da OCB)",
+      "url": "https://www.gazetadopovo.com.br/economia-cooperativa/decreto-de-lula-favorece-bancos-e-ameaca-inviabilizar-cooperativas-de-credito/"
+     },
+     {
+      "nome": "Sem Pauta News: cooperativas consideram decreto uma ameaça a 29 milhões de cooperados",
+      "url": "https://sempauta.com.br/noticia/54195/reforma-tributaria-cooperativas-consideram-decreto-uma-ameaca-a-29-milhoes-de-pessoas-cooperadas.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Lula descarta mexer nos pisos de saúde e educação na nova PEC de ajuste fiscal",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-03",
+    "oQueMudou": "Segundo SBT News, Diário de Pernambuco e BM&C, Lula decidiu não incluir mudanças nos pisos de saúde e educação na nova PEC. A ideia descartada atrelava o reajuste dessas verbas ao arcabouço fiscal (alta real de 0,6% a 2,5%). No lugar, a PEC prevê corte linear de 30% nas emendas parlamentares. Ainda sem ato oficial: a PEC não foi apresentada nos resultados.",
+    "impacto": "Reduz o risco para o orçamento público da saúde (e para quem depende de repasses do SUS), mas o texto da PEC ainda pode mudar. Não altera diretamente IBS/CBS.",
+    "acao": "Acompanhar a apresentação da PEC e avisar clientes que dependem de repasses públicos (Santas Casas, hospitais, clínicas conveniadas ao SUS) só se o texto final mexer nos pisos.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "SBT News: Ajuste fiscal: Lula rejeita alterar piso de saúde e educação",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-lula-barra-mudancas-em-saude-e-educacao"
+     },
+     {
+      "nome": "Diário de Pernambuco: Lula descarta limitar pisos da saúde e da educação",
+      "url": "https://diariodepernambuco.com.br/brasil/2026/12/11730692-lula-descarta-limitar-pisos-da-saude-e-da-educacao-no-ajuste-fiscal.html"
+     },
+     {
+      "nome": "BM&C News: Lula retira saúde e educação das discussões da nova PEC",
+      "url": "https://bmcnews.com.br/economia/lula-retira-saude-e-educacao-das-discussoes-sobre-nova-pec-de-ajuste-fiscal/"
+     }
+    ]
+   },
+   {
+    "titulo": "PGDAS-D: Receita libera o módulo de Receitas Brutas Anteriores; empresas do Simples têm até 20/12 para conferir os dados de dez/2025 a nov/2026",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-03",
+    "oQueMudou": "Segundo o roteiro da Receita de 1º/12 e a manchete da Receita de 3/12, o módulo de receitas anteriores do PGDAS-D passou a ser usado para confirmar, corrigir ou completar receita bruta e folha de dezembro/2025 a novembro/2026, até 20/12/2026. Os dados são puxados do PGDAS-D, da EFD-Contribuições e do eSocial; o que veio do PGDAS-D só se corrige retificando a declaração do período. A data exata de entrada em produção não foi confirmada na pesquisa.",
+    "impacto": "Esses dados alimentam o cálculo mensal do Simples em 2027 (alíquota efetiva e folha de 12 meses). Clínicas do Simples com dado errado podem pagar a mais ou a menos.",
+    "acao": "Entrar no módulo para cada cliente do Simples, conferir receita e folha dos 12 meses, retificar PGDAS-D quando necessário e concluir até 20/12.",
+    "prazo": "2026-12-20",
+    "fontes": [
+     {
+      "nome": "Receita Federal: Módulo de Receitas Anteriores do PGDAS-D entra em produção",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+     },
+     {
+      "nome": "Receita Federal: Roteiro do Módulo de Receitas Brutas Anteriores à Opção",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-07",
+    "evento": "Prazo citado por Durigan (\"duas semanas\", a partir de 23/11) para resolver a alíquota da CBS, a pauta fiscal e as indicações; é expectativa do ministro, sem ato oficial."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Releases 1, 2 e 3 da NT 009 da NFS-e Nacional entram em produção; o Release 4 (com evoluções do Simples) está previsto para 24/12 (cronograma do Comitê Gestor da NFS-e, segundo Carmelitas e outros)."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Em torno desta data vence o prazo de 5 dias de governo e Congresso no STF (ADI 8053); depois AGU e PGR têm 3 dias cada (segundo imprensa)."
+   },
+   {
+    "data": "2026-12-08",
+    "evento": "Possível votação na comissão mista da MP 1.399 (Imposto Seletivo), segundo a imprensa (fontes divergem; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre produtos da ZFM e IPI em 2027 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Meta de Braga para concluir o texto sobre a alíquota da CBS, segundo a imprensa (outras fontes citam 14 ou 15/12; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre a IN do IR mínimo das altas rendas e de lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Prazo para o Senado fixar a alíquota de referência da CBS de 2027; se não houver resolução, vale a alíquota calculada pelo TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-03",
   "edicao": 36,
   "resumo": "Para clientes médicos: o prazo das cooperativas para optar pelo regime específico de IBS/CBS termina em 15/12 e a OCB critica o novo decreto (nas cooperativas médicas, a base de cálculo). No geral: o Decreto 13.194 revisou o regulamento da CBS em 2/12; Toffoli deu 5 dias a governo e Congresso sobre o adiamento e a CNI pediu adiar para junho de 2027. Edição reforçada às 17h.",
