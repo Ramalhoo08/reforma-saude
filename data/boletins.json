@@ -2,8 +2,25 @@
  {
   "data": "2026-12-04",
   "edicao": 37,
-  "resumo": "Para clientes médicos: a OCB detalha que o Decreto 13.194 impede as cooperativas de saúde de deduzir os repasses a médicos da base (o governo diz que não há aumento de carga; prazo de opção até 15/12), e Lula descarta mexer nos pisos de saúde e educação na nova PEC. No geral: a Receita libera o módulo de receitas anteriores do PGDAS-D (conferência até 20/12). Sem novidade sobre a alíquota da CBS no Senado nem decisão do STF até agora.",
+  "resumo": "Para clientes médicos: a OCB detalha que o Decreto 13.194 impede as cooperativas de saúde de deduzir os repasses a médicos da base (o governo diz que não há aumento de carga; prazo de opção até 15/12), e Lula descarta mexer nos pisos de saúde e educação na nova PEC. No geral: a CAE do Senado votará a alíquota da CBS na terça (8/12) e a Receita libera o módulo de receitas anteriores do PGDAS-D (conferência até 20/12). Sem decisão do STF até agora.",
   "itens": [
+   {
+    "titulo": "Fato novo: CAE do Senado põe a alíquota de referência da CBS em votação na terça (8/12), às 10h; relator ainda não apresentou parecer",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-04",
+    "oQueMudou": "Segundo o Senado Notícias, o cálculo da alíquota da CBS é o primeiro item da pauta da Comissão de Assuntos Econômicos (CAE) de terça-feira, 8/12, às 10h. O relator, Eduardo Braga (MDB-AM), ainda não apresentou o parecer. Depois da CAE, a definição vai ao Plenário do Senado. O TCU calculou 11,3468% (11,3%) e, sem resolução do Senado até 15/12, vale o número do TCU (segundo a imprensa). Ainda sem ato oficial do Senado sobre o percentual.",
+    "impacto": "O percentual que valerá em 2027 pode ser conhecido já na semana que vem. Para as empresas do regime regular, muda a base das simulações. Para clínicas e consultórios, a redução de 60% incide sobre essa referência, e o número final altera o custo dos serviços de saúde tributados.",
+    "acao": "Acompanhar a CAE de 8/12 e o Plenário; manter as simulações dos clientes médicos com 11,3% e refazer se o Senado fixar outro percentual.",
+    "prazo": "2026-12-08",
+    "fontes": [
+     {
+      "nome": "Senado Notícias – Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+     }
+    ]
+   },
    {
     "titulo": "Fato novo: OCB detalha que o Decreto 13.194 impede cooperativas de saúde de deduzir da base os repasses a médicos; governo diz que não há aumento de carga",
     "alcance": "saúde",
@@ -84,6 +101,10 @@
    {
     "data": "2026-12-07",
     "evento": "Em torno desta data vence o prazo de 5 dias de governo e Congresso no STF (ADI 8053); depois AGU e PGR têm 3 dias cada (segundo imprensa)."
+   },
+   {
+    "data": "2026-12-08",
+    "evento": "Terça, às 10h: a CAE do Senado tem na pauta a votação da alíquota de referência da CBS de 2027; o relator Braga ainda não apresentou parecer (Senado Notícias)."
    },
    {
     "data": "2026-12-08",
