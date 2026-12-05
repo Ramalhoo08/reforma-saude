@@ -1,0 +1,20 @@
+# fenacon
+Fonte: https://fenacon.org.br/reforma-tributaria/
+
+[4 de dezembro de 2026 Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS](https://fenacon.org.br/reforma-tributaria/programa-de-conformidade-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs/)
+[4 de dezembro de 2026 DeRE: ambiente de produção beta começa a receber eventos mensais nesta sexta-feira (4)](https://fenacon.org.br/reforma-tributaria/dere-ambiente-de-producao-beta-comeca-a-receber-eventos-mensais-nesta-sexta-feira-4/)
+[4 de dezembro de 2026 Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte](https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/)
+[4 de dezembro de 2026 Reforma Tributária pelo Brasil realiza edição em Minas Gerais](https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-em-minas-gerais/)
+[4 de dezembro de 2026 Receita Federal e CGIBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS](https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/)
+[3 de dezembro de 2026 Governo publica alterações nos regulamentos do IBS e da CBS](https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/)
+[3 de dezembro de 2026 Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária](https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/)
+[3 de dezembro de 2026 Reforma tributária: pleito defendido pela CNC é atendido](https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/)
+[3 de dezembro de 2026 Congresso instala comissão para analisar o Imposto Seletivo de 2027](https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/)
+[2 de dezembro de 2026 CBS aparece em mais notas, mas adesão de empresas avança pouco](https://fenacon.org.br/noticias/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco/)
+[2 de dezembro de 2026 Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027](https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/)
+[1 de dezembro de 2026 Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE](https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/)
+[28 de setembro de 2026 Receita Federal esclarece regras para isenção de ganho de capital na venda de imóveis residenciais](https://fenacon.org.br/noticias/receita-federal-esclarece-regras-para-isencao-de-ganho-de-capital-na-venda-de-imoveis-residenciais/)
+[26 de outubro de 2026 Governo vai apresentar projeto de lei para perdoar dívidas dos setores de eventos, bares e restaurantes](https://fenacon.org.br/noticias/governo-vai-apresentar-projeto-de-lei-para-perdoar-dividas-dos-setores-de-eventos-bares-e-restaurantes/)
+[17 de setembro de 2026 Novo cálculo da receita bruta apurada no Simples Nacional](https://fenacon.org.br/reforma-tributaria/novo-calculo-da-receita-bruta-apurada-no-simples-nacional/)
+[22 de outubro de 2026 Projeto dobra limite de isenção de Imposto de Renda na venda de bens de pequeno valor](https://fenacon.org.br/noticias/projeto-dobra-limite-de-isencao-de-imposto-de-renda-na-venda-de-bens-de-pequeno-valor/)
+[6 de outubro de 2026 Receita Federal e PGFN abrem transação para débitos relacionados à multa substitutiva da pena de perdimento](https://fenacon.org.br/noticias/receita-federal-e-pgfn-abrem-transacao-para-debitos-relacionados-a-multa-substitutiva-da-pena-de-perdimento/)
