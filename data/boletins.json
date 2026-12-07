@@ -2,7 +2,7 @@
  {
   "data": "2026-12-07",
   "edicao": 38,
-  "resumo": "Para os clientes médicos, nada específico do setor hoje; o mais próximo é a corrida pela alíquota da CBS, com votação na CAE do Senado marcada para terça (8/12). No geral: a Fiesp promete recorrer para adiar a reforma, Appy sugere até nove meses de testes, o Simples ganhou regra que impede voltar ao DAS após ressarcimento e a Receita flexibilizou a NF-e.",
+  "resumo": "Para os clientes médicos, nada específico do setor hoje; o mais próximo é a corrida pela alíquota da CBS, com votação na CAE do Senado marcada para terça (8/12). No geral: a Receita promete cerca de 30 atos conjuntos com o CGIBS já nesta semana, a Fiesp promete recorrer para adiar a reforma, Appy sugere até nove meses de testes e o Simples ganhou regra que impede voltar ao DAS após ressarcimento.",
   "itens": [
    {
     "titulo": "Prazo de 5 dias no STF vence por volta de hoje e a Fiesp promete recorrer para adiar a reforma em um ano",
@@ -60,6 +60,27 @@
      {
       "nome": "Receita Federal – Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita e Comitê Gestor do IBS devem publicar cerca de 30 atos conjuntos da reforma já nesta semana, segundo integrantes da Receita",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-07",
+    "oQueMudou": "Segundo o portal Reformatributaria.com, integrantes da Receita disseram nesta segunda (7/12) que o órgão deve publicar cerca de 30 atos conjuntos com o Comitê Gestor do IBS a partir desta semana, para as regras ficarem definidas antes de janeiro. O Conselho Superior do CGIBS já aprovou vários textos. Entre os temas estão o crédito presumido do produtor rural e o setor imobiliário. O regulamento da CBS cita 112 vezes o ato conjunto, e nem todos serão editados agora. Ainda sem ato oficial publicado no Diário Oficial.",
+    "impacto": "Empresas em geral podem receber regras operacionais (documentos fiscais, créditos, obrigações) em cima da hora, a poucas semanas de 1º/01/2027. Para clínicas e consultórios, o risco é ajustar sistema e rotina com pouco prazo.",
+    "acao": "Acompanhar o Diário Oficial e a página de atos conjuntos do CGIBS nesta semana, avisar os clientes médicos sobre qualquer ato que mexa em nota fiscal, crédito ou Simples e revisar o checklist de 2027.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Reformatributaria.com",
+      "url": "https://www.reformatributaria.com/governo/receita-e-comite-gestor-devem-publicar-muitos-atos-conjuntos-sobre-a-reforma-a-partir-desta-semana"
+     },
+     {
+      "nome": "CGIBS - Atos Conjuntos",
+      "url": "https://cgibs.gov.br/atos-conjuntos"
      }
     ]
    },
