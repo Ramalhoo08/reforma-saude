@@ -12,7 +12,8 @@
    "A LC 214/2025 institui IBS, CBS e Imposto Seletivo; a LC 227/2026 (antigo PLP 108/2024, de 13/01/2026) institui o Comitê Gestor do IBS (CGIBS) e altera a LC 214.",
    "Regulamentos publicados: Decreto 12.955, de 29/04/2026 (CBS), e Resolução CGIBS nº 6, de 30/04/2026 (IBS).",
    "26/11/2026: CNA, CNC e CNT pediram ao STF (ação com Toffoli como relator) adiar a cobrança da CBS e do IBS; a OAB aprovou atuar no STF por 12 meses de adiamento. Sem decisão; o governo diz que não pretende adiar (segundo imprensa).",
-   "02/12/2026: Toffoli (ADI 8053) deu 5 dias a governo e Congresso, depois 3 dias a AGU e PGR, sem decidir a liminar. 03/12: a CNI pediu a Lula adiar a reforma para junho de 2027 ou ter seis meses de fiscalização sem multas; o governo não sinalizou adiar (segundo imprensa). Decreto 13.194/2026 revisou o regulamento da CBS em 2/12."
+   "02/12/2026: Toffoli (ADI 8053) deu 5 dias a governo e Congresso, depois 3 dias a AGU e PGR, sem decidir a liminar. 03/12: a CNI pediu a Lula adiar a reforma para junho de 2027 ou ter seis meses de fiscalização sem multas; o governo não sinalizou adiar (segundo imprensa). Decreto 13.194/2026 revisou o regulamento da CBS em 2/12.",
+   "04/12/2026: a Fiesp anunciou que vai recorrer para adiar a reforma para janeiro de 2028; em 6/12 Appy defendeu até nove meses de testes sem cobrança. Governo diz que não cogita adiar; sem ato oficial e sem manifestação de AGU ou Congresso no STF até esta data (segundo imprensa)."
   ],
   "impacto": "Até o fim de 2028 o cliente médico convive com o ISS municipal e com o IBS/CBS ao mesmo tempo: duas apurações, dois conjuntos de regras e notas mais complexas. A partir de 2027 o PIS/Cofins sai e a CBS entra, o que muda o preço e a margem dos serviços.",
   "acao": "Montar para cada cliente uma linha do tempo 2026–2033 com os tributos de cada ano. Revisar contratos de longo prazo (convênios, prestação a hospitais) para incluir cláusula de repasse ou reequilíbrio por mudança tributária.",
@@ -53,9 +54,17 @@
    {
     "nome": "Decreto nº 13.194/2026 (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+   },
+   {
+    "nome": "Jovem Pan – Fiesp promete recorrer para adiar a reforma",
+    "url": "https://jovempan.com.br/economia/fiesp-promete-recorrer-para-adiar-em-um-ano-entrada-em-vigor-da-reforma-tributaria/"
+   },
+   {
+    "nome": "TMC – Appy defende mais tempo para testes",
+    "url": "https://tmc.com.br/economia/appy-trabuco-reforma-tributaria-extensao-testes/"
    }
   ],
-  "atualizadoEm": "2026-12-03"
+  "atualizadoEm": "2026-12-07"
  },
  {
   "id": "ano-teste-2026-obrigacoes",
@@ -310,7 +319,8 @@
    "Em 13/11/2026 a Receita informou que o PGDAS-D foi atualizado para a reforma a partir dos períodos 11/2026 e 12/2026: competência obrigatória em 2027, folha de 12 meses (FS12) obrigatória e Defis dentro do PGDAS-D, de janeiro a março.",
    "Em 18/11/2026 a Receita informou 657.355 pedidos de opção pelo Simples (376.551 deferidos, 280.804 indeferidos) e 1.090.080 pelo regime regular de IBS/CBS; 30.370 cancelamentos do regime regular até então.",
    "24/11/2026: Resolução CGSN nº 196 (de 16/11) reescreve os Anexos I a V com IBS e CBS para 2027, reconhece a receita na emissão do documento fiscal, leva à apuração de dezembro/2026 os valores não recebidos do regime de caixa, exige separar a receita de contratos públicos e faz prevalecer o PGDAS-D em divergência com os documentos fiscais (Receita, Atlas Público).",
-   "03/12/2026: o módulo de Receitas Brutas Anteriores do PGDAS-D permite conferir receita e folha de dez/2025 a nov/2026 até 20/12/2026 (roteiro da Receita de 1º/12); correções de dados vindos do PGDAS-D exigem retificar a declaração."
+   "03/12/2026: o módulo de Receitas Brutas Anteriores do PGDAS-D permite conferir receita e folha de dez/2025 a nov/2026 até 20/12/2026 (roteiro da Receita de 1º/12); correções de dados vindos do PGDAS-D exigem retificar a declaração.",
+   "03/12/2026: segundo Mixvale e Contábeis, novos regulamentos vedam a volta ao DAS (para IBS/CBS) de quem recebeu ressarcimento de créditos no ano corrente ou no anterior (art. 40-E); o cancelamento da opção pelo regime regular segue até 20/12/2026."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -363,9 +373,13 @@
    {
     "nome": "Receita Federal – Roteiro do Módulo de Receitas Brutas Anteriores",
     "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf"
+   },
+   {
+    "nome": "Mixvale – Decreto veda saída do Simples após ressarcimento de IBS e CBS",
+    "url": "https://www.mixvale.com.br/2026/12/03/decreto-veda-saida-do-simples-nacional-apos-ressarcimento-de-ibs-e-cbs/"
    }
   ],
-  "atualizadoEm": "2026-12-04"
+  "atualizadoEm": "2026-12-07"
  },
  {
   "id": "creditos-split-payment",

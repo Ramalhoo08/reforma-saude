@@ -1,5 +1,206 @@
 [
  {
+  "data": "2026-12-07",
+  "edicao": 38,
+  "resumo": "Para os clientes médicos, nada específico do setor hoje; o mais próximo é a corrida pela alíquota da CBS, com votação na CAE do Senado marcada para terça (8/12). No geral: a Fiesp promete recorrer para adiar a reforma, Appy sugere até nove meses de testes, o Simples ganhou regra que impede voltar ao DAS após ressarcimento e a Receita flexibilizou a NF-e.",
+  "itens": [
+   {
+    "titulo": "Prazo de 5 dias no STF vence por volta de hoje e a Fiesp promete recorrer para adiar a reforma em um ano",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-04",
+    "oQueMudou": "Segundo a imprensa (Jovem Pan), a Fiesp anunciou em 4/12 que vai recorrer ao Congresso, ao STF e ao governo para adiar a entrada em vigor da reforma de janeiro de 2027 para janeiro de 2028, alegando que faltam a alíquota da CBS e as regras de recolhimento, compensação e notas. O ministro Durigan diz que o governo não cogita adiar, só ajustar. Na ADI 8053, a busca de hoje não achou manifestação de AGU ou Congresso; Toffoli ainda não decidiu a liminar. Tudo sem ato oficial.",
+    "impacto": "Nenhum adiamento está decidido: o calendário de 2027 segue valendo. Para as empresas, incluindo clínicas e consultórios, o risco é preparar o sistema e não saber a alíquota final até 15/12.",
+    "acao": "Manter o cronograma de 2027 com os clientes e não suspender a adequação das notas e do cadastro à espera de adiamento. Acompanhar a decisão do STF.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Jovem Pan – Fiesp promete recorrer para adiar em um ano a reforma",
+      "url": "https://jovempan.com.br/economia/fiesp-promete-recorrer-para-adiar-em-um-ano-entrada-em-vigor-da-reforma-tributaria/"
+     },
+     {
+      "nome": "Gazeta do Povo – Toffoli cobra governo e Congresso",
+      "url": "https://www.gazetadopovo.com.br/economia/toffoli-cobra-governo-e-congresso-sobre-acao-para-adiar-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Simples: decreto veda a volta ao DAS de quem recebeu ressarcimento de IBS/CBS; cancelar a opção pelo regime regular vai até 20/12",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-03",
+    "oQueMudou": "Segundo o Mixvale e o Contábeis, novos regulamentos esclarecem que a empresa que recebeu ressarcimento de créditos de IBS ou CBS no ano corrente ou no anterior não pode voltar a recolher esses tributos dentro do DAS: continua no Simples para os demais tributos, mas mantém IBS e CBS no regime regular enquanto durar o impedimento (art. 40-E do regulamento do Simples). O prazo para cancelar a opção pelo regime regular segue até 20/12/2026.",
+    "impacto": "Quem optou pelo regime regular e acumula crédito (compras relevantes de insumos, por exemplo) pode ficar preso a ele depois do ressarcimento. Para a clínica do Simples que presta a pessoas físicas, o crédito tende a ser pequeno.",
+    "acao": "Até 20/12, revisar com cada cliente do Simples a opção pelo regime regular e cancelar quando não houver vantagem. Confirmar o texto no ato oficial antes de orientar.",
+    "prazo": "2026-12-20",
+    "fontes": [
+     {
+      "nome": "Mixvale – Decreto veda saída do Simples após ressarcimento de IBS e CBS",
+      "url": "https://www.mixvale.com.br/2026/12/03/decreto-veda-saida-do-simples-nacional-apos-ressarcimento-de-ibs-e-cbs/"
+     },
+     {
+      "nome": "Contábeis – Simples: ressarcimento de IBS e CBS impede volta ao DAS",
+      "url": "https://www.contabeis.com.br/noticias/78893/simples-ressarcimento-de-ibs-e-cbs-impede-volta-ao-da"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita publica Nota Técnica que amplia a flexibilidade da NF-e e da NFC-e na implantação da reforma",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-04",
+    "oQueMudou": "Segundo a Receita Federal (4/12), a atualização da NT 2025.002 prioriza flexibilizações: mais exceções (devoluções, notas de crédito e de débito) e tolerância a pequenas diferenças de cálculo. As validações mais rígidas ficam para etapas posteriores da implantação.",
+    "impacto": "Menos rejeição de nota nas primeiras semanas de 2027 para quem emite NF-e e NFC-e (por exemplo, clínicas que vendem produtos ou têm farmácia). Não dispensa o preenchimento dos campos de CBS e IBS.",
+    "acao": "Avisar os fornecedores de sistema dos clientes para atualizar o leiaute e testar devoluções e notas de débito.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Receita Federal – Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+     }
+    ]
+   },
+   {
+    "titulo": "Appy defende ampliar em até nove meses o período de testes da reforma, sem cobrar o novo imposto nesse prazo",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-06",
+    "oQueMudou": "Segundo o TMC e o Estadão, Bernard Appy, ex-secretário da reforma, disse em seminário que seis meses bastariam e nove seriam o ideal: sistemas e alíquotas funcionando, mas sem pagamento pelo novo modelo. Ele se pôs à disposição do futuro ministro Trabuco, que ainda não se manifestou. Ainda sem ato oficial; a Receita já descartou adiar.",
+    "impacto": "Reforça o debate sobre um período de transição sem multas ou sem cobrança, mas nada muda hoje: a CBS segue prevista para 1º/01/2027.",
+    "acao": "Acompanhar; não alterar o planejamento de caixa de 2027 dos clientes por conta da proposta.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "TMC – Appy defende mais tempo para testar a reforma tributária",
+      "url": "https://tmc.com.br/economia/appy-trabuco-reforma-tributaria-extensao-testes/"
+     },
+     {
+      "nome": "Cash Post – Appy defende mais tempo para testes",
+      "url": "https://www.cashpost.com.br/reforma-tributaria-appy-defende-mais-tempo-para-testes/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-07",
+    "evento": "Prazo citado por Durigan (\"duas semanas\", a partir de 23/11) para resolver a alíquota da CBS, a pauta fiscal e as indicações; é expectativa do ministro, sem ato oficial."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Releases 1, 2 e 3 da NT 009 da NFS-e Nacional entram em produção; o Release 4 (com evoluções do Simples) está previsto para 24/12 (cronograma do Comitê Gestor da NFS-e, segundo Carmelitas e outros)."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Em torno desta data vence o prazo de 5 dias de governo e Congresso no STF (ADI 8053); depois AGU e PGR têm 3 dias cada (segundo imprensa)."
+   },
+   {
+    "data": "2026-12-08",
+    "evento": "Terça, às 10h: a CAE do Senado tem na pauta a votação da alíquota de referência da CBS de 2027; o relator Braga ainda não apresentou parecer (Senado Notícias)."
+   },
+   {
+    "data": "2026-12-08",
+    "evento": "Possível votação na comissão mista da MP 1.399 (Imposto Seletivo), segundo a imprensa (fontes divergem; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre produtos da ZFM e IPI em 2027 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Meta de Braga para concluir o texto sobre a alíquota da CBS, segundo a imprensa (outras fontes citam 14 ou 15/12; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre a IN do IR mínimo das altas rendas e de lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Prazo para o Senado fixar a alíquota de referência da CBS de 2027; se não houver resolução, vale a alíquota calculada pelo TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-04",
   "edicao": 37,
   "resumo": "Para clientes médicos: a OCB detalha que o Decreto 13.194 impede as cooperativas de saúde de deduzir os repasses a médicos da base (o governo diz que não há aumento de carga; prazo de opção até 15/12), e Lula descarta mexer nos pisos de saúde e educação na nova PEC. No geral: a CAE do Senado votará a alíquota da CBS na terça (8/12) e a Receita libera o módulo de receitas anteriores do PGDAS-D (conferência até 20/12). Sem decisão do STF até agora.",
