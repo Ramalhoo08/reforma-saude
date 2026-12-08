@@ -562,7 +562,8 @@
    "01/12/2026: segundo JOTA e Contábeis, Braga prevê recalcular a CBS com foco no hiato de conformidade de 15,9% do TCU e aprovar até 9/12; a resolução teria revisão trimestral e, pelos cenários da IFI, a alíquota ficaria entre 11,03% e 11,42%. Prazo formal: 15/12 (Agência Senado). Ainda sem ato oficial.",
    "02/12/2026: segundo Mix Vale, Brasil 247 e Agora Litoral, o TCU homologou por unanimidade a metodologia da CBS de 2028 e do redutor de compras públicas (mesma estrutura de 2027, com ajustes sobre evasão); sem número de 2028 e sem acórdão publicado ainda. A alíquota de 2027 segue em 11,3% até a resolução do Senado (15/12). Ainda sem ato oficial do Senado.",
    "04/12/2026: segundo o Senado Notícias, a CAE pôs o cálculo da alíquota da CBS como primeiro item da pauta de 8/12, às 10h; o relator Braga ainda não apresentou parecer e, depois da CAE, a definição vai ao Plenário. Prazo formal: 15/12; sem resolução vale o 11,3% do TCU (segundo a imprensa). Ainda sem ato oficial do Senado.",
-   "Segundo o IBPT (estudo com a PriceTax, 07/12/2026), a CBS não precisa passar de 9,53% para manter a arrecadação; a CAE do Senado tem a votação na pauta de 8/12, às 10h. Ainda sem ato oficial."
+   "Segundo o IBPT (estudo com a PriceTax, 07/12/2026), a CBS não precisa passar de 9,53% para manter a arrecadação; a CAE do Senado tem a votação na pauta de 8/12, às 10h. Ainda sem ato oficial.",
+   "08/12/2026: segundo o Senado Notícias e o InfoMoney, a CAE adiou para 9/12, às 12h, o relatório de Braga, que quer mais tempo com a Fazenda sobre a base do TCU; ele defende cerca de 10%. Prazo formal: 15/12; sem resolução vale o 11,3%. Ainda sem ato oficial."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -723,6 +724,10 @@
    {
     "nome": "IBPT: estudo aponta que a alíquota da CBS não deve passar de 9,53%",
     "url": "https://ibpt.org.br/estudo-do-ibpt-aponta-que-a-aliquota-da-cbs-nao-deve-passar-de-953/"
+   },
+   {
+    "nome": "Senado Notícias – CAE adia análise da alíquota da CBS para quarta",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
    }
   ],
   "atualizadoEm": "2026-12-08"

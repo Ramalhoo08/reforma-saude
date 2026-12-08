@@ -2,15 +2,53 @@
  {
   "data": "2026-12-08",
   "edicao": 39,
-  "resumo": "Para clientes médicos: DeRE já recebe eventos mensais, com entrega de novembro em 15/12 (operadoras e cooperativas), e a Fhemig já pede CNPJ de médicos autônomos nos plantões. No geral: a CAE do Senado vota hoje a alíquota da CBS, com estudo do IBPT sugerindo no máximo 9,53% contra os 11,3% do TCU; Receita defere 376.551 opções pelo Simples e a NFS-e Nacional ganha novo modelo.",
+  "resumo": "Para clientes médicos: DeRE já recebe eventos mensais, com entrega de novembro em 15/12 (operadoras e cooperativas), e a Fhemig já pede CNPJ de médicos autônomos nos plantões. No geral: a CAE adiou para quarta (9/12), às 12h, o relatório sobre a alíquota da CBS (TCU: 11,3%; IBPT: no máximo 9,53%); a Fazenda diz que mantém o calendário de 2027 e aliviará exigências; Receita defere 376.551 opções pelo Simples e a NFS-e Nacional ganha novo modelo.",
   "itens": [
    {
-    "titulo": "Estudo do IBPT com a PriceTax sugere que o Senado fixe a CBS em no máximo 9,53%; a CAE vota a alíquota hoje (8/12)",
+    "titulo": "Fato novo: CAE adia para quarta (9/12), às 12h, o relatório do Senado sobre a alíquota da CBS; Braga quer mais conversa com a Fazenda",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-08",
+    "oQueMudou": "Segundo a Agência Senado, a CAE adiou de terça (8/12) para quarta (9/12), às 12h, a apresentação do relatório do relator Eduardo Braga (MDB-AM) sobre a alíquota de referência da CBS. Segundo o presidente da CAE, Renan Calheiros, Braga precisa de mais tempo com o Ministério da Fazenda para entender a base de cálculo do TCU, que chegou a 11,3% (11,3468%, Acórdão 2.933/2026). Braga defende uma alíquota menor, perto de 10%, segundo o InfoMoney. O Senado tem até 15/12 para fixar a alíquota por resolução; sem ela, vale o 11,3% do TCU. Depois da CAE, a matéria vai ao Plenário. Ainda sem ato oficial: não há alíquota nova definida.",
+    "impacto": "O custo da CBS de 2027 segue em aberto. Para clínicas e consultórios a redução de 60% da saúde incide sobre a referência; para as empresas em geral, mexe no preço dos insumos e nos créditos. O adiamento aperta o calendário: CAE e Plenário precisam votar em poucos dias.",
+    "acao": "Manter as simulações com 11,3% e ter um cenário com cerca de 10%. Rever os números quando o relatório de Braga sair (9/12) e quando o Plenário votar.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Senado Notícias: Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
+     },
+     {
+      "nome": "InfoMoney: CAE do Senado adia votação de análise da alíquota referência da CBS",
+      "url": "https://www.infomoney.com.br/politica/cae-do-senado-adia-votacao-de-analise-da-aliquota-referencia-da-cbs/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fazenda diz que manterá o calendário de 2027 e aliviará exigências por via administrativa; alguns documentos fiscais ficam para março",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-08",
+    "oQueMudou": "Segundo o Conjur, a Fazenda trabalha com a implantação em 2027 sem adiamento e tenta contornar as dificuldades das empresas por via administrativa. Cita o programa de conformidade de Receita e Comitê Gestor do IBS, que afasta penalidades de contribuinte de boa-fé. Segundo um assessor da Fazenda, a obrigatoriedade de alguns documentos fiscais ficará para março de 2027 (transporte de passageiros, saneamento e construção civil). O governo também estuda mudar o vencimento da CBS para reduzir o descasamento entre pagamento e crédito, o que exige validação do Comitê Gestor. Ainda sem ato oficial sobre vencimento e escalonamento.",
+    "impacto": "Reduz o risco de multa na largada de 2027 e pode aliviar o caixa, mas as regras finais ainda não saíram. Não há, até agora, escalonamento anunciado para serviços médicos.",
+    "acao": "Seguir o calendário de 1º/01/2027 com os clientes e acompanhar os atos conjuntos sobre vencimento da CBS e documentos fiscais. Guardar registro de erros de boa-fé.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Conjur: Fazenda alivia condições para manter agenda da reforma tributária",
+      "url": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Estudo do IBPT com a PriceTax sugere que o Senado fixe a CBS em no máximo 9,53%; a votação na CAE foi adiada para 9/12",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
     "dataPublicacao": "2026-12-07",
-    "oQueMudou": "Segundo o IBPT, o estudo refez a conta do TCU, chegou aos mesmos 11,3468% e, trocando as premissas uma a uma, concluiu que a alíquota de referência da CBS de 2027 não precisa passar de 9,53% para manter a arrecadação dos tributos que a CBS substitui. O IBPT estima R$ 1,82 a mais de CBS a cada R$ 100 em produtos sem redução, na comparação entre 11,3% e 9,53%. A CAE do Senado tem a votação na pauta desta terça (8/12), às 10h; o relator Eduardo Braga ainda não havia apresentado parecer, segundo Migalhas. Sem resolução do Senado até 15/12, vale o 11,3% do TCU. É estudo privado, ainda sem ato oficial; o resultado da votação não estava confirmado na hora da pesquisa.",
+    "oQueMudou": "Segundo o IBPT, o estudo refez a conta do TCU, chegou aos mesmos 11,3468% e, trocando as premissas uma a uma, concluiu que a alíquota de referência da CBS de 2027 não precisa passar de 9,53% para manter a arrecadação dos tributos que a CBS substitui. O IBPT estima R$ 1,82 a mais de CBS a cada R$ 100 em produtos sem redução, na comparação entre 11,3% e 9,53%. A CAE do Senado tinha a votação na pauta de terça (8/12), mas adiou a apresentação do relatório de Eduardo Braga para quarta (9/12), às 12h (Senado Notícias). Sem resolução do Senado até 15/12, vale o 11,3% do TCU. É estudo privado, ainda sem ato oficial.",
     "impacto": "A alíquota de referência define o custo da CBS em 2027. Para clínicas e consultórios, a redução de 60% da saúde incide sobre essa referência: quanto menor ela for, menor a CBS sobre os serviços médicos. Para as empresas em geral, mexe no preço de insumos e no cálculo dos créditos.",
     "acao": "Acompanhar o resultado da CAE e do Plenário do Senado. Manter as simulações de preço e de carga dos clientes com a alíquota de 11,3% e preparar um cenário alternativo menor.",
     "prazo": "2026-12-15",
@@ -138,11 +176,11 @@
    },
    {
     "data": "2026-12-08",
-    "evento": "Terça, às 10h: a CAE do Senado tem na pauta a votação da alíquota de referência da CBS de 2027; o relator Braga ainda não apresentou parecer (Senado Notícias)."
+    "evento": "Possível votação na comissão mista da MP 1.399 (Imposto Seletivo), segundo a imprensa (fontes divergem; sem ato oficial)."
    },
    {
-    "data": "2026-12-08",
-    "evento": "Possível votação na comissão mista da MP 1.399 (Imposto Seletivo), segundo a imprensa (fontes divergem; sem ato oficial)."
+    "data": "2026-12-09",
+    "evento": "Quarta, às 12h: a CAE do Senado apresenta o relatório de Braga sobre a alíquota de referência da CBS de 2027, adiado de 8/12 (Senado Notícias)."
    },
    {
     "data": "2026-12-09",
