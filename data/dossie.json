@@ -116,7 +116,8 @@
    "O Anexo VIII v1.01 da documentação técnica faz a correlação entre item de serviço, NBS, cClassTrib e cIndOp. Pelo próprio portal, ainda é um trabalho inicial.",
    "Portal da NFS-e (29/10/2026): o leiaute da NT 009 está em produção restrita (testes), e a ausência do grupo de IBS/CBS não gera rejeição técnica no ambiente nacional, mesmo para quem é obrigado; a partir de 01/01/2027 o valor 'Desconhecido' deixa de ser aceito.",
    "Ato Conjunto RFB/CGIBS nº 7, assinado em 11/11/2026 e publicado em 13/11/2026 (segundo o Atlas Público e o Correio Braziliense): altera o Ato Conjunto nº 4 e muda as datas de treze documentos fiscais. Para 01/03/2027: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01. Para 01/01/2027: NFGas (modelo 76), NFAg (modelo 75), locações e arrendamentos, receitas condominiais e demais serviços — a data de 01/12/2026 das locações deixa de valer. A NFS-e dos serviços de saúde (item 4 da lista do ISS) não está entre os documentos adiados.",
-   "26/11: o Release 2 da NT 009 (itens 2.9 a 2.14: vAjusteBCIBSCBSComExt, verCalcIBSCBS e novas validações de endereço) foi liberado na produção restrita; Releases 1 e 2 vão à produção em 07/12/2026, segundo o cronograma de 25/11 (Portal da NFS-e, Contábeis)."
+   "26/11: o Release 2 da NT 009 (itens 2.9 a 2.14: vAjusteBCIBSCBSComExt, verCalcIBSCBS e novas validações de endereço) foi liberado na produção restrita; Releases 1 e 2 vão à produção em 07/12/2026, segundo o cronograma de 25/11 (Portal da NFS-e, Contábeis).",
+   "Receita (07/12/2026): novo modelo da NFS-e Nacional com campos de IBS/CBS, Simples, locações e condomínios; até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas é desconformidade."
   ],
   "impacto": "Uma nota com NBS ou classificação tributária errada perde a redução de 60% da saúde e pode gerar divergência com o tomador (operadora, hospital), que poderá contestar a nota pelo evento de manifestação. Clínicas do Simples que ainda emitem pelo sistema da prefeitura precisam migrar até 01/11/2026.",
   "acao": "Conferir se o emissor de cada cliente já está no leiaute RTC (NT 009 v1.01). Montar a tabela item LC 116 → NBS → cClassTrib por tipo de serviço (consulta, exame, cirurgia, imagem, laboratório). Refazer o calendário por cliente com o Ato Conjunto nº 7: clínicas do Simples que emitem NF-e de mercadoria vão para 01/03/2027 e as receitas de sublocação de salas, para 01/01/2027.",
@@ -157,9 +158,13 @@
    {
     "nome": "Portal da NFS-e – Release 2 das evoluções da NT 009",
     "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009"
+   },
+   {
+    "nome": "Receita Federal: Nota fiscal de serviço nacional ganha novo modelo em dezembro",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
    }
   ],
-  "atualizadoEm": "2026-11-26"
+  "atualizadoEm": "2026-12-08"
  },
  {
   "id": "reducao-60-servicos-saude",
@@ -240,7 +245,8 @@
    "30/11/2026: segundo a Fenacon, a Produção Restrita da DeRE passou a receber eventos transacionais (retorno D-9209), só para testes; envios não geram efeito fiscal e apenas a regra do campo de ambiente está ativa. A obrigação é das operadoras, não dos prestadores (Contábeis).",
    "02/12/2026: segundo o Contábeis, o Ato Técnico Conjunto nº 13 (30/11/2026) aprovou a versão 1.4.0 da documentação técnica da DeRE, com documentação eletrônica interativa no portal do CGIBS. Texto do ato não lido.",
    "02/12/2026: nota da Receita sobre o Decreto 13.194 e a Resolução CGIBS 23 informa que, em função de decisão judicial, a opção das cooperativas pelo regime específico termina em 15/12/2026. O Sistema OCB critica o decreto (segundo Canal Rural e Exame); nas cooperativas médicas, o ponto citado é a base de cálculo, sem detalhe. Texto do decreto não lido diretamente.",
-   "03/12/2026: segundo Gazeta do Povo e Sem Pauta News, a OCB diz que, para cooperativas de saúde, o decreto impede deduzir da base os repasses a médicos e dentistas cooperados; o governo afirma que não cria tributo nem aumenta a carga. Sem ato de ajuste; texto do decreto não lido diretamente."
+   "03/12/2026: segundo Gazeta do Povo e Sem Pauta News, a OCB diz que, para cooperativas de saúde, o decreto impede deduzir da base os repasses a médicos e dentistas cooperados; o governo afirma que não cria tributo nem aumenta a carga. Sem ato de ajuste; texto do decreto não lido diretamente.",
+   "DeRE: o ambiente Beta recebe os eventos mensais desde 04/12/2026; a 1ª entrega (novembro/2026) vence em 15/12 (Receita Federal)."
   ],
   "impacto": "A relação clínica–operadora não muda na forma de faturar, mas a nota passa a ter IBS/CBS, a glosa não paga sai da base do prestador e a operadora passa a controlar mais os documentos (manifestação do adquirente na NFS-e). Médicos cooperados e cooperativas médicas precisam decidir sobre o regime das cooperativas até 31/10/2026.",
   "acao": "Para clientes que faturam a operadoras: revisar contratos e tabelas, alinhar o tratamento das glosas e avisar que a operadora poderá contestar a NFS-e. Para operadoras e cooperativas obrigadas à DeRE: programar a 1ª entrega mensal para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027, conferindo a data no Ato Conjunto nº 7. Para cooperativas do Sistema OCB, o prazo de opção está suspenso por liminar; confirmar o registro na OCB e acompanhar os atos pendentes.",
@@ -297,9 +303,13 @@
    {
     "nome": "Sem Pauta News: cooperativas consideram decreto uma ameaça",
     "url": "https://sempauta.com.br/noticia/54195/reforma-tributaria-cooperativas-consideram-decreto-uma-ameaca-a-29-milhoes-de-pessoas-cooperadas.html"
+   },
+   {
+    "nome": "Receita Federal: DeRE Beta recebe eventos mensais",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
    }
   ],
-  "atualizadoEm": "2026-12-04"
+  "atualizadoEm": "2026-12-08"
  },
  {
   "id": "simples-nacional-ibs-cbs",
@@ -320,7 +330,8 @@
    "Em 18/11/2026 a Receita informou 657.355 pedidos de opção pelo Simples (376.551 deferidos, 280.804 indeferidos) e 1.090.080 pelo regime regular de IBS/CBS; 30.370 cancelamentos do regime regular até então.",
    "24/11/2026: Resolução CGSN nº 196 (de 16/11) reescreve os Anexos I a V com IBS e CBS para 2027, reconhece a receita na emissão do documento fiscal, leva à apuração de dezembro/2026 os valores não recebidos do regime de caixa, exige separar a receita de contratos públicos e faz prevalecer o PGDAS-D em divergência com os documentos fiscais (Receita, Atlas Público).",
    "03/12/2026: o módulo de Receitas Brutas Anteriores do PGDAS-D permite conferir receita e folha de dez/2025 a nov/2026 até 20/12/2026 (roteiro da Receita de 1º/12); correções de dados vindos do PGDAS-D exigem retificar a declaração.",
-   "03/12/2026: segundo Mixvale e Contábeis, novos regulamentos vedam a volta ao DAS (para IBS/CBS) de quem recebeu ressarcimento de créditos no ano corrente ou no anterior (art. 40-E); o cancelamento da opção pelo regime regular segue até 20/12/2026."
+   "03/12/2026: segundo Mixvale e Contábeis, novos regulamentos vedam a volta ao DAS (para IBS/CBS) de quem recebeu ressarcimento de créditos no ano corrente ou no anterior (art. 40-E); o cancelamento da opção pelo regime regular segue até 20/12/2026.",
+   "Em dezembro de 2026 a Receita informou 657.355 opções pelo Simples, das quais 376.551 deferidas e 280.804 indeferidas; 1.090.080 opções pelo regime regular de IBS/CBS; cancelamento até 20/12."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -377,9 +388,13 @@
    {
     "nome": "Mixvale – Decreto veda saída do Simples após ressarcimento de IBS e CBS",
     "url": "https://www.mixvale.com.br/2026/12/03/decreto-veda-saida-do-simples-nacional-apos-ressarcimento-de-ibs-e-cbs/"
+   },
+   {
+    "nome": "Fenacon: Receita defere 376 mil pedidos de opção pelo Simples para 2027",
+    "url": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/"
    }
   ],
-  "atualizadoEm": "2026-12-07"
+  "atualizadoEm": "2026-12-08"
  },
  {
   "id": "creditos-split-payment",
@@ -470,7 +485,8 @@
    "O serviço médico prestado pela PF também tem a redução de 60% quando está no Anexo III.",
    "Em 23/10/2026 a Receita divulgou medidas para nanoempreendedores e MEIs; segundo a imprensa contábil, o Decreto 13.140/2026 e a Resolução CGSN 195/2026 dispensam o nanoempreendedor de CNPJ e de nota fiscal eletrônica ligada aos novos tributos. Conferir o texto das normas.",
    "30/11/2026: o ADE Cocad nº 96 criou a natureza jurídica 413-8 no CNPJ para pessoas físicas obrigadas à inscrição só por CBS/IBS (Atlas Público, Legisweb). As notícias não citam médicos; conferir no ato se o médico PF contribuinte se enquadra.",
-   "01/12/2026: a Receita informou a disponibilização de funcionalidades para PFAE; pela página oficial do CNPJ da Pessoa Física, a primeira versão do aplicativo (a partir de 30/11) faz inscrição e alteração de autônomos e profissionais liberais, com Gov.br; a segunda versão trará baixa, consultas e comprovantes. A inscrição não transforma a PF em empresa."
+   "01/12/2026: a Receita informou a disponibilização de funcionalidades para PFAE; pela página oficial do CNPJ da Pessoa Física, a primeira versão do aplicativo (a partir de 30/11) faz inscrição e alteração de autônomos e profissionais liberais, com Gov.br; a segunda versão trará baixa, consultas e comprovantes. A inscrição não transforma a PF em empresa.",
+   "Segundo o Moon BH (07/12/2026), a Fhemig (MG) já exige CNPJ de médicos autônomos em editais de plantão de dezembro; informação de imprensa, sem o texto dos editais."
   ],
   "impacto": "Médicos que atendem como autônomos (carnê-leão) com receita relevante passarão a ter CNPJ para IBS/CBS, a emitir nota e a apurar os tributos a partir de 2027, além do IR. Isso muda a comparação entre atuar como PF ou como PJ.",
   "acao": "Listar os clientes médicos PF com receita de autônomo e estimar se passam do limite de nanoempreendedor. Preparar a inscrição e a emissão de documentos para janeiro de 2027 e reavaliar a migração para PJ.",
@@ -499,9 +515,13 @@
    {
     "nome": "Receita Federal – RFB disponibiliza funcionalidades para PFAE (01/12/2026)",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+   },
+   {
+    "nome": "Moon BH: Fhemig já exige novo CNPJ de médicos autônomos",
+    "url": "https://moonbh.com.br/capital-m/2026/12/07/fhemig-exige-novo-cnpj-medicos-autonomos-plantoes/"
    }
   ],
-  "atualizadoEm": "2026-12-02"
+  "atualizadoEm": "2026-12-08"
  },
  {
   "id": "aliquota-referencia-2027",
@@ -541,7 +561,8 @@
    "01/12/2026: segundo Times Brasil, Forbes Brasil e Portal IN (nota técnica da IFI de 26/11), das exceções que somam 4,3 pontos na CBS, serviços e dispositivos de saúde respondem por 0,44 ponto (medicamentos 0,55; alimentos 1,9). São cenários da IFI, sem ato oficial.",
    "01/12/2026: segundo JOTA e Contábeis, Braga prevê recalcular a CBS com foco no hiato de conformidade de 15,9% do TCU e aprovar até 9/12; a resolução teria revisão trimestral e, pelos cenários da IFI, a alíquota ficaria entre 11,03% e 11,42%. Prazo formal: 15/12 (Agência Senado). Ainda sem ato oficial.",
    "02/12/2026: segundo Mix Vale, Brasil 247 e Agora Litoral, o TCU homologou por unanimidade a metodologia da CBS de 2028 e do redutor de compras públicas (mesma estrutura de 2027, com ajustes sobre evasão); sem número de 2028 e sem acórdão publicado ainda. A alíquota de 2027 segue em 11,3% até a resolução do Senado (15/12). Ainda sem ato oficial do Senado.",
-   "04/12/2026: segundo o Senado Notícias, a CAE pôs o cálculo da alíquota da CBS como primeiro item da pauta de 8/12, às 10h; o relator Braga ainda não apresentou parecer e, depois da CAE, a definição vai ao Plenário. Prazo formal: 15/12; sem resolução vale o 11,3% do TCU (segundo a imprensa). Ainda sem ato oficial do Senado."
+   "04/12/2026: segundo o Senado Notícias, a CAE pôs o cálculo da alíquota da CBS como primeiro item da pauta de 8/12, às 10h; o relator Braga ainda não apresentou parecer e, depois da CAE, a definição vai ao Plenário. Prazo formal: 15/12; sem resolução vale o 11,3% do TCU (segundo a imprensa). Ainda sem ato oficial do Senado.",
+   "Segundo o IBPT (estudo com a PriceTax, 07/12/2026), a CBS não precisa passar de 9,53% para manter a arrecadação; a CAE do Senado tem a votação na pauta de 8/12, às 10h. Ainda sem ato oficial."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -698,9 +719,13 @@
    {
     "nome": "Senado Notícias – Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+   },
+   {
+    "nome": "IBPT: estudo aponta que a alíquota da CBS não deve passar de 9,53%",
+    "url": "https://ibpt.org.br/estudo-do-ibpt-aponta-que-a-aliquota-da-cbs-nao-deve-passar-de-953/"
    }
   ],
-  "atualizadoEm": "2026-12-04"
+  "atualizadoEm": "2026-12-08"
  },
  {
   "id": "renda-lei-15270-dividendos",

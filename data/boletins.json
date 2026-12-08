@@ -1,5 +1,244 @@
 [
  {
+  "data": "2026-12-08",
+  "edicao": 39,
+  "resumo": "Para clientes médicos: DeRE já recebe eventos mensais, com entrega de novembro em 15/12 (operadoras e cooperativas), e a Fhemig já pede CNPJ de médicos autônomos nos plantões. No geral: a CAE do Senado vota hoje a alíquota da CBS, com estudo do IBPT sugerindo no máximo 9,53% contra os 11,3% do TCU; Receita defere 376.551 opções pelo Simples e a NFS-e Nacional ganha novo modelo.",
+  "itens": [
+   {
+    "titulo": "Estudo do IBPT com a PriceTax sugere que o Senado fixe a CBS em no máximo 9,53%; a CAE vota a alíquota hoje (8/12)",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-07",
+    "oQueMudou": "Segundo o IBPT, o estudo refez a conta do TCU, chegou aos mesmos 11,3468% e, trocando as premissas uma a uma, concluiu que a alíquota de referência da CBS de 2027 não precisa passar de 9,53% para manter a arrecadação dos tributos que a CBS substitui. O IBPT estima R$ 1,82 a mais de CBS a cada R$ 100 em produtos sem redução, na comparação entre 11,3% e 9,53%. A CAE do Senado tem a votação na pauta desta terça (8/12), às 10h; o relator Eduardo Braga ainda não havia apresentado parecer, segundo Migalhas. Sem resolução do Senado até 15/12, vale o 11,3% do TCU. É estudo privado, ainda sem ato oficial; o resultado da votação não estava confirmado na hora da pesquisa.",
+    "impacto": "A alíquota de referência define o custo da CBS em 2027. Para clínicas e consultórios, a redução de 60% da saúde incide sobre essa referência: quanto menor ela for, menor a CBS sobre os serviços médicos. Para as empresas em geral, mexe no preço de insumos e no cálculo dos créditos.",
+    "acao": "Acompanhar o resultado da CAE e do Plenário do Senado. Manter as simulações de preço e de carga dos clientes com a alíquota de 11,3% e preparar um cenário alternativo menor.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "IBPT: estudo aponta que a alíquota da CBS não deve passar de 9,53%",
+      "url": "https://ibpt.org.br/estudo-do-ibpt-aponta-que-a-aliquota-da-cbs-nao-deve-passar-de-953/"
+     },
+     {
+      "nome": "Migalhas: Alíquota da CBS para 2027 está na pauta da CAE do Senado nesta terça",
+      "url": "https://www.migalhas.com.br/quentes/470018/aliquota-da-cbs-para-2027-esta-na-pauta-da-cae-do-senado-nesta-terca"
+     }
+    ]
+   },
+   {
+    "titulo": "DeRE: ambiente Beta já recebe os eventos mensais desde 4/12; a 1ª entrega (competência novembro/2026) vence em 15/12",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-04",
+    "oQueMudou": "Segundo a Receita Federal e o Comitê Gestor do IBS, o ambiente de produção Beta da Declaração de Regimes Específicos (DeRE) passou a receber, às 9h de 4/12, os eventos periódicos mensais. A DeRE reúne as informações para apurar IBS e CBS de serviços financeiros, planos de saúde e concursos de prognósticos. Para a competência de novembro/2026, os eventos da primeira entrega são D-1101, D-1199, D-1106 e D-2101, quando aplicáveis, com prazo em 15/12/2026. Os eventos de tabela (D-1001 e D-1011) precisam estar processados antes.",
+    "impacto": "Atinge principalmente operadoras e cooperativas de planos de saúde. Clientes médicos que são operadoras, cooperativas médicas ou têm planos próprios precisam estar com os eventos de tabela em ordem.",
+    "acao": "Perguntar aos clientes que são operadoras ou cooperativas se os eventos de tabela foram transmitidos e se a entrega de novembro será feita até 15/12.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Receita Federal: Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita defere 376.551 opções pelo Simples Nacional para 2027; cancelamento vai até 20/12",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-07",
+    "oQueMudou": "Segundo a Receita Federal, de 657.355 solicitações de opção pelo Simples Nacional para 2027, 376.551 foram deferidas e 280.804 indeferidas; houve 1.090.080 solicitações de opção pelo regime regular de IBS/CBS. Foram registrados 399 cancelamentos do Simples e 30.370 do regime regular. O cancelamento é possível até 20/12/2026 e depois não pode ser desfeito. A escolha vale por seis meses e há nova opção a partir de 1º/03/2027, para o segundo semestre.",
+    "impacto": "Quem teve a opção indeferida não entra no Simples em 2027. Para clientes médicos no Simples, a forma de recolher IBS/CBS (dentro do DAS ou no regime regular) fica definida para o 1º semestre de 2027 depois de 20/12.",
+    "acao": "Conferir o deferimento de cada cliente e decidir até 20/12 se algum cancelamento é necessário.",
+    "prazo": "2026-12-20",
+    "fontes": [
+     {
+      "nome": "Fenacon: Receita Federal defere 376 mil pedidos de opção pelo Simples Nacional para 2027",
+      "url": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/"
+     },
+     {
+      "nome": "Receita Federal: atualização dos números das opções pelo Simples e pelo regime regular (novembro)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs"
+     }
+    ]
+   },
+   {
+    "titulo": "NFS-e Nacional ganha novo modelo com campos de IBS e CBS (Simples e locações); sem os dados, a nota é desconformidade",
+    "alcance": "geral",
+    "tema": "nfse",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-07",
+    "oQueMudou": "Segundo a Receita Federal, a NFS-e padrão nacional passa a seguir novo modelo ajustado à reforma, com campos próprios para o Simples Nacional (funcionamento pleno em janeiro de 2027), locações e condomínios. Quem emite pelo portal nacional não precisa calcular IBS e CBS: o sistema consulta a Calculadora de Tributos. Até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas a ausência já é tratada como desconformidade. Fontes divergem sobre o dia de entrada em produção dos releases (7/12 na Receita, 8/12 na Fenacon).",
+    "impacto": "Clínicas e médicos que emitem NFS-e por sistema próprio ou de terceiros precisam do layout novo; integrações antigas podem ter notas rejeitadas, segundo aviso municipal.",
+    "acao": "Confirmar com o fornecedor do sistema de emissão se já usa o novo layout e testar a emissão de uma nota de serviço médico.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Receita Federal: Nota fiscal de serviço nacional ganha novo modelo em dezembro",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+     },
+     {
+      "nome": "Fenacon: NFS-e releases 1, 2 e 3 da NT 009 entram em produção",
+      "url": "https://fenacon.org.br/reforma-tributaria/nfs-e-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-08-de-dezembro/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fhemig já exige CNPJ de médicos autônomos nos credenciamentos de plantão de dezembro, por causa da reforma",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-07",
+    "oQueMudou": "Segundo o Moon BH, versões atualizadas de pelo menos três editais de credenciamento de plantões de 6, 12 ou 24 horas da Fhemig (MG) passaram a pedir o número do CNPJ do médico autônomo, ligado ao cadastro de pessoa física com atividade econômica para IBS/CBS. A reportagem diz que isso não significa contratar só pessoa jurídica empresarial, e que a Prefeitura de Belo Horizonte anunciou exigência semelhante a partir de janeiro de 2027. Não localizamos o texto oficial dos editais; informação de imprensa.",
+    "impacto": "Médicos autônomos que prestam plantões a órgãos públicos podem ser cobrados pelo novo CNPJ antes de 2027, mesmo sem abrir empresa.",
+    "acao": "Avisar clientes médicos autônomos para verificar se são contribuintes de IBS/CBS e se precisam do CNPJ de pessoa física com atividade econômica; conferir o edital de cada contratante.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Moon BH: Fhemig já exige novo CNPJ de médicos autônomos para plantões feitos em dezembro",
+      "url": "https://moonbh.com.br/capital-m/2026/12/07/fhemig-exige-novo-cnpj-medicos-autonomos-plantoes/"
+     }
+    ]
+   },
+   {
+    "titulo": "Entidades da saúde se mobilizam: Abramed lança cartilha sobre a reforma na medicina diagnóstica; APM e SindHosp debatem o impacto para médicos",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-07",
+    "oQueMudou": "Segundo a Abramed, a cartilha 'A Reforma Tributária e a Medicina Diagnóstica', com revisão técnica do escritório Machado Nunes, ajuda empresas a identificar pontos de atenção, avaliar processos internos e planejar adequações. A APM informou palestra com o SindHosp, na sede do sindicato, sobre o que muda na prática e os impactos financeiros antes de 2027. Material de entidades, sem ato oficial.",
+    "impacto": "Laboratórios e clínicas de diagnóstico têm um guia setorial gratuito; serve de apoio à conversa com clientes sobre créditos e preços.",
+    "acao": "Baixar a cartilha no site da Abramed e usar o roteiro com clientes de diagnóstico.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Abramed: notícias",
+      "url": "https://abramed.org.br/category/noticias/noticias-abramed/"
+     },
+     {
+      "nome": "APM: O que ainda não te contaram sobre a Reforma Tributária",
+      "url": "https://www.apm.org.br/educacao-continuada/eventos/o-que-ainda-nao-te-contaram-sobre-a-reforma-tributaria/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-07",
+    "evento": "Prazo citado por Durigan (\"duas semanas\", a partir de 23/11) para resolver a alíquota da CBS, a pauta fiscal e as indicações; é expectativa do ministro, sem ato oficial."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Releases 1, 2 e 3 da NT 009 da NFS-e Nacional entram em produção; o Release 4 (com evoluções do Simples) está previsto para 24/12 (cronograma do Comitê Gestor da NFS-e, segundo Carmelitas e outros)."
+   },
+   {
+    "data": "2026-12-07",
+    "evento": "Em torno desta data vence o prazo de 5 dias de governo e Congresso no STF (ADI 8053); depois AGU e PGR têm 3 dias cada (segundo imprensa)."
+   },
+   {
+    "data": "2026-12-08",
+    "evento": "Terça, às 10h: a CAE do Senado tem na pauta a votação da alíquota de referência da CBS de 2027; o relator Braga ainda não apresentou parecer (Senado Notícias)."
+   },
+   {
+    "data": "2026-12-08",
+    "evento": "Possível votação na comissão mista da MP 1.399 (Imposto Seletivo), segundo a imprensa (fontes divergem; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre produtos da ZFM e IPI em 2027 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Meta de Braga para concluir o texto sobre a alíquota da CBS, segundo a imprensa (outras fontes citam 14 ou 15/12; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Fim do prazo da consulta pública da Receita sobre a IN do IR mínimo das altas rendas e de lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Prazo para o Senado fixar a alíquota de referência da CBS de 2027; se não houver resolução, vale a alíquota calculada pelo TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-07",
   "edicao": 38,
   "resumo": "Para os clientes médicos, nada específico do setor hoje; o mais próximo é a corrida pela alíquota da CBS, com votação na CAE do Senado marcada para terça (8/12). No geral: a Receita promete cerca de 30 atos conjuntos com o CGIBS já nesta semana, a Fiesp promete recorrer para adiar a reforma, Appy sugere até nove meses de testes e o Simples ganhou regra que impede voltar ao DAS após ressarcimento.",
