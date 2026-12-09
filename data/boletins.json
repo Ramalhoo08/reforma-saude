@@ -2,8 +2,29 @@
  {
   "data": "2026-12-09",
   "edicao": 40,
-  "resumo": "Para os clientes médicos: a Receita reabriu o diálogo com a OCB sobre o decreto que impede cooperativas de saúde de deduzir repasses a médicos, e a opção das cooperativas vai até 15/12. No geral: a CAE do Senado analisa hoje, às 12h, a alíquota da CBS (Braga ~10% contra 11,3% do governo), a Receita prorrogou as consultas de IR mínimo/dividendos (13/12) e da ZFM (14/12), o pacote fiscal pode ser votado na Câmara e a Fiesp pede adiar a reforma para 2028.",
+  "resumo": "Para os clientes médicos: a Receita reabriu o diálogo com a OCB sobre o decreto que impede cooperativas de saúde de deduzir repasses a médicos, e a opção das cooperativas vai até 15/12. No geral: a CAE do Senado aprovou a CBS de 10,5% para 2027 (o TCU calculou 11,3%) e o texto vai ao Plenário, a Receita prorrogou as consultas de IR mínimo/dividendos (13/12) e da ZFM (14/12), o pacote fiscal com o Imposto Seletivo pode ser votado na Câmara e a Fiesp pede adiar a reforma para 2028.",
   "itens": [
+   {
+    "titulo": "Fato novo: CAE do Senado aprova CBS de 10,5% para 2027, abaixo dos 11,3% do TCU; texto vai ao Plenário com urgência",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-09",
+    "oQueMudou": "Segundo o Senado Notícias e a Exame, a CAE aprovou hoje (9/12) o relatório de Eduardo Braga que fixa a alíquota de referência da CBS de 2027 em 10,5%, contra 11,3% calculados pelo TCU. O relatório reduz de 15,9% para 12,5% o hiato de conformidade e usa só dados de 2024; o desconto da CBS nas compras públicas cai de 44,2% para 39,6%. Para uma cesta padrão de consumo, a alíquota média efetiva estimada é de 7,1%. Foi aprovada urgência para o Plenário. Por ser resolução do Senado, não vai à Câmara nem à sanção. Ainda falta a votação em Plenário; o prazo é 15/12 e, sem resolução, vale o 11,3% do TCU (a imprensa cita também 22/12).",
+    "impacto": "Se o Plenário confirmar, a carga de CBS de todas as empresas em 2027 fica menor que a das simulações com 11,3%. Para os clientes médicos, a redução de 60% incide sobre a referência, o que muda a comparação entre Simples e regime regular.",
+    "acao": "Refazer as simulações de 2027 com 10,5% como cenário principal e manter 11,3% como alternativa até o Plenário votar. Avisar os clientes de que o número ainda não é definitivo.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Senado Notícias: Comissão do Senado aprova CBS de 10,5% para 2027 (09/12)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
+     },
+     {
+      "nome": "Exame: CAE do Senado aprova alíquota de 10,5% para CBS",
+      "url": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/"
+     }
+    ]
+   },
    {
     "titulo": "Fato novo: Durigan diz que governo chega a 'entendimentos comuns' com o relator da CBS; CAE analisa hoje (9/12), às 12h, a alíquota, com Braga em cerca de 10% contra 11,3% do governo",
     "alcance": "geral",
@@ -129,7 +150,7 @@
   "agenda": [
    {
     "data": "2026-12-09",
-    "evento": "Hoje, às 12h: a CAE do Senado analisa o relatório de Braga sobre a alíquota de referência da CBS de 2027, adiado de 8/12 (Senado Notícias); o resultado ainda não estava publicado."
+    "evento": "CAE do Senado aprovou a CBS de 10,5% para 2027 e enviou a resolução ao Plenário, com urgência (Senado Notícias); falta a votação em Plenário."
    },
    {
     "data": "2026-12-09",
@@ -153,7 +174,7 @@
    },
    {
     "data": "2026-12-15",
-    "evento": "Prazo para o Senado fixar a alíquota de referência da CBS de 2027; se não houver resolução, vale a alíquota calculada pelo TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
+    "evento": "Prazo para o Plenário do Senado fixar a alíquota de referência da CBS de 2027 (CAE aprovou 10,5% em 9/12); sem resolução, vale a alíquota do TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
    },
    {
     "data": "2026-12-15",
