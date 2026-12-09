@@ -246,7 +246,8 @@
    "02/12/2026: segundo o Contábeis, o Ato Técnico Conjunto nº 13 (30/11/2026) aprovou a versão 1.4.0 da documentação técnica da DeRE, com documentação eletrônica interativa no portal do CGIBS. Texto do ato não lido.",
    "02/12/2026: nota da Receita sobre o Decreto 13.194 e a Resolução CGIBS 23 informa que, em função de decisão judicial, a opção das cooperativas pelo regime específico termina em 15/12/2026. O Sistema OCB critica o decreto (segundo Canal Rural e Exame); nas cooperativas médicas, o ponto citado é a base de cálculo, sem detalhe. Texto do decreto não lido diretamente.",
    "03/12/2026: segundo Gazeta do Povo e Sem Pauta News, a OCB diz que, para cooperativas de saúde, o decreto impede deduzir da base os repasses a médicos e dentistas cooperados; o governo afirma que não cria tributo nem aumenta a carga. Sem ato de ajuste; texto do decreto não lido diretamente.",
-   "DeRE: o ambiente Beta recebe os eventos mensais desde 04/12/2026; a 1ª entrega (novembro/2026) vence em 15/12 (Receita Federal)."
+   "DeRE: o ambiente Beta recebe os eventos mensais desde 04/12/2026; a 1ª entrega (novembro/2026) vence em 15/12 (Receita Federal).",
+   "09/12/2026: segundo Aqui Notícias e Exame, após conversas da OCB com o Executivo, a Receita reabriu o diálogo sobre os pontos contestados do Decreto 13.194 (para cooperativas de saúde, a não dedução dos repasses a médicos e dentistas cooperados). Sem acordo nem ato de ajuste; a Receita diz que não há aumento de carga."
   ],
   "impacto": "A relação clínica–operadora não muda na forma de faturar, mas a nota passa a ter IBS/CBS, a glosa não paga sai da base do prestador e a operadora passa a controlar mais os documentos (manifestação do adquirente na NFS-e). Médicos cooperados e cooperativas médicas precisam decidir sobre o regime das cooperativas até 31/10/2026.",
   "acao": "Para clientes que faturam a operadoras: revisar contratos e tabelas, alinhar o tratamento das glosas e avisar que a operadora poderá contestar a NFS-e. Para operadoras e cooperativas obrigadas à DeRE: programar a 1ª entrega mensal para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027, conferindo a data no Ato Conjunto nº 7. Para cooperativas do Sistema OCB, o prazo de opção está suspenso por liminar; confirmar o registro na OCB e acompanhar os atos pendentes.",
@@ -307,9 +308,13 @@
    {
     "nome": "Receita Federal: DeRE Beta recebe eventos mensais",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
+   },
+   {
+    "nome": "Aqui Notícias – OCB negocia mudanças com a Receita",
+    "url": "https://aquinoticias.com/aqui-negocios/aqui-negocios/regras-da-reforma-tributaria-colocam-cooperativas-em-alerta-e-ocb-negocia-mudancas-com-receita/"
    }
   ],
-  "atualizadoEm": "2026-12-08"
+  "atualizadoEm": "2026-12-09"
  },
  {
   "id": "simples-nacional-ibs-cbs",
@@ -563,7 +568,8 @@
    "02/12/2026: segundo Mix Vale, Brasil 247 e Agora Litoral, o TCU homologou por unanimidade a metodologia da CBS de 2028 e do redutor de compras públicas (mesma estrutura de 2027, com ajustes sobre evasão); sem número de 2028 e sem acórdão publicado ainda. A alíquota de 2027 segue em 11,3% até a resolução do Senado (15/12). Ainda sem ato oficial do Senado.",
    "04/12/2026: segundo o Senado Notícias, a CAE pôs o cálculo da alíquota da CBS como primeiro item da pauta de 8/12, às 10h; o relator Braga ainda não apresentou parecer e, depois da CAE, a definição vai ao Plenário. Prazo formal: 15/12; sem resolução vale o 11,3% do TCU (segundo a imprensa). Ainda sem ato oficial do Senado.",
    "Segundo o IBPT (estudo com a PriceTax, 07/12/2026), a CBS não precisa passar de 9,53% para manter a arrecadação; a CAE do Senado tem a votação na pauta de 8/12, às 10h. Ainda sem ato oficial.",
-   "08/12/2026: segundo o Senado Notícias e o InfoMoney, a CAE adiou para 9/12, às 12h, o relatório de Braga, que quer mais tempo com a Fazenda sobre a base do TCU; ele defende cerca de 10%. Prazo formal: 15/12; sem resolução vale o 11,3%. Ainda sem ato oficial."
+   "08/12/2026: segundo o Senado Notícias e o InfoMoney, a CAE adiou para 9/12, às 12h, o relatório de Braga, que quer mais tempo com a Fazenda sobre a base do TCU; ele defende cerca de 10%. Prazo formal: 15/12; sem resolução vale o 11,3%. Ainda sem ato oficial.",
+   "09/12/2026: segundo Brasil 247 e Tribuna do Sertão, Durigan disse que o governo chega a 'entendimentos comuns' com Braga (carga efetiva média de 8,5%); a CAE analisa o relatório às 12h de 9/12. O governo defende 11,3% e Braga cerca de 10%. Segundo a Folha, um assessor da Fazenda disse que o Senado pode fazer duas mudanças que reduzem a alíquota. Resultado da votação não publicado até esta pesquisa; ainda sem ato oficial."
   ],
   "impacto": "Já há um número oficial de partida (11,3%) para simular 2027 dos clientes médicos do regime regular e a comparação Simples × regime regular. Ele ainda pode mudar pela resolução do Senado.",
   "acao": "Refazer as simulações com 11,3% e revisar quando o Senado publicar a resolução (até 15/12/2026).",
@@ -728,9 +734,13 @@
    {
     "nome": "Senado Notícias – CAE adia análise da alíquota da CBS para quarta",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
+   },
+   {
+    "nome": "Brasil 247 – Governo avança em consenso sobre CBS com relator, diz Durigan",
+    "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan/"
    }
   ],
-  "atualizadoEm": "2026-12-08"
+  "atualizadoEm": "2026-12-09"
  },
  {
   "id": "renda-lei-15270-dividendos",

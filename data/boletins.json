@@ -1,5 +1,235 @@
 [
  {
+  "data": "2026-12-09",
+  "edicao": 40,
+  "resumo": "Para os clientes médicos: a Receita reabriu o diálogo com a OCB sobre o decreto que impede cooperativas de saúde de deduzir repasses a médicos, e a opção das cooperativas vai até 15/12. No geral: a CAE do Senado analisa hoje, às 12h, a alíquota da CBS (Braga ~10% contra 11,3% do governo), a Receita prorrogou as consultas de IR mínimo/dividendos (13/12) e da ZFM (14/12), o pacote fiscal pode ser votado na Câmara e a Fiesp pede adiar a reforma para 2028.",
+  "itens": [
+   {
+    "titulo": "Fato novo: Durigan diz que governo chega a 'entendimentos comuns' com o relator da CBS; CAE analisa hoje (9/12), às 12h, a alíquota, com Braga em cerca de 10% contra 11,3% do governo",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-09",
+    "oQueMudou": "Segundo a imprensa (Brasil 247, Tribuna do Sertão, Agenda do Poder), o ministro Dario Durigan disse que o governo está 'chegando a entendimentos comuns' com o relator Eduardo Braga (MDB-AM) e que, com as exceções e reduções da reforma, a carga efetiva média seria de 8,5%. A CAE do Senado analisa hoje, às 12h, o projeto de resolução sobre a alíquota de referência da CBS de 2027. O governo defende os 11,3% do TCU; Braga defende cerca de 10%. Segundo a Folha, um assessor da Fazenda disse que o Senado pode fazer duas mudanças que reduzem a alíquota (uma seria usar só 2024 como referência). Se aprovado na CAE, o texto vai ao Plenário. O prazo é 15/12; sem resolução, vale o cálculo do TCU. Ainda sem ato oficial, e o resultado da votação de hoje não estava publicado na hora desta pesquisa.",
+    "impacto": "A alíquota de referência define o custo de 2027 de todas as empresas; a redução de 60% da saúde incide sobre ela. Para os clientes médicos, o número final muda a simulação entre Simples e regime regular, mas só vale depois da resolução do Senado.",
+    "acao": "Manter as simulações em 11,3% e refazê-las assim que a CAE e o Plenário decidirem. Avisar clientes de que o número pode cair para perto de 10%.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Tribuna do Sertão: comissão do Senado analisa alíquota da CBS após negociações (09/12)",
+      "url": "https://www.tribunadosertao.com.br/financas/2026/12/09/1040281-reforma-tributaria-comissao-do-senado-analisa-aliquota-da-cbs-apos-negociacoes"
+     },
+     {
+      "nome": "Brasil 247: governo avança em consenso sobre CBS com relator, diz Durigan",
+      "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan/"
+     },
+     {
+      "nome": "Senado Notícias: CAE adia análise da alíquota da CBS para quarta",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Receita reabre diálogo com a OCB sobre o Decreto 13.194; cooperativas médicas ainda não podem deduzir repasses a médicos e o prazo de opção vai até 15/12",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-09",
+    "oQueMudou": "Segundo a imprensa (Aqui Notícias, CNN Brasil, Exame), depois de conversas da OCB com representantes do Executivo e da Frencoop, a Receita reabriu o diálogo sobre os pontos do Decreto 13.194/2026 contestados pelas cooperativas. Para as cooperativas de saúde, o decreto impede deduzir da base os valores pagos a médicos e dentistas cooperados. A Receita diz que o decreto não cria tributo nem aumenta a carga. Não há acordo nem ato de ajuste divulgado. O prazo de opção das cooperativas pelo regime específico segue até 15/12/2026.",
+    "impacto": "Cooperativas médicas (como as Unimed) e seus cooperados podem ter mudança na base de cálculo se o decreto não for ajustado. Clínicas e médicos que prestam serviço a cooperativas devem esperar revisão de preço e de contratos.",
+    "acao": "Clientes ligados a cooperativas médicas: confirmar com a cooperativa se a opção pelo regime específico será enviada até 15/12 e acompanhar eventual ajuste do decreto.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Aqui Notícias: regras da reforma colocam cooperativas em alerta e OCB negocia mudanças com a Receita",
+      "url": "https://aquinoticias.com/aqui-negocios/aqui-negocios/regras-da-reforma-tributaria-colocam-cooperativas-em-alerta-e-ocb-negocia-mudancas-com-receita/"
+     },
+     {
+      "nome": "CNN Brasil: reforma tributária pode inviabilizar modelo cooperativista, diz OCB",
+      "url": "https://www.cnnbrasil.com.br/agro/reforma-tributaria-pode-inviabilizar-modelo-cooperativista-diz-ocb/"
+     },
+     {
+      "nome": "Receita Federal: prazo de opção das cooperativas até 15 de dezembro",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita prorroga as consultas públicas: IR mínimo, lucros e dividendos vai até 13/12 e produtos da Zona Franca (IPI) até 14/12",
+    "alcance": "geral",
+    "tema": "renda",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-08",
+    "oQueMudou": "A Receita Federal prorrogou o prazo da consulta pública sobre a minuta de instrução normativa que regulamenta a Lei 15.270/2025 (IR mínimo das altas rendas e tributação de lucros e dividendos). O prazo, que era 9/12, passou para domingo, 13/12. Segundo o Rota da Jurisprudência, a consulta sobre os produtos da Zona Franca de Manaus que mantêm IPI em 2027 foi estendida para 14/12 (a Receita noticiou a prorrogação em 8/12; a nova data vem dessa fonte). Contribuições pelo portal Brasil Participativo ou pelo e-mail da Cotin.",
+    "impacto": "Médicos sócios de clínicas e pessoas físicas de alta renda podem opinar sobre as regras de retenção na fonte de dividendos e do IR mínimo antes da norma final.",
+    "acao": "Se algum cliente médico sócio for afetado pelas regras de dividendos, enviar sugestões até 13/12 e reavaliar a distribuição de lucros quando a IN sair.",
+    "prazo": "2026-12-13",
+    "fontes": [
+     {
+      "nome": "Receita Federal: prorroga prazo da consulta pública sobre altas rendas e lucros e dividendos",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+     },
+     {
+      "nome": "Rota da Jurisprudência: consultas sobre altas rendas e IPI da ZFM prorrogadas",
+      "url": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-prorroga-consultas-publicas-sobre-tributacao-das-altas-rendas-e-ipi-da-zona-franca-de-manaus/"
+     }
+    ]
+   },
+   {
+    "titulo": "Pacote fiscal na Câmara: votação pode ser hoje (9/12) e o Imposto Seletivo deve entrar no texto; PEC corta 30% das emendas",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-08",
+    "oQueMudou": "Segundo Money Times, ND Mais e Valor, o presidente da Câmara, Hugo Motta, prevê votar na quarta (9/12) o projeto de receitas (PL 6155/26, relator Cláudio Cajado): CSLL dos bancos de 20% para 25%, taxação de big techs e renda rural no IR mínimo das altas rendas. A urgência foi aprovada por 318 a 153. Segundo o líder do governo, há acordo para incluir no texto o conteúdo da MP 1.399 (alíquotas do Imposto Seletivo). Segundo Durigan, a PEC fiscal prevê corte de 30% das emendas parlamentares, e há negociação para reduzir a 20%. Tudo ainda sem ato oficial.",
+    "impacto": "Se o Imposto Seletivo for incluído no projeto, a MP 1.399 (prazo 31/12) perde a pressão de ser convertida em lei. Para os clientes médicos, o efeito direto é pequeno; o IR mínimo e a retenção de dividendos importam para sócios.",
+    "acao": "Acompanhar a votação e o texto final; sem ação imediata para os clientes.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Money Times: projeto de ajuste fiscal pode ser votado na Câmara na quarta (9)",
+      "url": "https://www.moneytimes.com.br/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta-mazv/"
+     },
+     {
+      "nome": "ND Mais: Hugo Motta acelera pacote fiscal",
+      "url": "https://ndmais.com.br/economia/pacote-fiscal-tera-prioridade-na-camara-e-pode-ser-votado-nesta-quarta-feira-veja-o-que-muda/"
+     },
+     {
+      "nome": "Money Times: Durigan diz que PEC é para cortar 30% de todas as emendas",
+      "url": "https://www.moneytimes.com.br/durigan-pec-e-para-cortar-30-de-todas-as-emendas-definicao-de-como-vai-ser-cabe-ao-congresso-ccgg/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fiesp pede formalmente adiar o início efetivo da reforma de janeiro de 2027 para janeiro de 2028; governo diz que não cogita adiar",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-08",
+    "oQueMudou": "A Fiesp pediu que o início efetivo da reforma saia de 1º/1/2027 para 2028, alegando insegurança jurídica, falta de definição da alíquota da CBS e de normas sobre notas, compensação e recolhimento (Fiesp, Exame). A entidade vai recorrer ao Congresso, ao STF e ao governo. O STF (ADI 8053, Toffoli) deu 5 dias ao governo e ao Congresso em 2/12; não há notícia de manifestação da AGU ou da PGR nem de decisão sobre a liminar. Durigan diz que o governo não cogita adiar. Ainda sem ato oficial.",
+    "impacto": "Nada muda no calendário até uma decisão formal; as regras de 2027 seguem valendo. O risco de adiamento é baixo no momento, mas existe.",
+    "acao": "Manter o preparo para 1º/1/2027 (notas com CBS, Simples, CNPJ de médicos autônomos). Não suspender a adaptação à espera do STF.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Fiesp: defende adiamento do início efetivo da reforma para 2028",
+      "url": "https://www.fiesp.com.br/mobile/noticias/?id=311573"
+     },
+     {
+      "nome": "Exame: devido à insegurança jurídica, Fiesp pede adiamento",
+      "url": "https://exame.com/esferabrasil/devido-a-inseguranca-juridica-fiesp-pede-adiamento-do-inicio-da-reforma-tributaria/"
+     },
+     {
+      "nome": "Reformatributaria.com: Toffoli dá 5 dias para governo e Comitê se manifestarem",
+      "url": "https://www.reformatributaria.com/justica/toffoli-da-5-dias-para-governo-e-comite-se-manifestarem-sobre-adiamento-da-reforma-tributaria"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-09",
+    "evento": "Hoje, às 12h: a CAE do Senado analisa o relatório de Braga sobre a alíquota de referência da CBS de 2027, adiado de 8/12 (Senado Notícias); o resultado ainda não estava publicado."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Meta de Braga para concluir o texto sobre a alíquota da CBS, segundo a imprensa (outras fontes citam 14 ou 15/12; sem ato oficial)."
+   },
+   {
+    "data": "2026-12-09",
+    "evento": "Possível votação, na Câmara, do pacote fiscal (PL 6155/26) com o conteúdo do Imposto Seletivo, segundo Motta e a imprensa; sem ato oficial."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-13",
+    "evento": "Novo fim da consulta pública da Receita sobre IR mínimo das altas rendas e lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-14",
+    "evento": "Novo fim da consulta pública da Receita sobre produtos da ZFM e IPI em 2027, segundo o Rota da Jurisprudência."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Prazo para o Senado fixar a alíquota de referência da CBS de 2027; se não houver resolução, vale a alíquota calculada pelo TCU (11,3%), segundo a imprensa (possível adiamento até 22/12)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-08",
   "edicao": 39,
   "resumo": "Para clientes médicos: DeRE já recebe eventos mensais, com entrega de novembro em 15/12 (operadoras e cooperativas), e a Fhemig já pede CNPJ de médicos autônomos nos plantões. No geral: a CAE adiou para quarta (9/12), às 12h, o relatório sobre a alíquota da CBS (TCU: 11,3%; IBPT: no máximo 9,53%); a Fazenda diz que mantém o calendário de 2027 e aliviará exigências; Receita defere 376.551 opções pelo Simples e a NFS-e Nacional ganha novo modelo.",
@@ -180,7 +410,7 @@
    },
    {
     "data": "2026-12-09",
-    "evento": "Quarta, às 12h: a CAE do Senado apresenta o relatório de Braga sobre a alíquota de referência da CBS de 2027, adiado de 8/12 (Senado Notícias)."
+    "evento": "Hoje, às 12h: a CAE do Senado analisa o relatório de Braga sobre a alíquota de referência da CBS de 2027, adiado de 8/12 (Senado Notícias); o resultado ainda não estava publicado."
    },
    {
     "data": "2026-12-09",
