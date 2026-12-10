@@ -2,7 +2,7 @@
  {
   "data": "2026-12-10",
   "edicao": 41,
-  "resumo": "Para os clientes médicos: com a CBS de 10,5% aprovada pelo Senado, a redução de 60% da saúde levaria a cerca de 4,2% (conta nossa); laboratórios alertam para custo de insumos na transição e o Ministério da Saúde defende o Imposto Seletivo. No geral: o Plenário do Senado fixou a CBS em 10,5%, a Câmara aprovou o pacote fiscal e a Receita disse ao STF que adiar custaria R$ 65,5 bilhões.",
+  "resumo": "Para os clientes médicos: com a CBS de 10,5% aprovada pelo Senado, a redução de 60% da saúde levaria a cerca de 4,2% (conta nossa); laboratórios alertam para custo de insumos na transição e o Ministério da Saúde defende o Imposto Seletivo. No geral: o Plenário do Senado fixou a CBS em 10,5%, a Câmara aprovou o pacote fiscal e a Receita disse ao STF que adiar custaria R$ 65,5 bilhões. Atualização das 17h: o Senado aprovou a PEC do ajuste fiscal (corte de 30% no custeio não vale para saúde e educação; vai à Câmara) e as incorporadoras pediram mais 90 dias para a CBS.",
   "itens": [
    {
     "titulo": "Fato novo: Plenário do Senado aprova a CBS de 10,5% para 2027 (PRS 76/2026); com a redução de 60%, a saúde ficaria perto de 4,2%",
@@ -108,12 +108,33 @@
       "url": "https://futurodasaude.com.br/imposto-seletivo-ministerio-da-saude-defende-instrumento-de-prevencao-doencas-cronicas/"
      }
     ]
+   },
+   {
+    "titulo": "Fato novo: Senado aprova a PEC do ajuste fiscal em dois turnos (68 a 7 e 66 a 8); corte de 30% no custeio não vale para saúde e educação; texto vai à Câmara",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "O Plenário do Senado aprovou a PEC 26/2026 em dois turnos. A PEC cria gatilhos de contenção de despesas quando a dívida/PIB cresce: corte de 30% no custeio, que não vale para saúde e educação, e de 10% nas emendas parlamentares. O relator Camilo Santana retirou pontos do texto original. O texto ainda precisa ser votado pela Câmara.",
+    "impacto": "Para o setor de saúde, a notícia é de que o custeio da saúde fica fora do corte de 30% previsto na PEC. O piso da saúde também aparece no PLP 299/2026 (LC 239/2026), tratado em edições anteriores. Ainda não há efeito direto sobre os tributos dos clientes médicos.",
+    "acao": "Acompanhar a votação na Câmara. Não há providência para os clientes agora.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara"
+     },
+     {
+      "nome": "Senado Notícias",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+     }
+    ]
    }
   ],
   "agenda": [
    {
-    "data": "2026-12-10",
-    "evento": "Senado retoma a votação da PEC do ajuste fiscal às 10h e recebe o pacote fiscal aprovado na Câmara (Senado Notícias)."
+    "data": "2026-12-11",
+    "evento": "Câmara deve receber a PEC do ajuste fiscal aprovada pelo Senado em 10/12 e o pacote fiscal aprovado pela Câmara segue em análise no Senado (Agência Brasil, Senado Notícias)."
    },
    {
     "data": "2026-12-11",
