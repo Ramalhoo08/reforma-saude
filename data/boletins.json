@@ -1,5 +1,211 @@
 [
  {
+  "data": "2026-12-10",
+  "edicao": 41,
+  "resumo": "Para os clientes médicos: com a CBS de 10,5% aprovada pelo Senado, a redução de 60% da saúde levaria a cerca de 4,2% (conta nossa); laboratórios alertam para custo de insumos na transição e o Ministério da Saúde defende o Imposto Seletivo. No geral: o Plenário do Senado fixou a CBS em 10,5%, a Câmara aprovou o pacote fiscal e a Receita disse ao STF que adiar custaria R$ 65,5 bilhões.",
+  "itens": [
+   {
+    "titulo": "Fato novo: Plenário do Senado aprova a CBS de 10,5% para 2027 (PRS 76/2026); com a redução de 60%, a saúde ficaria perto de 4,2%",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Em 9/12, em votação simbólica, o Plenário do Senado aprovou o projeto de resolução que fixa a alíquota de referência da CBS de 2027 em 10,5%, abaixo dos 11,3% do TCU. Segundo o Senado Notícias, Braga usou hiato de conformidade de 12,5% (TCU: 15,9%); a alíquota-padrão efetiva seria de 10,4%, porque 0,1 ponto vai para o IBS de teste, e a alíquota média na cesta das famílias é de 7,1%. O texto segue para promulgação. Segundo a imprensa, Braga defendeu acompanhamento trimestral da arrecadação, sem obrigação na resolução; as fontes divergem sobre o detalhe, vale conferir o texto promulgado.",
+    "impacto": "Para as empresas, a CBS cheia de 2027 cai em relação ao cenário do TCU. Para clientes médicos, a redução de 60% incide sobre a referência: 40% de 10,5% dá cerca de 4,2% de CBS (conta nossa, não consta das fontes); o IBS segue em 0,1% em 2027.",
+    "acao": "Refazer as simulações de 2027 com 10,5% (e a alíquota-padrão de 10,4%) para clínicas, laboratórios e médicos PJ; conferir a promulgação da resolução.",
+    "prazo": "2026-12-22",
+    "fontes": [
+     {
+      "nome": "Senado Notícias – Senado fixa em 10,5% a alíquota de referência da CBS",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+     },
+     {
+      "nome": "Agência Brasil – Senado aprova CBS de 10,5% para 2027",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita diz ao STF que adiar a reforma por um ano custaria R$ 65,5 bilhões (90 dias: R$ 24,1 bilhões); CNS abre nova ação",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Segundo o Canal Rural e o DGABC, em nota técnica ao ministro Toffoli (ADI 8053, de CNA, CNC e CNT) a Receita calculou perda de R$ 65,5 bilhões em 2027 se o regime de transição valesse o ano todo, e de R$ 24,1 bilhões em 90 dias de adiamento. Segundo o Times Brasil, a Confederação Nacional de Serviços também ajuizou ADI em 9/12 contra a cobrança da CBS em janeiro. O STF ainda não decidiu a liminar; ainda sem ato oficial de adiamento.",
+    "impacto": "Calendário de 1º/1/2027 segue valendo até haver decisão do STF ou emenda constitucional; o risco de adiamento continua, mas diminui o tempo para mudar.",
+    "acao": "Manter o preparo para janeiro de 2027 e avisar os clientes se o STF decidir.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Canal Rural – Receita calcula perda de R$ 65,5 bilhões com adiamento",
+      "url": "https://www.canalrural.com.br/economia/receita-calcula-perda-de-r-655-bilhoes-com-adiamento-da-reforma-tributaria/"
+     },
+     {
+      "nome": "DGABC – Receita diz ao STF que adiar reforma causaria perda de R$ 65,5 bi",
+      "url": "https://www.dgabc.com.br/Noticia/4373367/receita-diz-ao-stf-que-adiar-reforma-tributaria-causaria-perda-de-rs-65-5-bi"
+     },
+     {
+      "nome": "Times Brasil – CNS aciona STF contra cobrança da CBS em janeiro",
+      "url": "https://timesbrasil.com.br/brasil/cns-aciona-stf-contra-cobranca-da-cbs-em-janeiro/"
+     }
+    ]
+   },
+   {
+    "titulo": "Câmara aprova o pacote fiscal por 361 a 122, com o conteúdo do Imposto Seletivo; texto vai ao Senado",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Em 9/12, segundo a Agência Brasil e a imprensa, a Câmara aprovou o texto-base do pacote fiscal: contribuição de 5% sobre receitas de big techs, mais tributação de bancos, IR de 5% sobre LCI e LCA, e o relator Claudio Cajado incorporou o conteúdo da MP do Imposto Seletivo. Saíram do texto o trecho sobre cigarros eletrônicos e o IR mínimo para renda rural. O projeto chega ao Senado; ainda sem ato oficial de conversão.",
+    "impacto": "Nada muda de imediato para as empresas. O Imposto Seletivo segue previsto para início de cobrança em 2/2/2027, e o destino do texto no Senado define se ele vale.",
+    "acao": "Acompanhar a votação no Senado; avisar clientes de bebidas, tabaco e afins só se o texto for convertido.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Brasil – Câmara aprova projeto de pacote fiscal do governo",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo"
+     },
+     {
+      "nome": "Senado Notícias – Aprovado na Câmara, projeto com medidas fiscais chega ao Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado"
+     }
+    ]
+   },
+   {
+    "titulo": "Laboratórios alertam que a reforma pode encarecer exames na transição, por insumos importados e regras de crédito",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Segundo a Exame e o Monitor Mercantil, o presidente-executivo da Câmara Brasileira de Diagnóstico Laboratorial, Carlos Eduardo Gouvêa, disse que exames podem ficar mais caros durante a transição, pela tributação de reagentes e equipamentos importados e pelo aproveitamento de créditos. Posição de entidade, sem número oficial; a LC 214 mantém a redução de 60% para serviços de saúde.",
+    "impacto": "Laboratórios com muito insumo importado devem checar o efeito do crédito no caixa de 2027.",
+    "acao": "Mapear insumos importados e créditos dos clientes laboratórios antes de janeiro.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Exame – Reforma Tributária pode encarecer exames e pressionar laboratórios?",
+      "url": "https://exame.com/bussola/reforma-tributaria-pode-encarecer-exames-e-pressionar-laboratorios/"
+     },
+     {
+      "nome": "Monitor Mercantil – Reforma tributária pode encarecer exames",
+      "url": "https://monitormercantil.com.br/reforma-tributaria-pode-encarecer-exames-e-pressionar-laboratorios/"
+     }
+    ]
+   },
+   {
+    "titulo": "Ministério da Saúde defende o Imposto Seletivo como instrumento de prevenção de doenças crônicas",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Em 9/12, segundo o Futuro da Saúde, o secretário-executivo Adriano Massuda defendeu em evento da Opas o Imposto Seletivo (tabaco, bebidas alcoólicas e açucaradas) como política de prevenção, com metas de 2030 como cortar 40% do tabagismo. Posição do ministério, sem ato oficial; as alíquotas ainda dependem do Congresso.",
+    "impacto": "Sem efeito direto sobre a tributação de clínicas e médicos; mostra a posição do governo na discussão das alíquotas do Imposto Seletivo.",
+    "acao": "Só acompanhar.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Futuro da Saúde – Ministério da Saúde defende Imposto Seletivo",
+      "url": "https://futurodasaude.com.br/imposto-seletivo-ministerio-da-saude-defende-instrumento-de-prevencao-doencas-cronicas/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-10",
+    "evento": "Senado retoma a votação da PEC do ajuste fiscal às 10h e recebe o pacote fiscal aprovado na Câmara (Senado Notícias)."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-13",
+    "evento": "Novo fim da consulta pública da Receita sobre IR mínimo das altas rendas e lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-14",
+    "evento": "Novo fim da consulta pública da Receita sobre produtos da ZFM e IPI em 2027, segundo o Rota da Jurisprudência."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-22",
+    "evento": "Limite citado pelo Senado para a resolução da CBS de 10,5% (aprovada em Plenário em 9/12) ser promulgada; depois disso valeria o cálculo do TCU (Senado Notícias)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-09",
   "edicao": 40,
   "resumo": "Para os clientes médicos: a Receita reabriu o diálogo com a OCB sobre o decreto que impede cooperativas de saúde de deduzir repasses a médicos, e a opção das cooperativas vai até 15/12. No geral: a CAE do Senado aprovou a CBS de 10,5% para 2027 (o TCU calculou 11,3%) e o texto vai ao Plenário, a Receita prorrogou as consultas de IR mínimo/dividendos (13/12) e da ZFM (14/12), o pacote fiscal com o Imposto Seletivo pode ser votado na Câmara e a Fiesp pede adiar a reforma para 2028.",

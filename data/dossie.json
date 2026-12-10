@@ -532,7 +532,7 @@
   "id": "aliquota-referencia-2027",
   "ordem": 11,
   "titulo": "Alíquota de referência da CBS para 2027",
-  "resumo": "O TCU aprovou em 28/10/2026 o cálculo da alíquota de referência da CBS para 2027: 11,3468% (11,3%). Em 9/12 a CAE aprovou 10,5%; falta o Plenário do Senado fixar a alíquota por resolução até 15/12/2026; sem ela, vale o cálculo do TCU. A redução de 60% da saúde incide sobre essa referência.",
+  "resumo": "O TCU aprovou em 28/10/2026 o cálculo da alíquota de referência da CBS para 2027: 11,3468% (11,3%). Em 9/12 a CAE e o Plenário do Senado aprovaram 10,5% (PRS 76/2026); o texto segue para promulgação. A redução de 60% da saúde incide sobre essa referência.",
   "pontos": [
    "Na LC 214 (art. 349, § 1º), o TCU envia os cálculos até 15/09 e o Senado fixa até 31/10 do ano anterior. O Decreto 12.955/2026 (art. 590, § 2º) prorroga esses prazos em 45 dias em 2026, o que leva a 30/10 e 15/12.",
    "Se o Senado não fixar a alíquota a tempo, vale a alíquota calculada pelo TCU (LC 214, art. 349, § 2º).",
@@ -570,12 +570,17 @@
    "Segundo o IBPT (estudo com a PriceTax, 07/12/2026), a CBS não precisa passar de 9,53% para manter a arrecadação; a CAE do Senado tem a votação na pauta de 8/12, às 10h. Ainda sem ato oficial.",
    "08/12/2026: segundo o Senado Notícias e o InfoMoney, a CAE adiou para 9/12, às 12h, o relatório de Braga, que quer mais tempo com a Fazenda sobre a base do TCU; ele defende cerca de 10%. Prazo formal: 15/12; sem resolução vale o 11,3%. Ainda sem ato oficial.",
    "09/12/2026: segundo Brasil 247 e Tribuna do Sertão, Durigan disse que o governo chega a 'entendimentos comuns' com Braga (carga efetiva média de 8,5%); a CAE analisa o relatório às 12h de 9/12. O governo defende 11,3% e Braga cerca de 10%. Segundo a Folha, um assessor da Fazenda disse que o Senado pode fazer duas mudanças que reduzem a alíquota. Resultado da votação não publicado até esta pesquisa; ainda sem ato oficial.",
-   "09/12/2026: segundo o Senado Notícias e a Exame, a CAE aprovou o relatório de Braga que fixa a CBS de 2027 em 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% (TCU: 15,9%), só dados de 2024 e desconto de 39,6% nas compras públicas (antes 44,2%); alíquota média efetiva de 7,1% na cesta padrão. Urgência aprovada para o Plenário; falta a votação em Plenário, e sem resolução até 15/12 vale o 11,3%."
+   "09/12/2026: segundo o Senado Notícias e a Exame, a CAE aprovou o relatório de Braga que fixa a CBS de 2027 em 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% (TCU: 15,9%), só dados de 2024 e desconto de 39,6% nas compras públicas (antes 44,2%); alíquota média efetiva de 7,1% na cesta padrão. Urgência aprovada para o Plenário; falta a votação em Plenário, e sem resolução até 15/12 vale o 11,3%.",
+   "10/12/2026: segundo o Senado Notícias e a Agência Brasil, o Plenário aprovou em 9/12, em votação simbólica, a CBS de 10,5% para 2027; alíquota-padrão efetiva de 10,4% (0,1 ponto vai ao IBS de teste); texto vai à promulgação. Com a redução de 60%, a saúde ficaria perto de 4,2% (conta nossa)."
   ],
-  "impacto": "Há um número de partida do TCU (11,3%) e um proposto pela CAE (10,5%) para simular 2027; só vale o da resolução do Senado.",
-  "acao": "Simular 2027 com 10,5% e 11,3% e revisar quando o Plenário do Senado votar (até 15/12/2026).",
-  "status": "em discussão",
+  "impacto": "A referência de 2027 é 10,5%, aprovada pelo Senado; falta a promulgação.",
+  "acao": "Simular 2027 com 10,5% (4,2% na saúde, conta nossa) e conferir a promulgação.",
+  "status": "regulamentado",
   "fontes": [
+   {
+    "nome": "Senado Notícias – Senado fixa em 10,5% a alíquota de referência da CBS",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+   },
    {
     "nome": "Senado Notícias – Comissão do Senado aprova CBS de 10,5% para 2027",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
@@ -745,7 +750,7 @@
     "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan/"
    }
   ],
-  "atualizadoEm": "2026-12-09"
+  "atualizadoEm": "2026-12-10"
  },
  {
   "id": "renda-lei-15270-dividendos",
