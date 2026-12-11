@@ -2,8 +2,29 @@
  {
   "data": "2026-12-11",
   "edicao": 42,
-  "resumo": "Para os clientes médicos: a DeRE já aceita os códigos da versão 1.4.0, e a 1ª entrega mensal vence em 15/12. No geral: a Câmara concluiu o pacote fiscal com o Imposto Seletivo, que vai à sanção; a Câmara aprovou a PEC do ajuste em 1º turno; e a PGFN tirou IBS e CBS da base do IPI.",
+  "resumo": "Para os clientes médicos: a Câmara aprovou em 2º turno a PEC do ajuste fiscal, com o corte de custeio poupando saúde e educação; a DeRE já aceita os códigos da versão 1.4.0 e a 1ª entrega mensal vence em 15/12. No geral: o pacote fiscal com o Imposto Seletivo vai à sanção e a Receita e a PGFN publicaram novidades sobre CBS/IBS.",
   "itens": [
+   {
+    "titulo": "Fato novo: Câmara aprova a PEC do ajuste fiscal em 2º turno (362 a 121); promulgação marcada para hoje, e o corte de 30% no custeio não vale para saúde e educação",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "Segundo a Agência Câmara e o Senado Notícias, a Câmara aprovou em 2º turno a PEC 26/2026 por 362 a 121, depois do 1º turno de 10/12. A promulgação estava marcada para esta sexta (11/12), às 17h, e a busca não achou confirmação de que ocorreu (ainda sem ato oficial publicado). O corte de 30% no custeio administrativo não vale para saúde e educação e não reduz os pisos constitucionais; emendas parlamentares caem 10%. A Câmara retirou a trava de repasses a estados e municípios (FPE/FPM) até 2030. A economia projetada é de cerca de R$ 78 bilhões por ano a partir de 2027.",
+    "impacto": "Para os clientes médicos, o texto não corta o custeio da saúde, o que reduz o risco para quem depende de repasses públicos (SUS, convênios, hospitais filantrópicos). Para as empresas em geral, não muda tributo da reforma, mas faz parte do pacote fiscal que acompanha a CBS de 2027.",
+    "acao": "Acompanhar a promulgação e a publicação da emenda constitucional. Avisar clientes que dependem de verbas públicas de que o piso da saúde foi preservado no texto aprovado.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Câmara: Câmara aprova PEC do ajuste fiscal em segundo turno; proposta será promulgada hoje",
+      "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje"
+     },
+     {
+      "nome": "Senado Notícias: Câmara aprova PEC do ajuste fiscal; texto vai à promulgação",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao"
+     }
+    ]
+   },
    {
     "titulo": "Fato novo: Câmara conclui o pacote fiscal (PL 6.155/2026) na madrugada de 11/12, com as alíquotas do Imposto Seletivo; texto vai à sanção",
     "alcance": "geral",
@@ -92,7 +113,7 @@
   "agenda": [
    {
     "data": "2026-12-11",
-    "evento": "Câmara deve concluir em 11/12 o 2º turno da PEC do ajuste fiscal (PEC 26/2026); o PL 6.155/2026, com o Imposto Seletivo, segue para sanção presidencial (Agência Câmara)."
+    "evento": "Promulgação da PEC 26/2026 (ajuste fiscal), aprovada em 2º turno em 11/12, estava marcada para as 17h de hoje, segundo o Senado Notícias (sem confirmação ainda). O PL 6.155/2026, com o Imposto Seletivo, segue para sanção presidencial (Agência Câmara)."
    },
    {
     "data": "2026-12-11",
