@@ -247,7 +247,8 @@
    "02/12/2026: nota da Receita sobre o Decreto 13.194 e a Resolução CGIBS 23 informa que, em função de decisão judicial, a opção das cooperativas pelo regime específico termina em 15/12/2026. O Sistema OCB critica o decreto (segundo Canal Rural e Exame); nas cooperativas médicas, o ponto citado é a base de cálculo, sem detalhe. Texto do decreto não lido diretamente.",
    "03/12/2026: segundo Gazeta do Povo e Sem Pauta News, a OCB diz que, para cooperativas de saúde, o decreto impede deduzir da base os repasses a médicos e dentistas cooperados; o governo afirma que não cria tributo nem aumenta a carga. Sem ato de ajuste; texto do decreto não lido diretamente.",
    "DeRE: o ambiente Beta recebe os eventos mensais desde 04/12/2026; a 1ª entrega (novembro/2026) vence em 15/12 (Receita Federal).",
-   "09/12/2026: segundo Aqui Notícias e Exame, após conversas da OCB com o Executivo, a Receita reabriu o diálogo sobre os pontos contestados do Decreto 13.194 (para cooperativas de saúde, a não dedução dos repasses a médicos e dentistas cooperados). Sem acordo nem ato de ajuste; a Receita diz que não há aumento de carga."
+   "09/12/2026: segundo Aqui Notícias e Exame, após conversas da OCB com o Executivo, a Receita reabriu o diálogo sobre os pontos contestados do Decreto 13.194 (para cooperativas de saúde, a não dedução dos repasses a médicos e dentistas cooperados). Sem acordo nem ato de ajuste; a Receita diz que não há aumento de carga.",
+   "DeRE: desde 10/12 os ambientes aceitam os códigos da versão 1.4.0 (87 de 759 códigos pedem atenção); plano de contas deve seguir uma única versão."
   ],
   "impacto": "A relação clínica–operadora não muda na forma de faturar, mas a nota passa a ter IBS/CBS, a glosa não paga sai da base do prestador e a operadora passa a controlar mais os documentos (manifestação do adquirente na NFS-e). Médicos cooperados e cooperativas médicas precisam decidir sobre o regime das cooperativas até 31/10/2026.",
   "acao": "Para clientes que faturam a operadoras: revisar contratos e tabelas, alinhar o tratamento das glosas e avisar que a operadora poderá contestar a NFS-e. Para operadoras e cooperativas obrigadas à DeRE: programar a 1ª entrega mensal para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027, conferindo a data no Ato Conjunto nº 7. Para cooperativas do Sistema OCB, o prazo de opção está suspenso por liminar; confirmar o registro na OCB e acompanhar os atos pendentes.",
@@ -312,9 +313,13 @@
    {
     "nome": "Aqui Notícias – OCB negocia mudanças com a Receita",
     "url": "https://aquinoticias.com/aqui-negocios/aqui-negocios/regras-da-reforma-tributaria-colocam-cooperativas-em-alerta-e-ocb-negocia-mudancas-com-receita/"
+   },
+   {
+    "nome": "Fenacon (nota CGIBS/Receita)",
+    "url": "https://fenacon.org.br/reforma-tributaria/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0/"
    }
   ],
-  "atualizadoEm": "2026-12-09"
+  "atualizadoEm": "2026-12-11"
  },
  {
   "id": "simples-nacional-ibs-cbs",

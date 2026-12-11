@@ -1,5 +1,194 @@
 [
  {
+  "data": "2026-12-11",
+  "edicao": 42,
+  "resumo": "Para os clientes médicos: a DeRE já aceita os códigos da versão 1.4.0, e a 1ª entrega mensal vence em 15/12. No geral: a Câmara concluiu o pacote fiscal com o Imposto Seletivo, que vai à sanção; a Câmara aprovou a PEC do ajuste em 1º turno; e a PGFN tirou IBS e CBS da base do IPI.",
+  "itens": [
+   {
+    "titulo": "Fato novo: Câmara conclui o pacote fiscal (PL 6.155/2026) na madrugada de 11/12, com as alíquotas do Imposto Seletivo; texto vai à sanção",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "Segundo a Agência Câmara, o PL 6.155/2026 foi aprovado pelo Senado em 10/12 (47 a 25), com mudanças, e voltou à Câmara, que concluiu a votação na madrugada de 11/12. O texto incorporou a MP 1.399/2026 (alíquotas do Imposto Seletivo para 2027) e segue para sanção presidencial. Traz ainda a Cide-Digital de 5% sobre grandes empresas de tecnologia, IRRF de 5% sobre LCA, LCI, CRA e CRI e retenção do Sistema S de 3,5% para 7%. Segundo a imprensa, a cobrança do Imposto Seletivo começa em 2/2/2027. Ainda sem sanção.",
+    "impacto": "Se for sancionado até 31/12, o Imposto Seletivo passa a valer em 2027 por regime provisório. Para clínicas e médicos PJ o efeito direto é pequeno, mas a mudança no IR sobre aplicações isentas pode afetar a carteira de investimentos dos sócios.",
+    "acao": "Acompanhar a sanção e avisar clientes com aplicações em LCI, LCA, CRI e CRA sobre o IR de 5%.",
+    "prazo": "2026-12-31",
+    "fontes": [
+     {
+      "nome": "Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+     },
+     {
+      "nome": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Câmara aprova em 1º turno a PEC do ajuste fiscal (356 a 116); Senado manteve compensação de créditos de PIS/Cofins com a CBS",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Segundo a imprensa, a Câmara aprovou em 10/12 o texto-base da PEC 26/2026 em 1º turno (356 a 116, 3 abstenções), com o 2º turno previsto para 11/12 e sem alterar o texto do Senado. A exceção para saúde e educação no corte de 30% do custeio é mantida. No Senado, segundo o Canal Rural e a Agência FPA, a emenda de Tereza Cristina preservou o uso de créditos acumulados de PIS e Cofins para compensar a CBS. Ainda sem promulgação.",
+    "impacto": "Empresas com saldo credor de PIS e Cofins devem poder usá-lo para pagar CBS em 2027. Para a saúde, o corte do custeio federal continua sem atingir os gastos do setor.",
+    "acao": "Levantar o saldo de créditos acumulados de PIS e Cofins dos clientes que o tenham, para planejar a compensação com a CBS.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/camara-deve-concluir-votacao-da-pec-do-ajuste-fiscal-nesta-sexta-feira-11"
+     },
+     {
+      "nome": "Canal Rural",
+      "url": "https://www.canalrural.com.br/politica/senado-preserva-compensacao-de-creditos-de-pis-e-cofins-com-a-cbs/"
+     }
+    ]
+   },
+   {
+    "titulo": "PGFN conclui que IBS e CBS não entram na base de cálculo do IPI (Parecer SEI nº 3.207/2026)",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Segundo o Migalhas e o JOTA, parecer da PGFN afasta a inclusão de IBS e CBS na base do IPI, e procuradores ficam dispensados de recorrer nas ações sobre o tema. O parecer não cobre ICMS e ISS, que dependem do PLP 16/2025 ou de decisão judicial.",
+    "impacto": "Vale para indústrias e importadores. Para clínicas e médicos, o efeito é indireto, só na compra de equipamentos e insumos industrializados.",
+    "acao": "Nenhuma ação imediata para clientes de serviços; avisar clientes que também industrializam produtos.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470154/pgfn-afasta-inclusao-de-ibs-e-cbs-da-base-de-calculo-do-ipi"
+     },
+     {
+      "nome": "JOTA",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-exclui-ibs-e-cbs-da-base-de-calculo-do-ipi"
+     }
+    ]
+   },
+   {
+    "titulo": "DeRE: ambientes de produção já aceitam os códigos de tributação da versão 1.4.0 desde 10/12",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-10",
+    "oQueMudou": "Segundo nota conjunta do CGIBS e da Receita, os ambientes de Produção Restrita e de Produção da DeRE passaram a aceitar os códigos da Tabela 11 da versão 1.4.0, sem remover os da 1.3.0. De 759 códigos da 1.3.0, 672 não exigem ajuste e 87 pedem atenção. Quinze códigos foram reaproveitados com outro significado. Cada plano de contas deve seguir uma única versão.",
+    "impacto": "Operadoras e cooperativas médicas obrigadas à DeRE precisam escolher a versão do plano de contas antes da 1ª entrega mensal, em 15/12.",
+    "acao": "Conferir com os clientes obrigados à DeRE qual versão usam e usar a tabela de correspondência (de-para) do CGIBS antes de 15/12.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Fenacon (nota CGIBS/Receita)",
+      "url": "https://fenacon.org.br/reforma-tributaria/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0/"
+     },
+     {
+      "nome": "Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81469/dere-15-codigos-exigem-revisao-do-plano-de-contas/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-11",
+    "evento": "Câmara deve concluir em 11/12 o 2º turno da PEC do ajuste fiscal (PEC 26/2026); o PL 6.155/2026, com o Imposto Seletivo, segue para sanção presidencial (Agência Câmara)."
+   },
+   {
+    "data": "2026-12-11",
+    "evento": "Prazo do grupo do Observatório do STJ para entregar propostas sobre valor da causa e foro de CBS/IBS; debate em 17/12 (JOTA)."
+   },
+   {
+    "data": "2026-12-13",
+    "evento": "Novo fim da consulta pública da Receita sobre IR mínimo das altas rendas e lucros e dividendos (Receita Federal)."
+   },
+   {
+    "data": "2026-12-14",
+    "evento": "Novo fim da consulta pública da Receita sobre produtos da ZFM e IPI em 2027, segundo o Rota da Jurisprudência."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-22",
+    "evento": "Limite citado pelo Senado para a resolução da CBS de 10,5% (aprovada em Plenário em 9/12) ser promulgada; depois disso valeria o cálculo do TCU (Senado Notícias)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo para a sanção do PL 6.155/2026 (que incorporou a MP 1.399) valer a tempo de o Imposto Seletivo produzir efeitos em 2027 (Agência Câmara)."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-10",
   "edicao": 41,
   "resumo": "Para os clientes médicos: com a CBS de 10,5% aprovada pelo Senado, a redução de 60% da saúde levaria a cerca de 4,2% (conta nossa); laboratórios alertam para custo de insumos na transição e o Ministério da Saúde defende o Imposto Seletivo. No geral: o Plenário do Senado fixou a CBS em 10,5%, a Câmara aprovou o pacote fiscal e a Receita disse ao STF que adiar custaria R$ 65,5 bilhões. Atualização das 17h: o Senado aprovou a PEC do ajuste fiscal (corte de 30% no custeio não vale para saúde e educação; vai à Câmara) e as incorporadoras pediram mais 90 dias para a CBS.",
@@ -134,7 +323,7 @@
   "agenda": [
    {
     "data": "2026-12-11",
-    "evento": "Câmara deve receber a PEC do ajuste fiscal aprovada pelo Senado em 10/12 e o pacote fiscal aprovado pela Câmara segue em análise no Senado (Agência Brasil, Senado Notícias)."
+    "evento": "Câmara deve concluir em 11/12 o 2º turno da PEC do ajuste fiscal (PEC 26/2026); o PL 6.155/2026, com o Imposto Seletivo, segue para sanção presidencial (Agência Câmara)."
    },
    {
     "data": "2026-12-11",
@@ -183,6 +372,10 @@
    {
     "data": "2026-12-31",
     "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo para a sanção do PL 6.155/2026 (que incorporou a MP 1.399) valer a tempo de o Imposto Seletivo produzir efeitos em 2027 (Agência Câmara)."
    },
    {
     "data": "2027-01-01",
