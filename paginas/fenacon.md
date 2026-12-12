@@ -1,0 +1,20 @@
+# fenacon
+Fonte: https://fenacon.org.br/reforma-tributaria/
+
+[11 de dezembro de 2026 Fenacon acompanha mobilização no Senado pela votação do PLP 45/2026](https://fenacon.org.br/noticias/fenacon-acompanha-mobilizacao-no-senado-pela-votacao-do-plp-45-2026/)
+[11 de dezembro de 2026 Estudo aponta que a alíquota da CBS pode ser de 9,53% sem perda de arrecadação](https://fenacon.org.br/reforma-tributaria/estudo-aponta-que-a-aliquota-da-cbs-pode-ser-de-953-sem-perda-de-arrecadacao/)
+[11 de dezembro de 2026 CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0](https://fenacon.org.br/reforma-tributaria/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0/)
+[10 de dezembro de 2026 Senado aprova alíquota de 10,5% para a CBS](https://fenacon.org.br/noticias/senado-aprova-aliquota-de-105-da-cbs-para-2027/)
+[10 de dezembro de 2026 Rio de Janeiro recebe edição do Seminário Reforma Tributária pelo Brasil](https://fenacon.org.br/noticias/rio-de-janeiro-recebe-edicao-do-circuito-reforma-tributaria-pelo-brasil/)
+[10 de dezembro de 2026 Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção](https://fenacon.org.br/reforma-tributaria/releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas-em-ambiente-de-producao/)
+[10 de dezembro de 2026 Reforma tributária compromete fluxo de caixa das importadoras](https://fenacon.org.br/reforma-tributaria/reforma-tributaria-compromete-fluxo-de-caixa-das-importadoras/)
+[9 de dezembro de 2026 Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços](https://fenacon.org.br/reforma-tributaria/empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos/)
+[9 de dezembro de 2026 Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples](https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/)
+[8 de dezembro de 2026 NFS-e: releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 08 de dezembro](https://fenacon.org.br/reforma-tributaria/nfs-e-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-08-de-dezembro/)
+[8 de dezembro de 2026 Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária](https://fenacon.org.br/reforma-tributaria/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria/)
+[7 de dezembro de 2026 Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária](https://fenacon.org.br/reforma-tributaria/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria/)
+[28 de setembro de 2026 Receita Federal esclarece regras para isenção de ganho de capital na venda de imóveis residenciais](https://fenacon.org.br/noticias/receita-federal-esclarece-regras-para-isencao-de-ganho-de-capital-na-venda-de-imoveis-residenciais/)
+[26 de outubro de 2026 Governo vai apresentar projeto de lei para perdoar dívidas dos setores de eventos, bares e restaurantes](https://fenacon.org.br/noticias/governo-vai-apresentar-projeto-de-lei-para-perdoar-dividas-dos-setores-de-eventos-bares-e-restaurantes/)
+[17 de setembro de 2026 Novo cálculo da receita bruta apurada no Simples Nacional](https://fenacon.org.br/reforma-tributaria/novo-calculo-da-receita-bruta-apurada-no-simples-nacional/)
+[22 de outubro de 2026 Projeto dobra limite de isenção de Imposto de Renda na venda de bens de pequeno valor](https://fenacon.org.br/noticias/projeto-dobra-limite-de-isencao-de-imposto-de-renda-na-venda-de-bens-de-pequeno-valor/)
+[6 de outubro de 2026 Receita Federal e PGFN abrem transação para débitos relacionados à multa substitutiva da pena de perdimento](https://fenacon.org.br/noticias/receita-federal-e-pgfn-abrem-transacao-para-debitos-relacionados-a-multa-substitutiva-da-pena-de-perdimento/)
