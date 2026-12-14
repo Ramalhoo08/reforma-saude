@@ -1,5 +1,275 @@
 [
  {
+  "data": "2026-12-14",
+  "edicao": 43,
+  "resumo": "Para os clientes médicos: a CBS de 2027 está fechada em 10,5% (Resolução do Senado nº 61/2026), perto de 4,2% na saúde pelas contas do escritório, e a ADI 8060 tenta estender o desconto de 60% à estética. No geral: EC 143 promulgada, nova regra para usar créditos de PIS/Cofins na CBS e Beta da CBS fechado desde hoje; cooperativas têm até 15/12 e a DeRE vence em 15/12.",
+  "itens": [
+   {
+    "titulo": "Fato novo: CBS de 10,5% para 2027 vira a Resolução do Senado nº 61/2026, já publicada no Diário Oficial",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "Segundo a IOB, a resolução foi assinada por Davi Alcolumbre em 10/12 e publicada no DOU em 11/12, com vigência na data da publicação. Fixa a alíquota de referência da CBS em 10,5% (TCU: 11,3%) e redutor de 39,7% nas compras públicas, segundo a mesma fonte. O Senado Notícias lembra que o relator Braga admite revisar o número para baixo no futuro.",
+    "impacto": "Acaba a incerteza sobre 2027: vale 10,5% (a alíquota-padrão efetiva, segundo o Senado Notícias, é de 10,4%). Para serviços médicos com redução de 60%, a conta nossa dá perto de 4,2%.",
+    "acao": "Atualizar as simulações dos clientes (regime regular e comparação com o Simples) com 10,5% e 4,2% na saúde; o prazo de 22/12 da agenda anterior deixa de valer.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "IOB Notícias – Resolução fixa a alíquota da CBS em 10,5%",
+      "url": "https://noticias.iob.com.br/aliquota-cbs-reforma-tributaria/"
+     },
+     {
+      "nome": "Senado Notícias – Senado fixa em 10,5% a alíquota de referência da CBS",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Emenda Constitucional 143/2026 (ajuste fiscal) é promulgada em 11/12; corte de 30% no custeio poupa os mínimos de saúde e educação",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em vigor",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "O Congresso promulgou a PEC 26/2026 como Emenda Constitucional 143/2026, segundo o Senado Notícias. Segundo a imprensa (Times Brasil, A Crítica), a versão final reduziu o corte nas emendas parlamentares de 30% para 10%, mantém corte de 20% em benefícios tributários e cria gatilhos de contenção de gastos; os mínimos constitucionais de saúde e educação ficam fora do corte de custeio. Números de economia variam entre as fontes.",
+    "impacto": "Para os clientes médicos, o efeito direto é nos repasses públicos: o piso da saúde foi preservado do corte de custeio. O corte de benefícios tributários depende de regulamentação.",
+    "acao": "Acompanhar a regulamentação do corte de benefícios e o efeito em contratos com o poder público.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Senado Notícias – Congresso promulga emenda do ajuste",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+     },
+     {
+      "nome": "Times Brasil – Congresso promulga PEC do ajuste fiscal",
+      "url": "https://timesbrasil.com.br/brasil/congresso-promulga-pec-do-ajuste-fiscal-apos-acordo-que-reduziu-cortes"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita cria o Pedido de Utilização de Crédito (PUC) para usar saldo de PIS/Cofins no pagamento da CBS (IN RFB nº 2.355)",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "Segundo o Atlas Público (única fonte da norma; confira o texto no DOU), a IN RFB 2.355, publicada em edição extra de 11/12, cria o PUC no PER/DCOMP Web para empresas com créditos não cumulativos de PIS/Pasep e Cofins em 31/12/2026. Cada pedido vale um trimestre e separa PIS e Cofins; o pedido sozinho não quita nem suspende a CBS. A Receita fala em cerca de R$ 140 bilhões de saldos, de cerca de 100 mil empresas. O Conjur contesta a limitação da compensação cruzada.",
+    "impacto": "Clínicas e hospitais do Lucro Real com saldo credor de PIS/Cofins só aproveitam o crédito contra a CBS se pedirem. Quem está no Lucro Presumido ou no Simples em geral não tem esse saldo.",
+    "acao": "Levantar quais clientes têm saldo de PIS/Cofins na EFD-Contribuições e preparar o pedido por trimestre.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Atlas Público – Receita cria pedido para usar créditos de PIS e Cofins",
+      "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214"
+     },
+     {
+      "nome": "Rota da Jurisprudência – manual da Receita para créditos de PIS/Cofins",
+      "url": "https://rotadajurisprudencia.com.br/2026/12/reforma-tributaria-receita-federal-divulga-manual-para-utilizacao-de-creditos-de-pis-e-cofins-na-compensacao-com-a-cbs/"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita fecha o ambiente Beta da CBS a partir de 14/12 para preparar a produção; novas APIs de apuração já liberadas",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "A Receita informou que o Beta sai do ar a partir de 14/12 para limpar as bases; o Piloto (produção restrita), o simulador, o pagamento e as APIs seguem funcionando, e as DeRE transmitidas continuam sendo recebidas. Em 11/12 foram liberadas novas APIs de apuração assistida, com mudança no leiaute para gerar o DARF.",
+    "impacto": "Quem testava no Beta não vê mais as atualizações até a virada do ano; sistemas que geram DARF precisam do novo leiaute.",
+    "acao": "Avisar clientes e fornecedores de software; usar o Piloto para testes e conferir a 1ª entrega da DeRE (15/12).",
+    "prazo": "2026-12-14",
+    "fontes": [
+     {
+      "nome": "Receita Federal – Ambiente Beta da CBS será fechado a partir de 14 de dezembro",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
+     },
+     {
+      "nome": "Receita Federal – Liberadas novas APIs para Apuração de CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs"
+     }
+    ]
+   },
+   {
+    "titulo": "Conselho de profissionais de beleza pede ao STF a redução de 60% dada aos serviços de saúde (ADI 8060); Toffoli pede informações",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-12",
+    "oQueMudou": "Segundo o STF, a ação pede que estética, acupuntura, massoterapia e outras terapias complementares tenham a mesma redução de 60% da LC 214/2025. Segundo o Atlas Público, Toffoli adotou rito abreviado e pediu informações, sem decidir liminar ou mérito.",
+    "impacto": "Se a tese vencer, a redução de 60% se estenderia a esses serviços; por ora a lista de serviços de saúde segue como está. Pode interessar a clientes que misturam atividades de saúde e estética.",
+    "acao": "Conferir se algum cliente presta esses serviços e acompanhar a ação.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "STF – Profissionais de beleza pedem no STF redução de impostos para serviços de saúde",
+      "url": "https://noticias.stf.jus.br/postsnoticias/profissionais-de-beleza-pedem-no-stf-reducao-de-impostos-para-servicos-de-saude/"
+     }
+    ]
+   },
+   {
+    "titulo": "CNI: pesquisa mostra que 77% das indústrias querem adiar a CBS; 71% veem risco para a produção e as vendas",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "Segundo a CNI (pesquisa Nexus, 7 a 9/12, 203 indústrias, noticiada pelo Jornal do Comércio e Brasil 247), 77% defendem adiar, nove em cada dez pedem ao menos seis meses; 45% acham que fornecedores e 52% que clientes não estão preparados. Ainda sem ato oficial; o governo mantém janeiro de 2027.",
+    "impacto": "Mantém a pressão por adiamento, mas as datas seguem valendo. A cadeia de fornecedores despreparada pode atrasar notas e créditos dos clientes.",
+    "acao": "Preparar os clientes para 1º/01/2027 sem contar com adiamento.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Jornal do Comércio – CNI: oito em cada dez querem adiamento",
+      "url": "https://www.jornaldocomercio.com/economia/2026/12/1273838-cni-oito-em-cada-dez-empresas-da-industria-querem-adiamento-da-reforma-tributaria.html"
+     },
+     {
+      "nome": "Brasil 247 – CNI aponta que 77% defendem adiar",
+      "url": "https://www.brasil247.com/economia/cni-aponta-que-77-dos-industriais-defendem-adiar-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Itaú BBA estima que a CBS soma 0,55 ponto ao IPCA de 2027, com serviços encarecendo e alimentos mais baratos",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-12",
+    "oQueMudou": "Segundo a Exame, o Itaú BBA projeta 0,55 ponto no cenário-base (repasse de 80% das altas e 50% das quedas) e 0,99 no repasse integral; serviços contribuem com 0,35 ponto e alimentos reduzem 0,10. Estimativa preliminar de banco, sem ato oficial.",
+    "impacto": "Indica pressão de preços em serviços, o que pode pesar na negociação de reajustes de consultas e contratos com operadoras.",
+    "acao": "Usar como cenário nas conversas de reajuste de contratos.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Exame – Reforma tributária deve encarecer serviços e baratear alimentos, estima Itaú BBA",
+      "url": "https://exame.com/economia/reforma-tributaria-deve-encarecer-servicos-e-baratear-alimentos-em-2027-estima-itau-bba/"
+     }
+    ]
+   },
+   {
+    "titulo": "Governo federal terá de revisar mais de 218 mil contratos (R$ 538 bilhões por ano) por causa da reforma, segundo dados do MGI",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-12",
+    "oQueMudou": "Segundo a Folha (via Jornal de Brasília), o Ministério da Gestão levantou 218 mil contratos; o valor é o volume anual sujeito a revisão, não custo extra. O TCU aprovou em 2/12 critérios para avaliar os efeitos nos contratos. A revisão pode subir ou baixar preços; serviços intensivos em mão de obra tendem a encarecer.",
+    "impacto": "Clientes que prestam serviços ao governo, como convênios e contratos de saúde pública, podem pedir reequilíbrio dos preços.",
+    "acao": "Identificar clientes com contratos públicos e checar cláusulas de reequilíbrio.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Jornal de Brasília – Governo terá de revisar mais de 218 mil contratos",
+      "url": "https://jornaldebrasilia.com.br/noticias/economia/governo-federal-tera-de-revisar-mais-de-218-mil-contratos-com-valor-de-r-538-bi-devido-a-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Água mineral entra na regra geral e pagará 10,5% em 2027; Nikolas Ferreira anuncia projeto para zerar o imposto",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-13",
+    "oQueMudou": "Segundo O Tempo e outros veículos, a água mineral ficou fora da cesta básica com alíquota zero e passa à regra geral; a Abinam estima alta de 10,5%. O deputado anunciou projeto de lei complementar para incluí-la na cesta; não há confirmação de protocolo. Ainda sem ato oficial.",
+    "impacto": "Para clínicas e consultórios, é um custo pequeno de insumo (bebedouros, garrafões), com crédito no regime regular.",
+    "acao": "Nenhuma ação imediata.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "O Tempo – Nikolas propõe zerar imposto sobre água mineral",
+      "url": "https://www.otempo.com.br/politica/2026/12/13/nikolas-propoe-zerar-imposto-sobre-agua-mineral-apos-produto-ficar-fora-da-cesta-basica"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-14",
+    "evento": "Ambiente Beta da CBS fechado para preparar a produção; Piloto segue aberto (Receita Federal)."
+   },
+   {
+    "data": "2026-12-14",
+    "evento": "Novo fim da consulta pública da Receita sobre produtos da ZFM e IPI em 2027, segundo o Rota da Jurisprudência."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Senado deve votar o PLP 45/2026 (carga de entidades sem fins lucrativos), segundo a Fenacon; tramitação oficial diverge, ainda sem confirmação."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo para a sanção do PL 6.155/2026 (que incorporou a MP 1.399) valer a tempo de o Imposto Seletivo produzir efeitos em 2027 (Agência Câmara)."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-11",
   "edicao": 42,
   "resumo": "Para os clientes médicos: a Câmara aprovou em 2º turno a PEC do ajuste fiscal, com o corte de custeio poupando saúde e educação; a DeRE já aceita os códigos da versão 1.4.0 e a 1ª entrega mensal vence em 15/12. No geral: o pacote fiscal com o Imposto Seletivo vai à sanção e a Receita e a PGFN publicaram novidades sobre CBS/IBS.",

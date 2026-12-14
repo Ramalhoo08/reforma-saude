@@ -420,7 +420,8 @@
    "O Manual de Tempos v1.0.1 (CGIBS/RFB) trata da Fase 1 do split payment, \"B2B Opcional\". A data de obrigatoriedade geral não foi confirmada em ato oficial.",
    "Segundo o Conjur (04/11), o split payment não começa em janeiro de 2027; ApA-e e RAD (opcional) funcionam desde janeiro.",
    "Segundo o Mix Vale e o Contábeis (20/11), o crédito presumido de CBS sobre o estoque de abertura (01/01/2027) deve ser escriturado uma única vez no F150 da EFD-Contribuições, até 30/06/2027, e usado em 12 parcelas mensais; passado o prazo, o direito se perde.",
-   "Receita prepara norma para usar créditos judiciais de PIS/Cofins (decisões definitivas a partir de 2027) e créditos de IPI na compensação da CBS; ainda sem ato publicado (Contábeis e TAGD, 19/11/2026)."
+   "Receita prepara norma para usar créditos judiciais de PIS/Cofins (decisões definitivas a partir de 2027) e créditos de IPI na compensação da CBS; ainda sem ato publicado (Contábeis e TAGD, 19/11/2026).",
+   "Segundo o Atlas Público (11/12/2026; confira no DOU), a IN RFB 2.355 cria o Pedido de Utilização de Crédito (PUC), no PER/DCOMP Web, para usar saldos de PIS/Cofins existentes em 31/12/2026 contra a CBS; um pedido por trimestre, e o pedido sozinho não quita a CBS."
   ],
   "impacto": "Hospitais e clínicas do regime regular poderão abater o IBS/CBS de aluguel, energia, equipamentos, materiais e serviços terceirizados, o que muda a conta de quem tem muitos insumos. Com o split payment, parte do valor recebido por cartão ou Pix poderá chegar já sem o imposto, o que afeta o caixa.",
   "acao": "Levantar os principais fornecedores dos clientes do regime regular e o regime de cada um (Simples ou regular), para estimar os créditos de 2027. Acompanhar o cronograma do split payment e orientar os clientes a confirmar com os adquirentes e bancos quando a separação automática começará.",
@@ -453,9 +454,13 @@
    {
     "nome": "Contábeis: Receita prepara IN para compensação de créditos de PIS e Cofins na CBS",
     "url": "https://www.contabeis.com.br/noticias/78967/receita-prepara-in-para-compensacao-de-creditos-de-pis-e-cofins-na-cbs"
+   },
+   {
+    "nome": "Atlas Público – Receita cria pedido para usar créditos de PIS e Cofins",
+    "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214"
    }
   ],
-  "atualizadoEm": "2026-11-23"
+  "atualizadoEm": "2026-12-14"
  },
  {
   "id": "sociedades-uniprofissionais-iss-fixo",
@@ -537,7 +542,7 @@
   "id": "aliquota-referencia-2027",
   "ordem": 11,
   "titulo": "Alíquota de referência da CBS para 2027",
-  "resumo": "O TCU aprovou em 28/10/2026 o cálculo da alíquota de referência da CBS para 2027: 11,3468% (11,3%). Em 9/12 a CAE e o Plenário do Senado aprovaram 10,5% (PRS 76/2026); o texto segue para promulgação. A redução de 60% da saúde incide sobre essa referência.",
+  "resumo": "Fixada em 10,5% pela Resolução do Senado nº 61/2026 (publicada no DOU em 11/12; TCU: 11,3%). A redução de 60% da saúde incide sobre essa referência (perto de 4,2%, conta nossa).",
   "pontos": [
    "Na LC 214 (art. 349, § 1º), o TCU envia os cálculos até 15/09 e o Senado fixa até 31/10 do ano anterior. O Decreto 12.955/2026 (art. 590, § 2º) prorroga esses prazos em 45 dias em 2026, o que leva a 30/10 e 15/12.",
    "Se o Senado não fixar a alíquota a tempo, vale a alíquota calculada pelo TCU (LC 214, art. 349, § 2º).",
@@ -576,12 +581,17 @@
    "08/12/2026: segundo o Senado Notícias e o InfoMoney, a CAE adiou para 9/12, às 12h, o relatório de Braga, que quer mais tempo com a Fazenda sobre a base do TCU; ele defende cerca de 10%. Prazo formal: 15/12; sem resolução vale o 11,3%. Ainda sem ato oficial.",
    "09/12/2026: segundo Brasil 247 e Tribuna do Sertão, Durigan disse que o governo chega a 'entendimentos comuns' com Braga (carga efetiva média de 8,5%); a CAE analisa o relatório às 12h de 9/12. O governo defende 11,3% e Braga cerca de 10%. Segundo a Folha, um assessor da Fazenda disse que o Senado pode fazer duas mudanças que reduzem a alíquota. Resultado da votação não publicado até esta pesquisa; ainda sem ato oficial.",
    "09/12/2026: segundo o Senado Notícias e a Exame, a CAE aprovou o relatório de Braga que fixa a CBS de 2027 em 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% (TCU: 15,9%), só dados de 2024 e desconto de 39,6% nas compras públicas (antes 44,2%); alíquota média efetiva de 7,1% na cesta padrão. Urgência aprovada para o Plenário; falta a votação em Plenário, e sem resolução até 15/12 vale o 11,3%.",
-   "10/12/2026: segundo o Senado Notícias e a Agência Brasil, o Plenário aprovou em 9/12, em votação simbólica, a CBS de 10,5% para 2027; alíquota-padrão efetiva de 10,4% (0,1 ponto vai ao IBS de teste); texto vai à promulgação. Com a redução de 60%, a saúde ficaria perto de 4,2% (conta nossa)."
+   "10/12/2026: segundo o Senado Notícias e a Agência Brasil, o Plenário aprovou em 9/12, em votação simbólica, a CBS de 10,5% para 2027; alíquota-padrão efetiva de 10,4% (0,1 ponto vai ao IBS de teste); texto vai à promulgação. Com a redução de 60%, a saúde ficaria perto de 4,2% (conta nossa).",
+   "14/12/2026: segundo a IOB, a resolução foi assinada em 10/12 e publicada no DOU em 11/12, com vigência imediata, e fixa redutor de 39,7% nas compras públicas; o relator Braga admite revisão futura para baixo."
   ],
-  "impacto": "A referência de 2027 é 10,5%, aprovada pelo Senado; falta a promulgação.",
-  "acao": "Simular 2027 com 10,5% (4,2% na saúde, conta nossa) e conferir a promulgação.",
+  "impacto": "A referência de 2027 é 10,5%, já em vigor; a alíquota-padrão efetiva é 10,4% (Senado Notícias).",
+  "acao": "Simular 2027 com 10,5% (perto de 4,2% na saúde, conta nossa).",
   "status": "regulamentado",
   "fontes": [
+   {
+    "nome": "IOB – Resolução fixa a alíquota da CBS em 10,5%",
+    "url": "https://noticias.iob.com.br/aliquota-cbs-reforma-tributaria/"
+   },
    {
     "nome": "Senado Notícias – Senado fixa em 10,5% a alíquota de referência da CBS",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
@@ -755,7 +765,7 @@
     "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan/"
    }
   ],
-  "atualizadoEm": "2026-12-10"
+  "atualizadoEm": "2026-12-14"
  },
  {
   "id": "renda-lei-15270-dividendos",
