@@ -2,7 +2,7 @@
  {
   "data": "2026-12-14",
   "edicao": 43,
-  "resumo": "Para os clientes médicos: a CBS de 2027 está fechada em 10,5% (Resolução do Senado nº 61/2026), perto de 4,2% na saúde pelas contas do escritório, e a ADI 8060 tenta estender o desconto de 60% à estética. No geral: EC 143 promulgada, nova regra para usar créditos de PIS/Cofins na CBS e Beta da CBS fechado desde hoje; cooperativas têm até 15/12 e a DeRE vence em 15/12.",
+  "resumo": "Para os clientes médicos: a CBS de 2027 está fechada em 10,5% (Resolução do Senado nº 61/2026), perto de 4,2% na saúde pelas contas do escritório, e a ADI 8060 tenta estender o desconto de 60% à estética. No geral: EC 143 promulgada, nova regra para usar créditos de PIS/Cofins na CBS e Beta da CBS fechado desde hoje; cooperativas têm até 15/12 e a DeRE vence em 15/12. Na rodada das 17h: nova ação no STF (Confederação Nacional de Serviços) pede adiar a CBS para março, ainda sem decisão.",
   "itens": [
    {
     "titulo": "Fato novo: CBS de 10,5% para 2027 vira a Resolução do Senado nº 61/2026, já publicada no Diário Oficial",
@@ -43,6 +43,23 @@
      {
       "nome": "Times Brasil – Congresso promulga PEC do ajuste fiscal",
       "url": "https://timesbrasil.com.br/brasil/congresso-promulga-pec-do-ajuste-fiscal-apos-acordo-que-reduziu-cortes"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Confederação Nacional de Serviços pede ao STF adiar a CBS para março, com base na noventena; Toffoli também é o relator",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-14",
+    "oQueMudou": "Segundo o Conjur, a Confederação Nacional de Serviços (CNS) ajuizou ação no STF com pedido de liminar. Ela sustenta que a CBS se sujeita à anterioridade de 90 dias (art. 195, §6º, da Constituição) e que, como o Senado fixou a alíquota de 10,5% em 11/12, a cobrança só poderia começar em março. A ação cita levantamento da APET: 48,8% dos fornecedores obrigados a destacar a CBS ainda não o fazem corretamente. O relator, ministro Dias Toffoli, é o mesmo da ADI 8.053 (CNA, CNC e CNT). Não há decisão do STF sobre nenhum dos pedidos, e o governo diz que não cogita adiar.",
+    "impacto": "Enquanto não houver decisão, o calendário vale: CBS cobrada a partir de 1º/01/2027. Vale também para as clínicas e os consultórios, que seguem 2027 como previsto. Uma liminar, se vier, mudaria o início da cobrança de todas as empresas.",
+    "acao": "Manter o plano de adaptação para 1º/01/2027 e não adiar sistemas nem ajustes de nota. Acompanhar o STF e avisar os clientes só se houver decisão.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Conjur: Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
+      "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/"
      }
     ]
    },
@@ -176,6 +193,23 @@
       "url": "https://www.otempo.com.br/politica/2026/12/13/nikolas-propoe-zerar-imposto-sobre-agua-mineral-apos-produto-ficar-fora-da-cesta-basica"
      }
     ]
+   },
+   {
+    "titulo": "Receita divulga comunicado do Cashback Desconto da CBS para energia, água, esgoto, gás e telecom, com limite de R$ 37 por documento fiscal",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-14",
+    "oQueMudou": "A Receita Federal publicou comunicado com orientações operacionais para os prestadores de energia elétrica, água, esgoto, gás canalizado e telecomunicações aplicarem o desconto de cashback da CBS nas faturas emitidas a partir de 1º/01/2027. O limite é de R$ 37,00 por documento fiscal, para cada serviço essencial.",
+    "impacto": "Afeta só as empresas desses serviços e seus sistemas de cobrança. Clínicas e consultórios só sentem o efeito nas contas que recebem, como consumidores.",
+    "acao": "Nenhuma providência para os clientes médicos. Repassar o comunicado só a clientes de energia, água, gás ou telecom, se houver.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Ministério da Fazenda: Receita Federal divulga comunicado sobre Cashback Desconto da CBS",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+     }
+    ]
    }
   ],
   "agenda": [
@@ -189,7 +223,7 @@
    },
    {
     "data": "2026-12-15",
-    "evento": "Senado deve votar o PLP 45/2026 (carga de entidades sem fins lucrativos), segundo a Fenacon; tramitação oficial diverge, ainda sem confirmação."
+    "evento": "PLP 45/2026 (créditos de IBS/CBS de entidades filantrópicas, incluindo saúde): aprovado na CAS em 11/11 e enviado à CAE com pedido de urgência; segundo a Fenacon, o Senado poderia votar em 15/12, sem confirmação no site do Senado."
    },
    {
     "data": "2026-12-15",
@@ -225,7 +259,7 @@
    },
    {
     "data": "2026-12-31",
-    "evento": "Prazo para a sanção do PL 6.155/2026 (que incorporou a MP 1.399) valer a tempo de o Imposto Seletivo produzir efeitos em 2027 (Agência Câmara)."
+    "evento": "Prazo da sanção ou veto do PL 6.155/2026 (que incorporou a MP 1.399 do Imposto Seletivo): o Senado indica 11/12/2026 a 04/01/2027; ainda sem sanção; para o Imposto Seletivo valer em 2027, a MP exige conversão até 31/12 (Agência Câmara)."
    },
    {
     "data": "2027-01-01",
