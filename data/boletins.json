@@ -2,7 +2,7 @@
  {
   "data": "2026-12-15",
   "edicao": 44,
-  "resumo": "Para os clientes médicos, nada novo e específico hoje: valem a CBS de 10,5% (perto de 4,2% na saúde) e a redução de 60%. No geral: Receita e CGIBS consolidam num só ato (nº 12) as regras de 18 documentos fiscais; Fecomércios pedem entrada na ação do STF que quer adiar a CBS, ainda sem decisão; hoje a Câmara debate a base de cálculo do ICMS. Hoje vencem a opção das cooperativas e a 1ª entrega da DeRE.",
+  "resumo": "Para os clientes médicos, nada novo e específico hoje: valem a CBS de 10,5% (perto de 4,2% na saúde) e a redução de 60%. No geral: Receita e CGIBS consolidam num só ato (nº 12) as regras de 18 documentos fiscais; Fecomércios pedem entrada na ação do STF que quer adiar a CBS, ainda sem decisão; hoje a Câmara debate a base de cálculo do ICMS. Receita e CGIBS também definem a correção pelo IPCA de valores da CBS e do IBS (Ato nº 13). Hoje vencem a opção das cooperativas e a 1ª entrega da DeRE.",
   "itens": [
    {
     "titulo": "Câmara faz hoje (15/12) audiência sobre excluir IBS e CBS da base de cálculo do ICMS na transição (PLP 16/25)",
@@ -39,6 +39,27 @@
      {
       "nome": "Mattos Filho",
       "url": "https://www.mattosfilho.com.br/unico/emissao-documentos-fiscais-eletronicos/"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita e CGIBS definem correção pelo IPCA de valores da CBS e do IBS (Ato Conjunto nº 13)",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "Segundo Brasil em Folhas e Comunidade Contábil Brasil, o Ato Conjunto RFB/CGIBS nº 13 define como corrigir pelo IPCA os valores fixados nas regras da CBS e do IBS (limites de receita, patrimônio líquido de exportadoras, valores ligados a imóveis). Se o IBGE não divulgar o índice a tempo, usa-se a média das últimas 12 variações mensais, com compensação no mês seguinte. A atualização deve ser feita em até 30 dias após a divulgação do IPCA. Os detalhes vêm de reportagens; o texto do ato não foi aberto.",
+    "impacto": "Para as empresas, os limites e valores de referência passam a ter regra única de atualização. Para clínicas e médicos, é útil para conferir o limite que torna a pessoa física contribuinte em 2027.",
+    "acao": "Conferir o texto no Diário Oficial ou no site do CGIBS antes de usar os valores em cálculos e avisar o sistema de gestão.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Brasil em Folhas",
+      "url": "https://brasilemfolhas.com.br/2026/12/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/"
+     },
+     {
+      "nome": "Comunidade Contábil Brasil",
+      "url": "https://www.comunidadecontabilbrasil.com/noticias/post/receita-federal-e-cgibs-disciplinam-uso-do-ipca-para-atualizar-valores-de-ZMkNRg1RdrvVVfl"
      }
     ]
    },
