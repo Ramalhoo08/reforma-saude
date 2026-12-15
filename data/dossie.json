@@ -117,7 +117,8 @@
    "Portal da NFS-e (29/10/2026): o leiaute da NT 009 está em produção restrita (testes), e a ausência do grupo de IBS/CBS não gera rejeição técnica no ambiente nacional, mesmo para quem é obrigado; a partir de 01/01/2027 o valor 'Desconhecido' deixa de ser aceito.",
    "Ato Conjunto RFB/CGIBS nº 7, assinado em 11/11/2026 e publicado em 13/11/2026 (segundo o Atlas Público e o Correio Braziliense): altera o Ato Conjunto nº 4 e muda as datas de treze documentos fiscais. Para 01/03/2027: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01. Para 01/01/2027: NFGas (modelo 76), NFAg (modelo 75), locações e arrendamentos, receitas condominiais e demais serviços — a data de 01/12/2026 das locações deixa de valer. A NFS-e dos serviços de saúde (item 4 da lista do ISS) não está entre os documentos adiados.",
    "26/11: o Release 2 da NT 009 (itens 2.9 a 2.14: vAjusteBCIBSCBSComExt, verCalcIBSCBS e novas validações de endereço) foi liberado na produção restrita; Releases 1 e 2 vão à produção em 07/12/2026, segundo o cronograma de 25/11 (Portal da NFS-e, Contábeis).",
-   "Receita (07/12/2026): novo modelo da NFS-e Nacional com campos de IBS/CBS, Simples, locações e condomínios; até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas é desconformidade."
+   "Receita (07/12/2026): novo modelo da NFS-e Nacional com campos de IBS/CBS, Simples, locações e condomínios; até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas é desconformidade.",
+   "Ato Conjunto RFB/CGIBS nº 12 (14/12/2026) consolida as regras de 18 documentos fiscais eletrônicos; segundo o Mattos Filho, o emissor público nacional é obrigatório em alguns casos (MEI e Simples) e os prazos de cancelamento só valem de 2028."
   ],
   "impacto": "Uma nota com NBS ou classificação tributária errada perde a redução de 60% da saúde e pode gerar divergência com o tomador (operadora, hospital), que poderá contestar a nota pelo evento de manifestação. Clínicas do Simples que ainda emitem pelo sistema da prefeitura precisam migrar até 01/11/2026.",
   "acao": "Conferir se o emissor de cada cliente já está no leiaute RTC (NT 009 v1.01). Montar a tabela item LC 116 → NBS → cClassTrib por tipo de serviço (consulta, exame, cirurgia, imagem, laboratório). Refazer o calendário por cliente com o Ato Conjunto nº 7: clínicas do Simples que emitem NF-e de mercadoria vão para 01/03/2027 e as receitas de sublocação de salas, para 01/01/2027.",
@@ -162,9 +163,13 @@
    {
     "nome": "Receita Federal: Nota fiscal de serviço nacional ganha novo modelo em dezembro",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+   },
+   {
+    "nome": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
    }
   ],
-  "atualizadoEm": "2026-12-08"
+  "atualizadoEm": "2026-12-15"
  },
  {
   "id": "reducao-60-servicos-saude",

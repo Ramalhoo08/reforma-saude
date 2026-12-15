@@ -1,5 +1,174 @@
 [
  {
+  "data": "2026-12-15",
+  "edicao": 44,
+  "resumo": "Para os clientes médicos, nada novo e específico hoje: valem a CBS de 10,5% (perto de 4,2% na saúde) e a redução de 60%. No geral: Receita e CGIBS consolidam num só ato (nº 12) as regras de 18 documentos fiscais; Fecomércios pedem entrada na ação do STF que quer adiar a CBS, ainda sem decisão; hoje a Câmara debate a base de cálculo do ICMS. Hoje vencem a opção das cooperativas e a 1ª entrega da DeRE.",
+  "itens": [
+   {
+    "titulo": "Câmara faz hoje (15/12) audiência sobre excluir IBS e CBS da base de cálculo do ICMS na transição (PLP 16/25)",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "A Comissão de Finanças e Tributação da Câmara debate hoje, às 14h, o PLP 16/25, que manteria o IBS e a CBS fora da base de cálculo do ICMS (e dos demais tributos atuais) durante a transição, para evitar imposto sobre imposto. A audiência foi pedida pelos deputados Kim Kataguiri e Rodrigo da Zaeli. É só debate: o projeto ainda não foi votado.",
+    "impacto": "Para empresas em geral, o projeto pode reduzir a carga na transição, mas segue sem aprovação. Para clínicas e médicos com ICMS na cadeia (ex.: compra de materiais e equipamentos), nada muda agora.",
+    "acao": "Acompanhar o resultado da audiência e não alterar preços ou cálculos com base no projeto.",
+    "prazo": "2026-12-15",
+    "fontes": [
+     {
+      "nome": "Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita e Comitê Gestor consolidam em um só ato as regras de 18 documentos fiscais eletrônicos de IBS e CBS (Ato Conjunto nº 12)",
+    "alcance": "geral",
+    "tema": "nfse",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-14",
+    "oQueMudou": "A Receita Federal e o CGIBS publicaram o Ato Conjunto RFB/CGIBS nº 12, que reúne e padroniza regras de 18 documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e, CT-e e outros). Segundo o Mattos Filho, algumas situações exigem o emissor público nacional, como emissão por MEI e por micro e pequenas empresas do Simples, e os prazos de cancelamento (24 horas na NF-e e 30 minutos na NFC-e) só valem a partir de 1º/1/2028. Segundo o Sago Investimentos, 2027 é ano de adaptação para nove tipos de documento.",
+    "impacto": "Para as empresas, passa a haver uma norma única para consultar na emissão de notas em 2027. Para clínicas e médicos que emitem NFS-e ou NF-e, a nota precisa trazer os campos de IBS e CBS.",
+    "acao": "Conferir com o fornecedor do sistema de emissão se o layout e o emissor seguem o Ato nº 12, principalmente nos clientes do Simples e MEI.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+     },
+     {
+      "nome": "Mattos Filho",
+      "url": "https://www.mattosfilho.com.br/unico/emissao-documentos-fiscais-eletronicos/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Fecomércios de MS, RN e RS pedem para entrar como amicus curiae na ação do STF que quer adiar a CBS (ADI 8053); sem decisão",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "Segundo Campo Grande News, A Crítica e Novo Notícias, as Fecomércios de MS e RN pediram ingresso na ADI 8053 (CNC, CNA e CNT; relator Toffoli) e a do RS defende um ano a mais de adaptação. Os pedidos de ingresso são de terceiros, não de decisão. Segundo as fontes, o STF não decidiu a liminar e a CBS segue prevista para 1º/1/2027.",
+    "impacto": "Sem decisão do STF, o calendário não muda: PIS e Cofins dão lugar à CBS em 1º/1/2027. Vale o mesmo para as clínicas.",
+    "acao": "Manter o preparo para 1º/1/2027 e avisar os clientes que a possibilidade de adiamento ainda não existe em ato oficial.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Campo Grande News",
+      "url": "https://www.campograndenews.com.br/economia/fecomercio-vai-ao-stf-por-mais-prazo-para-adaptacao-a-reforma-tributaria"
+     },
+     {
+      "nome": "A Crítica de Campo Grande",
+      "url": "https://acritica.net/economia/fecomercio-ms-amicus-curiae-stf-adi-8053-prazo-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Ministro Mendonça (STF) prevê 'enxurrada de processos' com a reforma e cita a ADI 8053",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-14",
+    "oQueMudou": "Segundo a Conjur, em fórum tributário em São Paulo, em 11/12, o ministro André Mendonça disse que milhões de empresas podem ir à Justiça em cerca de 20 dias, citou o prazo apertado e a falta de definições claras e mencionou a ADI 8053 (adiamento, relator Toffoli). É opinião de ministro, não decisão.",
+    "impacto": "Aumenta o risco de disputas judiciais sobre CBS e IBS em 2027. Sem efeito direto em prazos hoje.",
+    "acao": "Guardar a documentação das notas e do enquadramento de cada serviço, para o caso de questionamentos.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-15",
+    "evento": "Audiência na Comissão de Finanças da Câmara sobre o PLP 16/25 (IBS e CBS fora da base do ICMS), às 14h (Agência Câmara)."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "PLP 45/2026 (créditos de IBS/CBS de entidades filantrópicas, incluindo saúde): aprovado na CAS em 11/11 e enviado à CAE com pedido de urgência; segundo a Fenacon, o Senado poderia votar em 15/12, sem confirmação no site do Senado."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Nova data da 1ª entrega mensal da DeRE (competência de novembro/2026), pelo Ato Conjunto RFB/CGIBS nº 7, segundo CGIBS, Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2026-12-15",
+    "evento": "Fim do prazo de opção das cooperativas pelo regime específico de IBS/CBS para 2027 (Receita Federal, nota de 2/12; inclui envio da lista de associados)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo da sanção ou veto do PL 6.155/2026 (que incorporou a MP 1.399 do Imposto Seletivo): o Senado indica 11/12/2026 a 04/01/2027; ainda sem sanção; para o Imposto Seletivo valer em 2027, a MP exige conversão até 31/12 (Agência Câmara)."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-14",
   "edicao": 43,
   "resumo": "Para os clientes médicos: a CBS de 2027 está fechada em 10,5% (Resolução do Senado nº 61/2026), perto de 4,2% na saúde pelas contas do escritório, e a ADI 8060 tenta estender o desconto de 60% à estética. No geral: EC 143 promulgada, nova regra para usar créditos de PIS/Cofins na CBS e Beta da CBS fechado desde hoje; cooperativas têm até 15/12 e a DeRE vence em 15/12. Na rodada das 17h: nova ação no STF (Confederação Nacional de Serviços) pede adiar a CBS para março, ainda sem decisão.",
