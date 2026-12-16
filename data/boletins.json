@@ -1,5 +1,225 @@
 [
  {
+  "data": "2026-12-16",
+  "edicao": 45,
+  "resumo": "Para os clientes médicos: a Receita abriu a página oficial do CNPJ técnico (obrigatório em 01/01/2027 para o médico autônomo que se enquadra) e hospitais filantrópicos ampliam a mobilização pelos créditos de IBS/CBS (PLP 45/2026), ainda sem votação no Senado. No geral: Câmara cancela a audiência sobre IBS/CBS na base do ICMS e aprova projeto com incentivos setoriais (vai ao Senado); DeRE tem aviso de ajuste temporário, Ato Conjunto nº 11 trata do valor de imóveis e a API do PGDAS-D começa em 01/02/2027.",
+  "itens": [
+   {
+    "titulo": "Receita abre página oficial sobre o CNPJ técnico, com guia 'Preciso de CNPJ?', para médicos e outros autônomos",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "A Receita Federal publicou em 15/12 uma página com perguntas e respostas, vídeos, legislação e o guia interativo 'Preciso de CNPJ?' para a pessoa física com atividade econômica (CNPJ técnico). Segundo comunicados de prefeituras, a inscrição está disponível desde 30/11, é opcional até o fim de 2026 e passa a ser obrigatória em 01/01/2027 para quem se enquadra; exige conta gov.br prata ou ouro. A inscrição não transforma a pessoa física em empresa.",
+    "impacto": "Médico autônomo (PF) que atende pacientes ou plantões de forma habitual tende a precisar do CNPJ técnico para emitir nota e apurar IBS/CBS em 2027. Quem já atua por empresa ou MEI para a mesma atividade, em regra, não precisa de nova inscrição. Há divergência de fontes sobre a dispensa de nanoempreendedores em profissões regulamentadas: conferir na página oficial.",
+    "acao": "Rodar o guia 'Preciso de CNPJ?' para cada cliente médico PF, definir quem faz o CNPJ técnico e quem migra para PJ, e orientar a inscrição ainda em dezembro.",
+    "prazo": "2027-01-01",
+    "fontes": [
+     {
+      "nome": "Receita Federal – página orientativa sobre o CNPJ técnico (15/12/2026)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
+     },
+     {
+      "nome": "Receita Federal – CNPJ da Pessoa Física",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica"
+     }
+    ]
+   },
+   {
+    "titulo": "Hospitais filantrópicos ampliam mobilização por créditos de IBS e CBS (PLP 45/2026); Senado ainda não confirmou votação",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Santa Casa de Marília (16/12) e a Fehosp aderem à mobilização liderada pela CMB. O PLP 45/2026, que deixa entidades imunes de saúde, educação e assistência recuperarem os créditos de IBS/CBS das compras, foi aprovado na CAS em 11/11 com urgência, e foi para a CAE. A pesquisa não encontrou votação no Plenário até hoje, e o texto ainda teria de passar pela Câmara. Pelos números da CMB (levantamento com nove instituições), o custo das filantrópicas pode subir; a Fehosp alerta para riscos à sustentabilidade.",
+    "impacto": "Sem a mudança, hospitais imunes anulam os créditos sobre medicamentos, equipamentos e serviços, e a conta recai nos custos. Vale a regra atual da LC 214/2025 até haver lei nova. Atinge clientes que são Santas Casas e hospitais filantrópicos.",
+    "acao": "Avisar os clientes filantrópicos de que a regra atual continua valendo, projetar 2027 sem o crédito e acompanhar a votação do PLP 45/2026.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Senado – CAS garante créditos para entidades filantrópicas (11/11/2026)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/11/cas-garante-creditos-de-tributos-sobre-consumo-para-entidades-filantropicas"
+     },
+     {
+      "nome": "Conexão Marília – Santa Casa de Marília adere à mobilização (16/12/2026)",
+      "url": "https://conexaomarilia.com.br/2026/12/16/santa-casa-de-marilia-adere-a-mobilizacao-em-defesa-dos-hospitais-filantropicos-na-reforma-tributaria/"
+     },
+     {
+      "nome": "Saúde Digital News – Fehosp alerta sobre custos (10/12/2026)",
+      "url": "https://saudedigitalnews.com.br/10/12/2026/fehosp-alerta-que-reforma-tributaria-aumenta-de-custos-traz-riscos-a-sustentabilidade-dos-hospitais-filantropicos/"
+     }
+    ]
+   },
+   {
+    "titulo": "DeRE: ajuste temporário no retorno do fechamento mensal (aviso MS1271); entrega de novembro não muda",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "Comitê Gestor e Receita informam que o retorno totalizador (D-9199) deixou de trazer temporariamente os totais por regime, com o grupo de total zerado e o aviso MS1271, enquanto as regras de cálculo são ajustadas. O aviso não é erro e não exige reenvio. O período de novembro/2026 vence em 15/12/2026 e o de dezembro/2026, em 15/01/2027.",
+    "impacto": "Quem entrega a DeRE (regimes específicos, como planos de saúde) não deve estranhar o retorno zerado nem reenviar eventos. Sistemas que leem o D-9199 precisam aceitar a ausência dos totais.",
+    "acao": "Conferir se o sistema do cliente trata o retorno sem totais e manter o calendário da DeRE de dezembro.",
+    "prazo": "2027-01-15",
+    "fontes": [
+     {
+      "nome": "CGIBS – ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere"
+     }
+    ]
+   },
+   {
+    "titulo": "Ato Conjunto RFB/CGIBS nº 11/2026 define como estimar o valor de mercado de imóvel para o redutor de ajuste de IBS/CBS",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-11",
+    "oQueMudou": "Publicado no DOU em 11/12, o ato permite estimar o valor de mercado de imóvel sem valor de referência no Sinter em 31/12/2026 por laudo, estimativa simplificada (IPTU de 01/01/2027, último ITBI/ITCMD corrigido pelo IPCA, valor de referência municipal ou ITR) ou prova por transações semelhantes. A escolha, usada na primeira venda, é irrevogável. Detalhes vêm de CNM, escritórios e Atlas Público; conferir o texto no DOU.",
+    "impacto": "Vale para clínicas e médicos que têm imóveis (sede, consultório, sala) e vendam ou aluguem em 2027. O redutor reduz IBS/CBS na venda de imóvel.",
+    "acao": "Levantar imóveis dos clientes médicos e guardar laudos ou valores de IPTU/ITBI antes da primeira operação.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "CNM – ato conjunto sobre estimativa do valor de mercado de imóveis",
+      "url": "https://cnm.org.br/comunicacao/noticias/receita-e-cgibs-publicam-ato-conjunto-sobre-estimativa-do-valor-de-mercado-de-imoveis-para-o-redutor-de-ajuste"
+     },
+     {
+      "nome": "BMA Law – Ato Conjunto RFB/CGIBS 11/2026",
+      "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-redutor-de-ajuste-imoveis-ato-conjunto-rfb-cgibs-11-2026"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Câmara cancela a audiência de 15/12 sobre tirar IBS e CBS da base do ICMS (PLP 16/25); sem nova data",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "A Comissão de Finanças e Tributação cancelou o debate que seria na terça (15/12), a pedido de Kim Kataguiri e Rodrigo da Zaeli. Ainda não há nova data, segundo a Agência Câmara. O projeto propõe que IBS e CBS não entrem na base do ICMS na transição.",
+    "impacto": "Sem efeito prático imediato: nada muda na base do ICMS por ora.",
+    "acao": "Acompanhar; o item não exige providência.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Câmara – Cancelado debate sobre a transição e a base do ICMS",
+      "url": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms"
+     }
+    ]
+   },
+   {
+    "titulo": "Câmara aprova projeto com incentivos para reciclagem, cultura e aviação regional e uma regra para empresas de PDPs do SUS; texto vai ao Senado",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "Segundo a Agência Câmara, o texto aprovado em 15/12 amplia benefícios de IBS/CBS para quem coleta resíduos, fixa a alíquota do bilhete aéreo na emissão e estende a redução de 40% à malha doméstica de empresas regionais. Também deixa projetos culturais fora da receita bruta, tira cultura e esporte do corte de 10% dos incentivos da LC 224/25, permite às empresas de Parcerias para o Desenvolvimento Produtivo no SUS deduzir receitas não operacionais da base de IRPJ e CSLL e muda a antecipação do Fundo Social do pré-sal, com extras de 2027 e 2028 contando para o piso de saúde e educação. Ainda sem ato oficial: falta o Senado.",
+    "impacto": "Efeito direto para clientes médicos só no ponto das PDPs do SUS (indústria e fornecedores do SUS), se virar lei. Para as demais empresas, mudanças setoriais.",
+    "acao": "Acompanhar a tramitação no Senado.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Câmara – Câmara aprova incentivos para reciclagem, cultura, saúde e transporte aéreo",
+      "url": "https://www.camara.leg.br/noticias/1329982-camara-aprova-incentivos-para-compra-de-reciclaveis-e-para-setores-como-cultura-saude-e-transporte-aereo"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita divulga documentação da nova API do PGDAS-D; API entra em produção em 01/02/2027",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-15",
+    "oQueMudou": "A Receita publicou na Receita Integra a documentação para os desenvolvedores adaptarem sistemas ao PGDAS-D da reforma. A API fica disponível em 01/02/2027, para o período de janeiro/2027, e há pacote de apoio com a nova classificação de atividades no portal do Simples.",
+    "impacto": "Empresas do Simples e escritórios que transmitem o PGDAS-D por sistema precisam de atualização do software contábil até fevereiro.",
+    "acao": "Confirmar com o fornecedor do sistema o cronograma de adequação à API.",
+    "prazo": "2027-02-01",
+    "fontes": [
+     {
+      "nome": "Receita Federal – documentação da nova API do PGDAS-D",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo da sanção ou veto do PL 6.155/2026 (que incorporou a MP 1.399 do Imposto Seletivo): o Senado indica 11/12/2026 a 04/01/2027; ainda sem sanção; para o Imposto Seletivo valer em 2027, a MP exige conversão até 31/12 (Agência Câmara)."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-15",
+    "evento": "Prazo da DeRE do período de dezembro/2026 (CGIBS)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-01",
+    "evento": "API do novo PGDAS-D disponível, para o período de janeiro/2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-15",
   "edicao": 44,
   "resumo": "Para os clientes médicos, nada novo e específico hoje: valem a CBS de 10,5% (perto de 4,2% na saúde) e a redução de 60%. No geral: Receita e CGIBS consolidam num só ato (nº 12) as regras de 18 documentos fiscais; Fecomércios pedem entrada na ação do STF que quer adiar a CBS, ainda sem decisão; hoje a Câmara debate a base de cálculo do ICMS. Receita e CGIBS também definem a correção pelo IPCA de valores da CBS e do IBS (Ato nº 13). Hoje vencem a opção das cooperativas e a 1ª entrega da DeRE.",

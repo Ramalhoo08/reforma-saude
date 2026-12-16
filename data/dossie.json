@@ -346,7 +346,8 @@
    "24/11/2026: Resolução CGSN nº 196 (de 16/11) reescreve os Anexos I a V com IBS e CBS para 2027, reconhece a receita na emissão do documento fiscal, leva à apuração de dezembro/2026 os valores não recebidos do regime de caixa, exige separar a receita de contratos públicos e faz prevalecer o PGDAS-D em divergência com os documentos fiscais (Receita, Atlas Público).",
    "03/12/2026: o módulo de Receitas Brutas Anteriores do PGDAS-D permite conferir receita e folha de dez/2025 a nov/2026 até 20/12/2026 (roteiro da Receita de 1º/12); correções de dados vindos do PGDAS-D exigem retificar a declaração.",
    "03/12/2026: segundo Mixvale e Contábeis, novos regulamentos vedam a volta ao DAS (para IBS/CBS) de quem recebeu ressarcimento de créditos no ano corrente ou no anterior (art. 40-E); o cancelamento da opção pelo regime regular segue até 20/12/2026.",
-   "Em dezembro de 2026 a Receita informou 657.355 opções pelo Simples, das quais 376.551 deferidas e 280.804 indeferidas; 1.090.080 opções pelo regime regular de IBS/CBS; cancelamento até 20/12."
+   "Em dezembro de 2026 a Receita informou 657.355 opções pelo Simples, das quais 376.551 deferidas e 280.804 indeferidas; 1.090.080 opções pelo regime regular de IBS/CBS; cancelamento até 20/12.",
+   "15/12/2026: a Receita divulgou a documentação da nova API do PGDAS-D, que entra em produção em 01/02/2027, para o período de janeiro/2027."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -407,9 +408,13 @@
    {
     "nome": "Fenacon: Receita defere 376 mil pedidos de opção pelo Simples para 2027",
     "url": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/"
+   },
+   {
+    "nome": "Receita Federal – documentação da nova API do PGDAS-D (15/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
    }
   ],
-  "atualizadoEm": "2026-12-08"
+  "atualizadoEm": "2026-12-16"
  },
  {
   "id": "creditos-split-payment",
@@ -506,7 +511,8 @@
    "Em 23/10/2026 a Receita divulgou medidas para nanoempreendedores e MEIs; segundo a imprensa contábil, o Decreto 13.140/2026 e a Resolução CGSN 195/2026 dispensam o nanoempreendedor de CNPJ e de nota fiscal eletrônica ligada aos novos tributos. Conferir o texto das normas.",
    "30/11/2026: o ADE Cocad nº 96 criou a natureza jurídica 413-8 no CNPJ para pessoas físicas obrigadas à inscrição só por CBS/IBS (Atlas Público, Legisweb). As notícias não citam médicos; conferir no ato se o médico PF contribuinte se enquadra.",
    "01/12/2026: a Receita informou a disponibilização de funcionalidades para PFAE; pela página oficial do CNPJ da Pessoa Física, a primeira versão do aplicativo (a partir de 30/11) faz inscrição e alteração de autônomos e profissionais liberais, com Gov.br; a segunda versão trará baixa, consultas e comprovantes. A inscrição não transforma a PF em empresa.",
-   "Segundo o Moon BH (07/12/2026), a Fhemig (MG) já exige CNPJ de médicos autônomos em editais de plantão de dezembro; informação de imprensa, sem o texto dos editais."
+   "Segundo o Moon BH (07/12/2026), a Fhemig (MG) já exige CNPJ de médicos autônomos em editais de plantão de dezembro; informação de imprensa, sem o texto dos editais.",
+   "15/12/2026: a Receita publicou página orientativa do CNPJ da pessoa física, com guia interativo 'Preciso de CNPJ?'; inscrição disponível desde 30/11 e obrigatória em 01/01/2027 para quem se enquadra (Receita Federal e prefeituras)."
   ],
   "impacto": "Médicos que atendem como autônomos (carnê-leão) com receita relevante passarão a ter CNPJ para IBS/CBS, a emitir nota e a apurar os tributos a partir de 2027, além do IR. Isso muda a comparação entre atuar como PF ou como PJ.",
   "acao": "Listar os clientes médicos PF com receita de autônomo e estimar se passam do limite de nanoempreendedor. Preparar a inscrição e a emissão de documentos para janeiro de 2027 e reavaliar a migração para PJ.",
@@ -539,9 +545,13 @@
    {
     "nome": "Moon BH: Fhemig já exige novo CNPJ de médicos autônomos",
     "url": "https://moonbh.com.br/capital-m/2026/12/07/fhemig-exige-novo-cnpj-medicos-autonomos-plantoes/"
+   },
+   {
+    "nome": "Receita Federal – página orientativa sobre o CNPJ técnico (15/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
    }
   ],
-  "atualizadoEm": "2026-12-08"
+  "atualizadoEm": "2026-12-16"
  },
  {
   "id": "aliquota-referencia-2027",
