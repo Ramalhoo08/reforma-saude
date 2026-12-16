@@ -2,8 +2,134 @@
  {
   "data": "2026-12-16",
   "edicao": 45,
-  "resumo": "Para os clientes médicos: a Receita abriu a página oficial do CNPJ técnico (obrigatório em 01/01/2027 para o médico autônomo que se enquadra) e hospitais filantrópicos ampliam a mobilização pelos créditos de IBS/CBS (PLP 45/2026), ainda sem votação no Senado. No geral: Câmara cancela a audiência sobre IBS/CBS na base do ICMS e aprova projeto com incentivos setoriais (vai ao Senado); DeRE tem aviso de ajuste temporário, Ato Conjunto nº 11 trata do valor de imóveis e a API do PGDAS-D começa em 01/02/2027.",
+  "resumo": "Rodada das 17h. Para os clientes médicos: Receita decide, na Solução de Consulta Cosit nº 229/2026, que a reversão de provisões técnicas das operadoras entra na base de PIS/Cofins (segundo a imprensa). No geral: Toffoli nega liminar para adiar a CBS e o IBS e o plenário virtual do STF referenda a decisão em 17 e 18/12; Ato Conjunto nº 15 amplia o prazo de pagamento de janeiro a outubro de 2027; Lei 15.588/2026 sancionada com o Imposto Seletivo; ADI 10/2026 garante crédito de CBS sobre estoque ao Simples regular. Para os clientes médicos: a Receita abriu a página oficial do CNPJ técnico (obrigatório em 01/01/2027 para o médico autônomo que se enquadra) e hospitais filantrópicos ampliam a mobilização pelos créditos de IBS/CBS (PLP 45/2026), ainda sem votação no Senado. No geral: Câmara cancela a audiência sobre IBS/CBS na base do ICMS e aprova projeto com incentivos setoriais (vai ao Senado); DeRE tem aviso de ajuste temporário, Ato Conjunto nº 11 trata do valor de imóveis e a API do PGDAS-D começa em 01/02/2027.",
   "itens": [
+   {
+    "titulo": "Receita decide que a reversão de provisões técnicas das operadoras de planos de saúde entra na base de PIS/Cofins (Solução de Consulta Cosit nº 229/2026)",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Segundo a imprensa (Brasil 247, Rota da Jurisprudência), a Solução de Consulta Cosit nº 229/2026, publicada em 16/12, diz que os valores da reversão de provisões técnicas constituídas pelas operadoras conforme as normas da ANS não podem ser excluídos da base do PIS/Pasep e da Cofins no regime cumulativo (alíquota combinada de 4,65%). A Receita entende que esses valores ligam-se à atividade principal da operadora. O texto integral não foi lido; só o trecho divulgado.",
+    "impacto": "Vale para as operadoras, não para clínicas e consultórios. Para clientes médicos que são cooperativas operadoras ou têm operadora própria, pode haver cobrança de PIS/Cofins sobre períodos ainda não prescritos. Em 2027 o PIS/Cofins é extinto e a CBS passa a valer, mas o passado pode ser fiscalizado.",
+    "acao": "Identificar clientes que sejam operadoras ou cooperativas operadoras com reversão de provisões técnicas excluída da base e avaliar o risco nos últimos 5 anos. Ler o texto completo da Solução de Consulta antes de orientar.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Brasil 247 - Receita inclui reversão de provisões dos planos de saúde no cálculo de PIS e Cofins",
+      "url": "https://www.brasil247.com/economia/receita-federal-inclui-reversao-de-provisoes-dos-planos-de-saude-no-calculo-de-pis-e-cofins/"
+     },
+     {
+      "nome": "Rota da Jurisprudência",
+      "url": "https://rotadajurisprudencia.com.br/2026/12/receita-decide-que-reversao-de-provisoes-tecnicas-de-operadora-de-planos-de-saude-nao-pode-ser-excluida-da-base-de-calculo-de-pis-pasep-e-cofins/"
+     }
+    ]
+   },
+   {
+    "titulo": "Toffoli nega liminar para adiar a CBS e o IBS em 2027 e submete a decisão ao plenário virtual do STF (17 e 18/12)",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "O ministro Dias Toffoli negou, em 16/12, o pedido de liminar das ações (ADI 8053 e a da Confederação Nacional de Serviços) para adiar o início da cobrança da CBS e do IBS em 1º/01/2027. Ele entendeu que a anterioridade anual protege o contribuinte e que o Senado fixou a alíquota da CBS em 9/12, 22 dias antes da cobrança. Pediu uma sessão extraordinária do plenário virtual para referendar a decisão, de 17/12 (11h) a 18/12, segundo o Conjur e a Agência Brasil. A Receita e a Fazenda estimam perda de R$ 65,46 bilhões se a reforma for adiada um ano. Ainda não há resultado do plenário.",
+    "impacto": "O calendário de 1º/01/2027 segue de pé e não há motivo para esperar adiamento. Vale para todas as empresas, inclusive clínicas, hospitais e médicos PJ.",
+    "acao": "Manter o plano de adequação (emissão de notas com IBS/CBS, Simples e cadastros) e acompanhar o resultado do plenário virtual em 18/12.",
+    "prazo": "2026-12-18",
+    "fontes": [
+     {
+      "nome": "Agência Brasil - Toffoli nega liminar para adiar implementação de reforma tributária",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria"
+     },
+     {
+      "nome": "Conjur - Toffoli nega pedido para adiar implementação da reforma tributária",
+      "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/"
+     },
+     {
+      "nome": "JOTA - Dias Toffoli nega liminar para adiar cobrança da CBS e do IBS em 2027",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita e Comitê Gestor ampliam o prazo para pagar o saldo de CBS e IBS de janeiro a outubro de 2027 (Ato Conjunto nº 15)",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "O Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026 (DOU extra de 15/12), cria um regime transitório de pagamento. O contribuinte paga uma estimativa até o último dia útil do mês seguinte (diferença entre débitos e créditos). O saldo final da CBS de janeiro a maio de 2027 (e do IBS de abril e maio) vence no último dia útil do segundo mês seguinte; de junho a outubro vence no dia 15 do segundo mês seguinte. Créditos podem compensar débitos do mesmo tributo de períodos anteriores ainda não vencidos. O ato muda só prazos e procedimentos, não alíquotas nem regras de cálculo.",
+    "impacto": "Alivia o caixa nos primeiros meses de 2027, mas exige pagar a estimativa e depois acertar o saldo, com duas datas por competência. Vale para clínicas, hospitais e médicos PJ do regime regular; não vale para quem paga IBS/CBS dentro do DAS.",
+    "acao": "Ler o ato, montar o calendário de estimativa e saldo por cliente e ajustar a rotina de apuração de janeiro/2027.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Receita Federal - Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Alckmin sanciona sem vetos a Lei 15.588/2026 (ajuste fiscal), que incorpora o Imposto Seletivo da MP 1.399",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em vigor",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "A Lei 15.588/2026 foi sancionada sem vetos pelo presidente em exercício Geraldo Alckmin e publicada em 16/12 (Agência Brasil, Planalto). Cria a CIDE-Digital, eleva a CSLL dos bancos de 20% para 25% e passa a tributar LCI, LCA, CRI, CRA e LIG, segundo resumos jurídicos, e incorpora as regras do Imposto Seletivo da MP 1.399. Segundo a Agência Brasil, o Imposto Seletivo começa em 2/02/2027; o texto da MP cita 1º/02, então confira a data na lei.",
+    "impacto": "Fecha a dúvida sobre a conversão da MP do Imposto Seletivo antes de 31/12. Para clínicas e consultórios o efeito é indireto (produtos como cigarro e bebidas, e custos de fornecedores); a CSLL maior atinge bancos.",
+    "acao": "Ler a lei e a data exata do Imposto Seletivo; avisar clientes com atividades de bebidas, tabaco ou veículos.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Brasil - Alckmin sanciona lei que institui imposto para big techs",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs"
+     },
+     {
+      "nome": "Planalto - Governo sanciona PL que avança no equilíbrio fiscal",
+      "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/governo-sanciona-pl-que-avanca-no-equilibrio-fiscal-e-corrige-distorcoes-tributarias"
+     },
+     {
+      "nome": "Lei 15.588/2026 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita diz que empresas do Simples no regime regular têm direito ao crédito presumido de CBS sobre o estoque (Ato Declaratório Interpretativo 10/2026)",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Segundo o Conjur, o Ato Declaratório Interpretativo RFB nº 10/2026, publicado no DOU em 16/12, confirma que optantes do Simples que recolherem a CBS pelo regime regular podem aproveitar o crédito presumido sobre o estoque de 1º/01/2027 (9,25% sobre bens adquiridos no mercado interno, art. 381 da LC 214). O crédito deve ser apurado até 30/06/2027 e usado em 12 parcelas mensais, só contra CBS.",
+    "impacto": "Vale para empresas com estoque (por exemplo, farmácias e comércio de produtos de saúde) que optaram pelo regime regular. Clínicas de serviços quase não têm estoque relevante.",
+    "acao": "Levantar o estoque de 31/12/2026 dos clientes do Simples com regime regular e registrar o crédito dentro do prazo.",
+    "prazo": "2027-06-30",
+    "fontes": [
+     {
+      "nome": "Conjur - Empresas do Simples têm direito a crédito presumido de CBS",
+      "url": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
+     }
+    ]
+   },
+   {
+    "titulo": "Estados e municípios criticam a ampliação dos limites do Simples (substitutivo do PLP 108): Fazenda estima perda de R$ 50 bilhões por ano",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Segundo a Folha (republicada em 16/12), o Comsefaz e a CNM se opõem ao substitutivo do PLP 108, que elevaria o teto da microempresa de R$ 360 mil para R$ 410 mil em julho de 2027, R$ 510 mil em 2028 e R$ 560 mil em 2029. A Fazenda estimou perda de R$ 50 bilhões por ano com a correção dos limites. Os entes dizem que isso reduz a base de IBS/CBS e pode elevar a alíquota de referência. Ainda sem ato oficial; a situação do texto na Câmara não foi confirmada.",
+    "impacto": "Se aprovado, mudaria o enquadramento de pequenas empresas e consultórios no Simples a partir de julho de 2027.",
+    "acao": "Acompanhar a tramitação e não orientar clientes a mudar de enquadramento com base no projeto.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Folha (via Repórter PB) - Estados dizem que ampliação do Simples pode elevar IBS e CBS",
+      "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/16/estados-dizem-que-ampliacao-do-simples-nacional-pode-elevar-ibs-e-cbs/150976.html"
+     },
+     {
+      "nome": "Comsefaz - Substitutivo ao PLP 108/2021 ameaça as pequenas empresas",
+      "url": "https://comsefaz.org.br/novo/substitutivo-ao-plp-108-2021-ameaca-as-pequenas-empresas-e-a-implantacao-da-reforma-tributaria/"
+     }
+    ]
+   },
    {
     "titulo": "Receita abre página oficial sobre o CNPJ técnico, com guia 'Preciso de CNPJ?', para médicos e outros autônomos",
     "alcance": "geral",
@@ -150,6 +276,10 @@
     "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
    },
    {
+    "data": "2026-12-17",
+    "evento": "Início do referendo no plenário virtual do STF da decisão de Toffoli que negou adiar a CBS e o IBS (de 17/12, 11h, a 18/12) (Conjur, Agência Brasil)."
+   },
+   {
     "data": "2026-12-20",
     "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
    },
@@ -163,11 +293,7 @@
    },
    {
     "data": "2026-12-31",
-    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026. É também o prazo para a MP 1.399 do Imposto Seletivo ser convertida em lei e produzir efeitos em 2027."
-   },
-   {
-    "data": "2026-12-31",
-    "evento": "Prazo da sanção ou veto do PL 6.155/2026 (que incorporou a MP 1.399 do Imposto Seletivo): o Senado indica 11/12/2026 a 04/01/2027; ainda sem sanção; para o Imposto Seletivo valer em 2027, a MP exige conversão até 31/12 (Agência Câmara)."
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026."
    },
    {
     "data": "2027-01-01",
@@ -191,7 +317,7 @@
    },
    {
     "data": "2027-02-02",
-    "evento": "Início da cobrança do Imposto Seletivo, conforme a MP publicada em 04/11/2026 (noventena), segundo a imprensa."
+    "evento": "Início da cobrança do Imposto Seletivo, segundo a Agência Brasil (a MP 1.399 cita 1º/02; Lei 15.588/2026 sancionada em 16/12)."
    },
    {
     "data": "2027-02-15",
@@ -212,6 +338,10 @@
    {
     "data": "2027-06-30",
     "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para apurar o crédito presumido de CBS sobre o estoque, também para optantes do Simples no regime regular (ADI RFB nº 10/2026, segundo o Conjur)."
    },
    {
     "data": "2027-12-31",
