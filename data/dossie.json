@@ -455,7 +455,8 @@
    "Segundo o Mix Vale e o Contábeis (20/11), o crédito presumido de CBS sobre o estoque de abertura (01/01/2027) deve ser escriturado uma única vez no F150 da EFD-Contribuições, até 30/06/2027, e usado em 12 parcelas mensais; passado o prazo, o direito se perde.",
    "Receita prepara norma para usar créditos judiciais de PIS/Cofins (decisões definitivas a partir de 2027) e créditos de IPI na compensação da CBS; ainda sem ato publicado (Contábeis e TAGD, 19/11/2026).",
    "Segundo o Atlas Público (11/12/2026; confira no DOU), a IN RFB 2.355 cria o Pedido de Utilização de Crédito (PUC), no PER/DCOMP Web, para usar saldos de PIS/Cofins existentes em 31/12/2026 contra a CBS; um pedido por trimestre, e o pedido sozinho não quita a CBS.",
-   "Segundo o Senado (16/12/2026), o Plenário aprovou o PLP 45/2026 (54 a 12), que deixa filantrópicas imunes de saúde, educação e assistência recuperarem os créditos de IBS/CBS das compras; o texto vai à Câmara, ainda sem ato oficial."
+   "Segundo o Senado (16/12/2026), o Plenário aprovou o PLP 45/2026 (54 a 12), que deixa filantrópicas imunes de saúde, educação e assistência recuperarem os créditos de IBS/CBS das compras; o texto vai à Câmara, ainda sem ato oficial.",
+   "Segundo o Conjur (17/12), o Parecer Cosit nº 23/2026 diz que a CBS só pode ser quitada com créditos da própria CBS e créditos escriturais de PIS/Cofins; indébitos e créditos judiciais não valeriam. Tributaristas contestam, pois o parecer não vincula os contribuintes."
   ],
   "impacto": "Hospitais e clínicas do regime regular poderão abater o IBS/CBS de aluguel, energia, equipamentos, materiais e serviços terceirizados, o que muda a conta de quem tem muitos insumos. Com o split payment, parte do valor recebido por cartão ou Pix poderá chegar já sem o imposto, o que afeta o caixa.",
   "acao": "Levantar os principais fornecedores dos clientes do regime regular e o regime de cada um (Simples ou regular), para estimar os créditos de 2027. Acompanhar o cronograma do split payment e orientar os clientes a confirmar com os adquirentes e bancos quando a separação automática começará.",
@@ -496,6 +497,10 @@
    {
     "nome": "Senado Notícias – Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
+   },
+   {
+    "nome": "Conjur – Receita veda quitação de CBS com créditos judiciais de PIS/Cofins",
+    "url": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/"
    }
   ],
   "atualizadoEm": "2026-12-17"

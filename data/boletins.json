@@ -2,7 +2,7 @@
  {
   "data": "2026-12-17",
   "edicao": 46,
-  "resumo": "Para os clientes médicos: o Senado aprovou na noite de 16/12 o PLP 45/2026, que garante créditos de IBS e CBS às filantrópicas (vai à Câmara), e o PLP 321/2026, com regra do IRPJ/CSLL para PDPs do SUS (vai à sanção). No geral: estudo privado projeta alta de 59% na carga do comércio e 43,2% nos serviços com a CBS de 10,5%; o STF começa hoje, às 11h, o referendo da decisão de Toffoli que manteve a CBS em janeiro.",
+  "resumo": "Para os clientes médicos: o Senado aprovou na noite de 16/12 o PLP 45/2026, que garante créditos de IBS e CBS às filantrópicas (vai à Câmara), e o PLP 321/2026, com regra do IRPJ/CSLL para PDPs do SUS (vai à sanção). No geral: estudo privado projeta alta de 59% na carga do comércio e 43,2% nos serviços com a CBS de 10,5%; o STF começa hoje, às 11h, o referendo da decisão de Toffoli que manteve a CBS em janeiro. Atualização das 17h: Receita restringe a compensação cruzada da CBS (Parecer Cosit 23/2026) e o Senado aprova o diferimento de IBS/CBS no agro (PLP 342/2026), com mudanças para cooperativas.",
   "itens": [
    {
     "titulo": "Fato novo: Senado aprova o PLP 45/2026 (54 a 12) e garante créditos de IBS e CBS às filantrópicas, em derrota para o governo; texto vai à Câmara",
@@ -66,6 +66,44 @@
       "url": "https://timesbrasil.com.br/brasil/cbs-carga-comercio-servicos-pis-cofins/"
      }
     ]
+   },
+   {
+    "titulo": "Receita restringe a compensação cruzada da CBS: só créditos escriturais de PIS/Cofins quitam a CBS (Parecer Cosit nº 23/2026)",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Segundo o Conjur, o Parecer Cosit nº 23/2026, divulgado em 16/12, diz que débitos de CBS só podem ser quitados com créditos da própria CBS e com créditos escriturais de PIS/Cofins. Créditos de pagamento indevido de PIS/Cofins, mesmo reconhecidos na Justiça, não quitariam a CBS, mas podem pagar outros tributos federais. Tributaristas contestam: o parecer não vincula os contribuintes e a LC 214/2025 não proíbe expressamente a compensação cruzada.",
+    "impacto": "Empresas com crédito judicial ou indébito de PIS/Cofins não poderão contar com ele para pagar a CBS a partir de 2027 na leitura da Receita. Clínicas e médicos PJ com esse tipo de crédito devem usá-lo contra outros tributos federais.",
+    "acao": "Levantar clientes com crédito judicial, indébito ou saldo de PIS/Cofins; separar crédito escritural (usável contra a CBS pelo PUC) do indébito; avaliar com advogado se vale contestar.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Conjur – Receita veda quitação de CBS com créditos judiciais de PIS/Cofins",
+      "url": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/"
+     }
+    ]
+   },
+   {
+    "titulo": "Senado aprova o PLP 342/2026 (48 a 8): produtor rural poderá diferir IBS e CBS; emendas mexem nas regras de cooperativas; texto vai à Câmara",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Segundo o InfoMoney e o Canal Rural, o Plenário do Senado aprovou o PLP 342/2026, de Jayme Campos, que permite ao fornecedor adiar o recolhimento de IBS e CBS nas vendas de produtos agropecuários, pesqueiros, florestais e extrativistas in natura entre contribuintes do regime regular, sem mudar a carga final. Emendas do relator Wellington Fagundes alteram regras de cooperativas, como a transferência de créditos entre associados e cooperativas. A líder do governo, Teresa Leitão, criticou as emendas por efeitos fiscais. Ainda sem ato oficial.",
+    "impacto": "Vale para a cadeia do agro. Para clientes médicos, o efeito direto é pequeno, mas as mudanças nas cooperativas podem importar para cooperativas médicas se o texto for aprovado na Câmara.",
+    "acao": "Acompanhar a votação na Câmara e as emendas sobre cooperativas; nada a fazer agora.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "InfoMoney – Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários",
+      "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/"
+     },
+     {
+      "nome": "Canal Rural – Projeto adia cobrança de IBS e CBS sobre produtos agropecuários",
+      "url": "https://www.canalrural.com.br/politica/projeto-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/"
+     }
+    ]
    }
   ],
   "agenda": [
@@ -79,7 +117,7 @@
    },
    {
     "data": "2026-12-17",
-    "evento": "Início do referendo no plenário virtual do STF da decisão de Toffoli que negou adiar a CBS e o IBS (de 17/12, 11h, a 18/12) (Conjur, Agência Brasil)."
+    "evento": "Início do referendo no plenário virtual do STF da decisão de Toffoli que negou adiar a CBS e o IBS (de 17/12, 11h, a 18/12) (Conjur, Agência Brasil). Em 17/12, segundo o Conjur, os ministros Dino e Zanin já acompanhavam o relator; sessão termina às 12h de 18/12."
    },
    {
     "data": "2026-12-20",
