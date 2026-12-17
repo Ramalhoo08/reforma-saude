@@ -1,5 +1,157 @@
 [
  {
+  "data": "2026-12-17",
+  "edicao": 46,
+  "resumo": "Para os clientes médicos: o Senado aprovou na noite de 16/12 o PLP 45/2026, que garante créditos de IBS e CBS às filantrópicas (vai à Câmara), e o PLP 321/2026, com regra do IRPJ/CSLL para PDPs do SUS (vai à sanção). No geral: estudo privado projeta alta de 59% na carga do comércio e 43,2% nos serviços com a CBS de 10,5%; o STF começa hoje, às 11h, o referendo da decisão de Toffoli que manteve a CBS em janeiro.",
+  "itens": [
+   {
+    "titulo": "Fato novo: Senado aprova o PLP 45/2026 (54 a 12) e garante créditos de IBS e CBS às filantrópicas, em derrota para o governo; texto vai à Câmara",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Em 16/12 o Plenário do Senado aprovou o PLP 45/2026, do senador Izalci Lucas, com relatoria de Damares Alves. O texto deixa entidades filantrópicas de saúde, educação e assistência social (Santas Casas e Apaes, por exemplo), além de organizações assistenciais ligadas a entidades religiosas, recuperarem ou usarem os créditos de IBS e CBS embutidos nas compras. Segundo a Folha, foi derrota do governo; o líder do PT, Camilo Santana, disse que não há estimativa de impacto e que o projeto pode elevar a CBS em cerca de 0,5%. A Consultoria Legislativa apontou falta de adequação orçamentária. Ainda sem ato oficial: o texto segue para a Câmara. A votação de 54 a 12 foi noticiada por O Xadrez da Política.",
+    "impacto": "Se virar lei, hospitais e Santas Casas imunes deixam de pagar o resíduo tributário das compras de medicamentos, equipamentos e serviços. Enquanto a Câmara não votar, vale a regra atual da LC 214/2025, sem crédito para entidade imune. Atinge clientes filantrópicos e quem presta serviço a eles.",
+    "acao": "Avisar os clientes filantrópicos de que a regra atual continua valendo em 2027, manter a projeção sem crédito e acompanhar a tramitação na Câmara.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Senado Notícias – Senado aprova projeto que impede aumento de tributos sobre filantrópicas (16/12/2026)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
+     },
+     {
+      "nome": "Rádio Senado – Senado aprova garantia de créditos para filantrópicas (16/12/2026)",
+      "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-aprova-garantia-de-creditos-de-tributos-sobre-o-consumo-para-filantropicas"
+     },
+     {
+      "nome": "O Xadrez da Política – Por 54 votos a 12, Senado aprova projeto de Izalci",
+      "url": "https://oxadrezdapolitica.com.br/por-54-votos-a-12-senado-aprova-projeto-de-izalci-que-garante-imunidade-tributaria-a-filantropicas"
+     }
+    ]
+   },
+   {
+    "titulo": "Senado aprova o PLP 321/2026 (61 a 8): empresas de PDPs do SUS poderão excluir receitas da base do IRPJ e da CSLL; texto vai à sanção",
+    "alcance": "saúde",
+    "tema": "renda",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "O Plenário do Senado aprovou em 16/12 o PLP 321/2026, que amplia créditos de IBS/CBS na reciclagem, dá ressarcimento de CBS à Copa Feminina de 2027 e tira cultura e esporte do corte de 10% dos benefícios da LC 224/2025. Na saúde, empresas que participam de Parcerias para o Desenvolvimento Produtivo no SUS poderão excluir certas receitas não operacionais da base do IRPJ e da CSLL, segundo o Senado. A CNN Brasil fala em renúncia de ao menos R$ 1,54 bilhão e em 'jabutis'. Ainda não há sanção nem lei publicada.",
+    "impacto": "Atinge indústrias e laboratórios ligados a PDPs, não consultórios e clínicas em geral. Para os demais clientes, o efeito é indireto: o pacote amplia benefícios fiscais e aumenta o debate sobre a alíquota de referência.",
+    "acao": "Conferir quais clientes participam de PDP do SUS e acompanhar a sanção e o texto final antes de mudar apuração de IRPJ e CSLL.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Senado Notícias – Senado estende incentivo tributário a reciclagem, Copa 2027 e outros setores (16/12/2026)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-estende-incentivo-tributario-a-reciclagem-copa-2027-e-outros-setores"
+     },
+     {
+      "nome": "CNN Brasil – Senado aprova projeto sobre catadores com R$ 1,54 bi em jabutis fiscais",
+      "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-sobre-catadores-com-r-154-bi-em-jabutis-fiscais/"
+     }
+    ]
+   },
+   {
+    "titulo": "Estudo da Asis Tax Tech: CBS de 10,5% pode elevar em 59% a carga federal do comércio e em 43,2% a dos serviços",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-16",
+    "oQueMudou": "Segundo o Times Brasil, estudo da Asis Tax Tech (grupo Sankhya) estima, com a alíquota de 10,5% fixada pelo Senado, alta de 59% na carga de PIS/Cofins trocado por CBS no comércio e de 43,2% nos serviços, antes dos créditos. O cálculo só considera a troca de PIS/Cofins pela CBS e não informa a amostra. Ainda sem ato oficial; é estimativa privada.",
+    "impacto": "Mostra o risco de aumento nominal para prestadores de serviços do Lucro Presumido, mas sem a redução de 60% da saúde e sem os créditos, que mudam o resultado. Não representa o efeito para clínicas e consultórios.",
+    "acao": "Usar o número só como alerta. Refazer a simulação de cada cliente com a redução de 60% e os créditos reais.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Times Brasil – CBS pode elevar em 59% a carga do comércio e em 43,2% a dos serviços",
+      "url": "https://timesbrasil.com.br/brasil/cbs-carga-comercio-servicos-pis-cofins/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-17",
+    "evento": "Meta do Senado para concluir a votação dos textos prioritários do ano, entre eles a regulamentação da CBS, segundo a líder do governo (ainda sem ato oficial)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Próxima reunião do Observatório da Reforma Tributária do STJ (STJ)."
+   },
+   {
+    "data": "2026-12-17",
+    "evento": "Início do referendo no plenário virtual do STF da decisão de Toffoli que negou adiar a CBS e o IBS (de 17/12, 11h, a 18/12) (Conjur, Agência Brasil)."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."
+   },
+   {
+    "data": "2026-12-20",
+    "evento": "Prazo para conferir no PGDAS-D (módulo de Receitas Brutas Anteriores) receita e folha de dez/2025 a nov/2026 (Receita Federal)."
+   },
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-15",
+    "evento": "Prazo da DeRE do período de dezembro/2026 (CGIBS)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-01",
+    "evento": "API do novo PGDAS-D disponível, para o período de janeiro/2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, segundo a Agência Brasil (a MP 1.399 cita 1º/02; Lei 15.588/2026 sancionada em 16/12)."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para apurar o crédito presumido de CBS sobre o estoque, também para optantes do Simples no regime regular (ADI RFB nº 10/2026, segundo o Conjur)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-16",
   "edicao": 45,
   "resumo": "Rodada das 17h. Para os clientes médicos: Receita decide, na Solução de Consulta Cosit nº 229/2026, que a reversão de provisões técnicas das operadoras entra na base de PIS/Cofins (segundo a imprensa). No geral: Toffoli nega liminar para adiar a CBS e o IBS e o plenário virtual do STF referenda a decisão em 17 e 18/12; Ato Conjunto nº 15 amplia o prazo de pagamento de janeiro a outubro de 2027; Lei 15.588/2026 sancionada com o Imposto Seletivo; ADI 10/2026 garante crédito de CBS sobre estoque ao Simples regular. Para os clientes médicos: a Receita abriu a página oficial do CNPJ técnico (obrigatório em 01/01/2027 para o médico autônomo que se enquadra) e hospitais filantrópicos ampliam a mobilização pelos créditos de IBS/CBS (PLP 45/2026), ainda sem votação no Senado. No geral: Câmara cancela a audiência sobre IBS/CBS na base do ICMS e aprova projeto com incentivos setoriais (vai ao Senado); DeRE tem aviso de ajuste temporário, Ato Conjunto nº 11 trata do valor de imóveis e a API do PGDAS-D começa em 01/02/2027.",
