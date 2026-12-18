@@ -1,0 +1,19 @@
+# fenacon
+Fonte: https://fenacon.org.br/reforma-tributaria/
+
+[18 de dezembro de 2026 Receita Federal amplia lista de benefícios tributários da Dirbi](https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/)
+[18 de dezembro de 2026 Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária](https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/)
+[17 de dezembro de 2026 Ampliado o prazo para pagar CBS e IBS de janeiro a outubro de 2027](https://fenacon.org.br/reforma-tributaria/ampliado-o-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027/)
+[17 de dezembro de 2026 Prazo para conferir e informar receitas anteriores para o Simples Nacional termina no domingo (20/12)](https://fenacon.org.br/reforma-tributaria/prazo-para-conferir-e-informar-receitas-anteriores-para-o-simples-nacional-termina-no-domingo-20-12/)
+[17 de dezembro de 2026 Senado aprova mudanças na regulamentação da Reforma Tributária](https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/)
+[17 de dezembro de 2026 Optantes do Simples Nacional poderão aproveitar crédito presumido de CBS sobre estoques](https://fenacon.org.br/reforma-tributaria/optantes-do-simples-nacional-poderao-aproveitar-credito-presumido-de-cbs-sobre-estoques/)
+[17 de dezembro de 2026 Toffoli nega liminar para adiar implementação de reforma tributária](https://fenacon.org.br/reforma-tributaria/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/)
+[17 de dezembro de 2026 Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível](https://fenacon.org.br/reforma-tributaria/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel/)
+[16 de dezembro de 2026 Receita divulga documentação da nova API do PGDAS-D](https://fenacon.org.br/reforma-tributaria/receita-divulga-documentacao-da-nova-api-do-pgdas-d/)
+[16 de dezembro de 2026 Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico](https://fenacon.org.br/reforma-tributaria/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico/)
+[16 de dezembro de 2026 Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE](https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/)
+[16 de dezembro de 2026 Prazo para cancelar opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina domingo](https://fenacon.org.br/noticias/prazo-para-cancelar-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-domingo/)
+[14 de dezembro de 2026 Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos](https://fenacon.org.br/noticias/comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos/)
+[9 de dezembro de 2026 Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples](https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/)
+[27 de novembro de 2026 Receita Federal apresenta novo PGDAS em live sobre a Reforma Tributária](https://fenacon.org.br/noticias/receita-federal-apresenta-novo-pgdas-em-live-sobre-a-reforma-tributaria/)
+[7 de dezembro de 2026 Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária](https://fenacon.org.br/reforma-tributaria/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria/)
