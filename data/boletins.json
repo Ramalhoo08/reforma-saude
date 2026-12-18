@@ -2,26 +2,68 @@
  {
   "data": "2026-12-18",
   "edicao": 47,
-  "resumo": "Para os clientes médicos: sem ato novo específico da saúde; a Fazenda estima que os créditos às filantrópicas (PLP 45/2026), junto com o agro, podem elevar a CBS em até 0,5 ponto, ainda sem ato oficial. No geral: 5 ministros do STF já votam para manter a CBS em janeiro (referendo termina hoje, 12h), o governo diz que o teto maior do Simples custaria até R$ 100 bilhões por ano e a Receita nega taxação do Pix.",
+  "resumo": "Clientes médicos: sem fato novo específico à tarde; a notícia central é geral: o STF referendou por 7 a 3 (segundo o Migalhas) a manutenção da CBS e do IBS em 1º/01/2027. No geral, a Câmara tirou da pauta o PLP 108 (teto do Simples de R$ 7 milhões), sem data nova, e a Receita publicou os Atos Conjuntos 16 a 18. Resumo das 7h segue valendo (CBS de 10,5%, Pix, split payment).",
   "itens": [
    {
-    "titulo": "STF: 5 dos 11 ministros já votam para manter a CBS e o IBS em janeiro de 2027; referendo termina hoje, às 12h",
+    "titulo": "Fato novo: STF referenda por 7 a 3 a decisão de Toffoli e mantém CBS e IBS em janeiro de 2027; Fux, Mendonça e Nunes Marques queriam a noventena para a CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
     "dataPublicacao": "2026-12-18",
-    "oQueMudou": "No plenário virtual, que analisa a decisão de Toffoli de negar a liminar para adiar a reforma (ADIs 8.053 e 8.071), Dino, Zanin, Moraes e Cármen Lúcia acompanharam o relator, segundo o Migalhas. Toffoli diz que a anterioridade anual dá proteção mínima ao contribuinte e que adiar só a CBS desorganizaria a implantação simultânea. A sessão vai até 12h de 18/12 e o resultado final ainda não foi publicado. A decisão é preliminar e o mérito pode ser julgado depois.",
-    "impacto": "Com maioria formada, o calendário tende a ficar: CBS cobrada de verdade em 01/01/2027, para clínicas, hospitais e médicos PJ também. Se o resultado mudar, o prazo pode ser alterado, mas isso ainda não está indicado.",
-    "acao": "Manter o preparo para janeiro (notas com CBS/IBS, cadastro, sistemas). Conferir o resultado no site do STF ou na imprensa ainda hoje e avisar os clientes.",
-    "prazo": "2026-12-18",
+    "oQueMudou": "Segundo o Migalhas, o plenário virtual do STF referendou a decisão de Toffoli (ADIs 8.053 e 8.071) por 7 votos a 3. A divergência de Fux, acompanhada por Mendonça e Nunes Marques, propunha respeitar a noventena só para a CBS. O julgamento trata apenas da liminar; o mérito ainda será julgado. O placar final não foi confirmado no site do STF.",
+    "impacto": "Afasta, por ora, o risco de adiamento: a CBS e o IBS começam em 1º/01/2027 para todas as empresas, inclusive clínicas, consultórios e médicos PJ. O mérito ainda pode ser julgado depois.",
+    "acao": "Manter o plano de adaptação para 1º/01/2027 (notas com CBS/IBS, CNPJ técnico dos médicos PF, regime do Simples). Conferir o acórdão quando for publicado.",
+    "prazo": "2027-01-01",
     "fontes": [
      {
-      "nome": "Migalhas: STF tem cinco votos para manter cobrança de IBS e CBS em 2027",
-      "url": "https://www.migalhas.com.br/quentes/470822/stf-tem-cinco-votos-para-manter-cobranca-de-ibs-e-cbs-em-2027"
+      "nome": "Migalhas: STF mantém início da reforma tributária em janeiro de 2027",
+      "url": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
      },
      {
-      "nome": "Contábeis: STF mantém início da CBS e do IBS em 2027",
-      "url": "https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/"
+      "nome": "Conjur: Supremo tem maioria contra adiamento da reforma tributária",
+      "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Motta tira da pauta o PLP 108 (teto do Simples de R$ 7 milhões), sem data nova; Durigan fala em custo de até R$ 100 bilhões por ano",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-18",
+    "oQueMudou": "Segundo A Crítica (Campo Grande), o presidente da Câmara, Hugo Motta, retirou da pauta o texto que sobe o limite do Simples de R$ 4,8 milhões para R$ 7 milhões, por falta de acordo com o governo sobre o impacto fiscal. Ainda sem ato oficial e sem data de votação; a imprensa diverge sobre quem é o relator.",
+    "impacto": "O limite atual do Simples (R$ 4,8 milhões) segue valendo em 2027. Clínicas perto desse teto não devem contar com a ampliação.",
+    "acao": "Planejar 2027 com o teto atual. Acompanhar se o projeto volta à pauta em 2027.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "A Crítica: Motta adia votação do novo teto de R$ 7 milhões",
+      "url": "https://acritica.net/economia/simples-nacional-motta-adia-votacao-teto-7-milhoes-sem-data/"
+     },
+     {
+      "nome": "Mix Vale: Teto do Simples a R$ 7 milhões pode tirar até R$ 100 bi por ano",
+      "url": "https://www.mixvale.com.br/2026/12/18/teto-do-simples-a-r-7-milhoes-pode-tirar-ate-r-100-bi-por-ano/"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita e Comitê Gestor publicam os Atos Conjuntos nº 16, 17 e 18: retorno de exportações, drawback sem habilitação extra até 30/06/2027 e transferência de bens do Reporto",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-17",
+    "oQueMudou": "Segundo o Contadores.cnt e o Atlas Público, os atos (DOU extra de 17/12, datados de 15/12) tratam do retorno de mercadorias exportadas (16), da dispensa temporária de habilitação no drawback-suspensão de CBS e IBS até 30/06/2027 (17) e da transferência de bens do Reporto antes de 5 anos (18).",
+    "impacto": "Interessa sobretudo a exportadores e a empresas de infraestrutura; não muda a rotina de clínicas e consultórios. Hospitais que importam equipamentos devem acompanhar os atos de importação.",
+    "acao": "Só repassar a clientes exportadores ou do Reporto; sem providência para a maioria dos clientes médicos.",
+    "prazo": "2027-06-30",
+    "fontes": [
+     {
+      "nome": "Contadores.cnt: Receita e Comitê Gestor publicam três atos conjuntos",
+      "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/18/receita-federal-e-comite-gestor-do-ibs-publicam-tres-atos-conjuntos-sobre-exportacoes-drawback-e-reporto.html"
+     },
+     {
+      "nome": "Atlas Público: drawback sem habilitação até 30/06/2027",
+      "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-dispensam-habilitacao-no-112519"
      }
     ]
    },
@@ -86,10 +128,6 @@
    }
   ],
   "agenda": [
-   {
-    "data": "2026-12-18",
-    "evento": "Fim do referendo no plenário virtual do STF (12h) sobre a decisão de Toffoli que negou adiar a CBS e o IBS (Migalhas); resultado ainda não publicado."
-   },
    {
     "data": "2026-12-20",
     "evento": "Último dia para cancelar as opções pelo Simples e pelo regime regular de IBS/CBS para 2027."

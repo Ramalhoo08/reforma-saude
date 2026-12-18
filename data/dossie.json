@@ -14,7 +14,8 @@
    "26/11/2026: CNA, CNC e CNT pediram ao STF (ação com Toffoli como relator) adiar a cobrança da CBS e do IBS; a OAB aprovou atuar no STF por 12 meses de adiamento. Sem decisão; o governo diz que não pretende adiar (segundo imprensa).",
    "02/12/2026: Toffoli (ADI 8053) deu 5 dias a governo e Congresso, depois 3 dias a AGU e PGR, sem decidir a liminar. 03/12: a CNI pediu a Lula adiar a reforma para junho de 2027 ou ter seis meses de fiscalização sem multas; o governo não sinalizou adiar (segundo imprensa). Decreto 13.194/2026 revisou o regulamento da CBS em 2/12.",
    "04/12/2026: a Fiesp anunciou que vai recorrer para adiar a reforma para janeiro de 2028; em 6/12 Appy defendeu até nove meses de testes sem cobrança. Governo diz que não cogita adiar; sem ato oficial e sem manifestação de AGU ou Congresso no STF até esta data (segundo imprensa).",
-   "Em 16/12, Toffoli negou a liminar para adiar a CBS e o IBS de 2027; o plenário virtual do STF referenda a decisão em 17 e 18/12. O Ato Conjunto RFB/CGIBS nº 15 amplia o prazo de pagamento do saldo de CBS e IBS de janeiro a outubro de 2027."
+   "Em 16/12, Toffoli negou a liminar para adiar a CBS e o IBS de 2027; o plenário virtual do STF referenda a decisão em 17 e 18/12. O Ato Conjunto RFB/CGIBS nº 15 amplia o prazo de pagamento do saldo de CBS e IBS de janeiro a outubro de 2027.",
+   "Em 18/12/2026, segundo o Migalhas, o STF referendou por 7 a 3 a decisão de Toffoli que manteve CBS e IBS em 1º/01/2027 (liminar; mérito pendente)."
   ],
   "impacto": "Até o fim de 2028 o cliente médico convive com o ISS municipal e com o IBS/CBS ao mesmo tempo: duas apurações, dois conjuntos de regras e notas mais complexas. A partir de 2027 o PIS/Cofins sai e a CBS entra, o que muda o preço e a margem dos serviços.",
   "acao": "Montar para cada cliente uma linha do tempo 2026–2033 com os tributos de cada ano. Revisar contratos de longo prazo (convênios, prestação a hospitais) para incluir cláusula de repasse ou reequilíbrio por mudança tributária.",
@@ -71,9 +72,13 @@
    {
     "nome": "Receita Federal - prazo para pagar CBS e IBS de janeiro a outubro de 2027",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+   },
+   {
+    "nome": "Migalhas: STF mantém início da reforma tributária em janeiro de 2027",
+    "url": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
    }
   ],
-  "atualizadoEm": "2026-12-16"
+  "atualizadoEm": "2026-12-18"
  },
  {
   "id": "ano-teste-2026-obrigacoes",
@@ -363,7 +368,8 @@
    "Em dezembro de 2026 a Receita informou 657.355 opções pelo Simples, das quais 376.551 deferidas e 280.804 indeferidas; 1.090.080 opções pelo regime regular de IBS/CBS; cancelamento até 20/12.",
    "15/12/2026: a Receita divulgou a documentação da nova API do PGDAS-D, que entra em produção em 01/02/2027, para o período de janeiro/2027.",
    "Em 16/12, o Conjur noticiou o ADI RFB nº 10/2026: optantes do Simples no regime regular de CBS têm direito ao crédito presumido sobre o estoque de 01/01/2027. Também em 16/12, a Folha noticiou que Comsefaz e CNM criticam o substitutivo do PLP 108 (teto da ME a R$ 410 mil em jul/2027; perda de R$ 50 bilhões por ano segundo a Fazenda).",
-   "17/12/2026: Durigan estima até R$ 100 bilhões por ano de perda com teto de R$ 7 milhões (relator: pouco mais de R$ 20 bilhões); PLP 108/2021 foi pautado na Câmara sem votação e o governo ameaça vetar sem compensação (Gazeta Mercantil, InfoMoney)."
+   "17/12/2026: Durigan estima até R$ 100 bilhões por ano de perda com teto de R$ 7 milhões (relator: pouco mais de R$ 20 bilhões); PLP 108/2021 foi pautado na Câmara sem votação e o governo ameaça vetar sem compensação (Gazeta Mercantil, InfoMoney).",
+   "Câmara tirou da pauta o PLP 108 (teto de R$ 7 milhões), sem data nova, segundo A Crítica (18/12/2026); Durigan estima custo de até R$ 100 bi por ano."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -444,6 +450,10 @@
    {
     "nome": "InfoMoney: governo ameaça vetar aumento do teto para R$ 7 mi sem compensação",
     "url": "https://www.infomoney.com.br/politica/simples-governo-ameaca-vetar-aumento-do-teto-para-r-7-mi-sem-compensacao-fiscal/"
+   },
+   {
+    "nome": "A Crítica: Motta adia votação do novo teto de R$ 7 milhões",
+    "url": "https://acritica.net/economia/simples-nacional-motta-adia-votacao-teto-7-milhoes-sem-data/"
    }
   ],
   "atualizadoEm": "2026-12-18"
