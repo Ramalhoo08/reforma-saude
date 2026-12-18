@@ -362,7 +362,8 @@
    "03/12/2026: segundo Mixvale e Contábeis, novos regulamentos vedam a volta ao DAS (para IBS/CBS) de quem recebeu ressarcimento de créditos no ano corrente ou no anterior (art. 40-E); o cancelamento da opção pelo regime regular segue até 20/12/2026.",
    "Em dezembro de 2026 a Receita informou 657.355 opções pelo Simples, das quais 376.551 deferidas e 280.804 indeferidas; 1.090.080 opções pelo regime regular de IBS/CBS; cancelamento até 20/12.",
    "15/12/2026: a Receita divulgou a documentação da nova API do PGDAS-D, que entra em produção em 01/02/2027, para o período de janeiro/2027.",
-   "Em 16/12, o Conjur noticiou o ADI RFB nº 10/2026: optantes do Simples no regime regular de CBS têm direito ao crédito presumido sobre o estoque de 01/01/2027. Também em 16/12, a Folha noticiou que Comsefaz e CNM criticam o substitutivo do PLP 108 (teto da ME a R$ 410 mil em jul/2027; perda de R$ 50 bilhões por ano segundo a Fazenda)."
+   "Em 16/12, o Conjur noticiou o ADI RFB nº 10/2026: optantes do Simples no regime regular de CBS têm direito ao crédito presumido sobre o estoque de 01/01/2027. Também em 16/12, a Folha noticiou que Comsefaz e CNM criticam o substitutivo do PLP 108 (teto da ME a R$ 410 mil em jul/2027; perda de R$ 50 bilhões por ano segundo a Fazenda).",
+   "17/12/2026: Durigan estima até R$ 100 bilhões por ano de perda com teto de R$ 7 milhões (relator: pouco mais de R$ 20 bilhões); PLP 108/2021 foi pautado na Câmara sem votação e o governo ameaça vetar sem compensação (Gazeta Mercantil, InfoMoney)."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -435,9 +436,17 @@
    {
     "nome": "Folha (via Repórter PB) - Estados dizem que ampliação do Simples pode elevar IBS e CBS",
     "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/16/estados-dizem-que-ampliacao-do-simples-nacional-pode-elevar-ibs-e-cbs/150976.html"
+   },
+   {
+    "nome": "Gazeta Mercantil: aumento do teto do Simples pode custar R$ 100 bilhões por ano",
+    "url": "https://gazetamercantil.com/aumento-teto-simples-nacional-impacto-100-bilhoes"
+   },
+   {
+    "nome": "InfoMoney: governo ameaça vetar aumento do teto para R$ 7 mi sem compensação",
+    "url": "https://www.infomoney.com.br/politica/simples-governo-ameaca-vetar-aumento-do-teto-para-r-7-mi-sem-compensacao-fiscal/"
    }
   ],
-  "atualizadoEm": "2026-12-16"
+  "atualizadoEm": "2026-12-18"
  },
  {
   "id": "creditos-split-payment",
@@ -630,7 +639,8 @@
    "09/12/2026: segundo Brasil 247 e Tribuna do Sertão, Durigan disse que o governo chega a 'entendimentos comuns' com Braga (carga efetiva média de 8,5%); a CAE analisa o relatório às 12h de 9/12. O governo defende 11,3% e Braga cerca de 10%. Segundo a Folha, um assessor da Fazenda disse que o Senado pode fazer duas mudanças que reduzem a alíquota. Resultado da votação não publicado até esta pesquisa; ainda sem ato oficial.",
    "09/12/2026: segundo o Senado Notícias e a Exame, a CAE aprovou o relatório de Braga que fixa a CBS de 2027 em 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% (TCU: 15,9%), só dados de 2024 e desconto de 39,6% nas compras públicas (antes 44,2%); alíquota média efetiva de 7,1% na cesta padrão. Urgência aprovada para o Plenário; falta a votação em Plenário, e sem resolução até 15/12 vale o 11,3%.",
    "10/12/2026: segundo o Senado Notícias e a Agência Brasil, o Plenário aprovou em 9/12, em votação simbólica, a CBS de 10,5% para 2027; alíquota-padrão efetiva de 10,4% (0,1 ponto vai ao IBS de teste); texto vai à promulgação. Com a redução de 60%, a saúde ficaria perto de 4,2% (conta nossa).",
-   "14/12/2026: segundo a IOB, a resolução foi assinada em 10/12 e publicada no DOU em 11/12, com vigência imediata, e fixa redutor de 39,7% nas compras públicas; o relator Braga admite revisão futura para baixo."
+   "14/12/2026: segundo a IOB, a resolução foi assinada em 10/12 e publicada no DOU em 11/12, com vigência imediata, e fixa redutor de 39,7% nas compras públicas; o relator Braga admite revisão futura para baixo.",
+   "17/12/2026: Durigan diz que benefícios aprovados pelo Senado (agro e filantrópicas) podem elevar a CBS em até 0,5 ponto a partir de 2027-2028; sem ato oficial e dependem da Câmara (Exame)."
   ],
   "impacto": "A referência de 2027 é 10,5%, já em vigor; a alíquota-padrão efetiva é 10,4% (Senado Notícias).",
   "acao": "Simular 2027 com 10,5% (perto de 4,2% na saúde, conta nossa).",
@@ -811,9 +821,13 @@
    {
     "nome": "Brasil 247 – Governo avança em consenso sobre CBS com relator, diz Durigan",
     "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan/"
+   },
+   {
+    "nome": "Exame: benefícios aprovados pelo Senado podem elevar a CBS, diz Durigan",
+    "url": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/"
    }
   ],
-  "atualizadoEm": "2026-12-14"
+  "atualizadoEm": "2026-12-18"
  },
  {
   "id": "renda-lei-15270-dividendos",
