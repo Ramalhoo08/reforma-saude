@@ -1,5 +1,225 @@
 [
  {
+  "data": "2026-12-21",
+  "edicao": 48,
+  "resumo": "Para os clientes médicos: sem fato novo específico do setor além da LC 242 (PDPs do SUS); o PLP 45 das filantrópicas segue na Câmara, sem data. No geral: Fazenda, AGU e Comitê Gestor propõem ao STF adiar a CBS e o IBS para 1º/03/2027 e, até o STF homologar, vale 1º/01/2027. O teto do Simples ficou para 2027.",
+  "itens": [
+   {
+    "titulo": "Fato novo: Fazenda, AGU e Comitê Gestor propõem ao STF adiar a CBS, o IBS e o Imposto Seletivo de 1º/01 para 1º/03/2027; vale o calendário de janeiro até o STF homologar",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-19",
+    "oQueMudou": "Em nota conjunta de 19/12, Fazenda, AGU e Comitê Gestor do IBS dizem que vão propor ao STF um acordo judicial, a pedido das confederações nacionais, para adiar a cobrança plena da CBS, do IBS e do Imposto Seletivo para 1º/03/2027. Janeiro e fevereiro seguiriam como testes; PIS, Cofins, IPI e IOF-Seguros continuariam em vigor até 28/02/2027, e o acordo não suspende a exigibilidade de tributos. Segundo a imprensa, a AGU protocolou o pedido e quer que Toffoli homologue por decisão individual, com análise posterior do plenário. Segundo a Agência Brasil, as confederações queriam prazo maior (seis meses). Ainda sem decisão do STF: até a homologação, vale 1º/01/2027.",
+    "impacto": "Vale para todas as empresas, inclusive clínicas, consultórios, hospitais e médicos PJ. Se homologado, a CBS e o IBS cobrados de verdade só começam em março; janeiro e fevereiro seguem como teste, com PIS/Cofins ainda devidos. Como o STF ainda não decidiu, o risco de ter de estar pronto em 1º/01 continua.",
+    "acao": "Seguir preparando os clientes para 1º/01/2027 (notas com CBS/IBS, CNPJ técnico, regime do Simples) até o STF homologar. Acompanhar a decisão de Toffoli nos próximos dias e, se homologada, reorganizar o calendário de PIS/Cofins até fevereiro e CBS a partir de março.",
+    "prazo": "2027-03-01",
+    "fontes": [
+     {
+      "nome": "Ministério da Fazenda: nota conjunta Fazenda, AGU e Comitê Gestor do IBS",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+     },
+     {
+      "nome": "Agência Brasil: Governo aceita aumentar período de testes da Reforma Tributária",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria"
+     },
+     {
+      "nome": "Comitê Gestor do IBS: preparam acordo para adiamento",
+      "url": "https://cgibs.gov.br/mni"
+     }
+    ]
+   },
+   {
+    "titulo": "Adiamento para março: AGU estima custo de até R$ 11,3 bilhões em 2027 e corte de R$ 10,2 bilhões nos repasses a dois fundos de compensação, segundo a imprensa",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-19",
+    "oQueMudou": "Segundo reportagens sobre o pedido da AGU ao STF, a Receita e o Tesouro projetam arrecadação extra de R$ 14,4 bi a R$ 16,9 bi nos dois primeiros meses de 2027, reduzida pela compensação (menos R$ 5,6 bi ao fundo do IPI/Imposto Seletivo e menos R$ 4,6 bi ao fundo de benefícios fiscais do ICMS), com custo de até R$ 11,3 bi em 2027. Os números vêm de reportagens e blogs; não localizamos o texto da petição.",
+    "impacto": "Não muda a obrigação das empresas; indica que o governo já contabiliza o adiamento. Os repasses aos fundos podem afetar estados e a discussão de compensações.",
+    "acao": "Apenas acompanhar; os números dependem da homologação e do texto da petição.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "O Antagonista: governo projeta impacto fiscal com adiamento",
+      "url": "https://oantagonista.com.br/economia/governo-projeta-impacto-fiscal-com-adiamento-da-reforma-tributaria/"
+     },
+     {
+      "nome": "Blog do Amaury Alencar: governo protocola acordo no STF",
+      "url": "https://www.blogdoamauryalencar.com.br/2026/12/governo-protocola-acordo-no-stf-para.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Juíza federal de SP concede liminar a uma empresa e suspende a cobrança da CBS por 90 dias (noventena); vale só para a autora",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-19",
+    "oQueMudou": "Segundo o Migalhas e o JOTA, a juíza Silvia Figueiredo Marques, da 26ª Vara Cível Federal de São Paulo, concedeu em 16/12 liminar (mandado de segurança 5039506-95.2026.4.03.6100) que suspende a exigibilidade da CBS por 90 dias contados da Resolução do Senado nº 61/2026, o que levaria a cobrança a cerca de 11/03 para essa empresa. Vale só para a autora; ainda cabe recurso.",
+    "impacto": "Mostra que a discussão da noventena segue na Justiça de primeira instância, mesmo com o STF mantendo a data em liminar. Não vale para outras empresas.",
+    "acao": "Não tomar decisão com base em liminar alheia; avaliar com o jurídico se algum cliente com forte impacto deve discutir a noventena. Seguir o calendário oficial.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Migalhas: Juíza concede liminar e suspende cobrança da CBS por 90 dias",
+      "url": "https://www.migalhas.com.br/quentes/470949/juiza-concede-liminar-a-empresa-e-suspende-cobranca-da-cbs-por-90-dias"
+     },
+     {
+      "nome": "Rota da Jurisprudência",
+      "url": "https://rotadajurisprudencia.com.br/2026/12/justica-federal-de-sao-paulo-reconhece-anterioridade-nonagesimal-para-a-cbs-e-concede-liminar-contra-cobranca-em-janeiro-de-2027/"
+     }
+    ]
+   },
+   {
+    "titulo": "Lei Complementar 242/2026 é sancionada: empresas de PDPs do SUS podem excluir certas receitas da base do IRPJ e da CSLL, e há ajustes na LC 214",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em vigor",
+    "dataPublicacao": "2026-12-18",
+    "oQueMudou": "Segundo reportagens (BRA1, Atlas Público), Lula sancionou a LC 242/2026, publicada em edição extra do Diário Oficial de 18/12, que altera a LC 214/2025. Entre os pontos: empresas de Parcerias para o Desenvolvimento Produtivo (PDPs) do SUS podem excluir receitas não operacionais ligadas ao reconhecimento contábil de investimentos do parceiro privado da base do IRPJ e da CSLL; passagens aéreas usam a alíquota da data da emissão; transporte aéreo regional tem redução de 40%. Detalhes devem ser conferidos no texto da lei.",
+    "impacto": "Afeta indústrias farmacêuticas e laboratórios parceiros do SUS em PDPs; para clínicas e médicos em geral não há efeito direto.",
+    "acao": "Se algum cliente participa de PDP do SUS, conferir o texto da LC 242 e a regra de exclusão de receitas. Para os demais, só registrar.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "BRA1: LC 242 ajusta tributação de PDPs no SUS e do transporte aéreo",
+      "url": "https://www.bra1.com.br/justica/id-754300/lc_242_ajusta_tributacao_de_pdps_no_sus_e_do_transporte_aereo"
+     },
+     {
+      "nome": "Atlas Público: Lula sanciona lei complementar com benefícios tributários para PDPs do SUS",
+      "url": "https://atlaspublico.com.br/noticias/lula-sanciona-lei-complementar-com-beneficios-tributarios-112869"
+     }
+    ]
+   },
+   {
+    "titulo": "Sete UFs (SP, MG, PR, AL, PE, RS e DF) defendem incluir IBS e CBS na base do ICMS em 2027, segundo o JOTA; sem ato oficial",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-19",
+    "oQueMudou": "Segundo o JOTA, seis estados e o Distrito Federal defendem formalmente que o IBS e a CBS integrem a base do ICMS em 2027. A LC 214 diz que ICMS e ISS não entram na base do IBS/CBS na transição, mas não diz o contrário, e o tema está em disputa na Justiça (TJSP). A audiência da Câmara sobre o assunto (PLP 16/25) foi cancelada em 15/12.",
+    "impacto": "Pode elevar o ICMS devido por empresas contribuintes de ICMS. Para serviços médicos (ISS), o efeito é indireto; vale para clínicas que vendem produtos sujeitos a ICMS.",
+    "acao": "Avisar clientes com venda de mercadorias (farmácias, óticas, produtos) de que o tema está em aberto; sem ação para serviços puros.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "JOTA: Sete UFs defendem inclusão do IBS e da CBS na base do ICMS",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: Motta adia o teto do Simples (PLP 108/2021) para 2027; relator não foi reeleito e precisa ser trocado",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-17",
+    "oQueMudou": "Segundo reportagens (Facesp, Metrópoles, JOTA), a votação do PLP 108/2021 só ocorre em 2027. O último parecer do relator Jorge Goetten subia o teto da EPP de R$ 4,8 mi para R$ 5,4 mi (jul/2027), R$ 6 mi (2028) e R$ 7 mi (2029). O relator não foi reeleito; Motta terá de indicar novo relator. Ainda sem ato oficial.",
+    "impacto": "O teto do Simples não muda em 2027 por ora. Empresas perto do limite devem planejar com R$ 4,8 milhões.",
+    "acao": "Manter o planejamento do enquadramento com o teto atual; acompanhar o novo relator em 2027.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Facesp: votação do novo teto do Simples fica para 2027",
+      "url": "https://facesp.com.br/votacao-do-novo-teto-do-simples-nacional-fica-para-2027/"
+     },
+     {
+      "nome": "Metrópoles: governo consegue adiar aumento do teto do Simples",
+      "url": "https://www.metropoles.com/brasil/governo-consegue-adiar-pauta-bomba-de-aumento-do-teto-do-simples-para-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita publica cartilha sobre a CBS: não há tributo sobre Pix ou salários, e o split payment é opcional no início",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em vigor",
+    "dataPublicacao": "2026-12-18",
+    "oQueMudou": "A Receita Federal divulgou cartilha (noticiada pelo Ministério da Fazenda) que responde dúvidas e desmente boatos: a CBS incide sobre venda de bens e serviços, não sobre transferências por Pix nem salários; transferências entre pessoas sem venda tributada não sofrem retenção; o nanoempreendedor não paga CBS/IBS; o MEI segue no DAS fixo; empresas do Simples continuam no regime.",
+    "impacto": "Ajuda a responder clientes e pacientes preocupados com boatos.",
+    "acao": "Usar a cartilha para orientar clientes; não exige providência.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Ministério da Fazenda: cartilha da Receita sobre a CBS",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-15",
+    "evento": "Prazo da DeRE do período de dezembro/2026 (CGIBS)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-01",
+    "evento": "API do novo PGDAS-D disponível, para o período de janeiro/2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, segundo a Agência Brasil (a MP 1.399 cita 1º/02; Lei 15.588/2026 sancionada em 16/12)."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-02-28",
+    "evento": "Pela proposta de acordo da Fazenda, AGU e Comitê Gestor: PIS, Cofins, IPI e IOF-Seguros seguem em vigor até esta data, se o STF homologar o adiamento."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Data proposta ao STF para o início da cobrança plena de CBS, IBS e Imposto Seletivo (depende de homologação; sem ela, vale 01/01/2027)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para apurar o crédito presumido de CBS sobre o estoque, também para optantes do Simples no regime regular (ADI RFB nº 10/2026, segundo o Conjur)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-18",
   "edicao": 47,
   "resumo": "Clientes médicos: sem fato novo específico à tarde; a notícia central é geral: o STF referendou por 7 a 3 (segundo o Migalhas) a manutenção da CBS e do IBS em 1º/01/2027. No geral, a Câmara tirou da pauta o PLP 108 (teto do Simples de R$ 7 milhões), sem data nova, e a Receita publicou os Atos Conjuntos 16 a 18. Resumo das 7h segue valendo (CBS de 10,5%, Pix, split payment).",
