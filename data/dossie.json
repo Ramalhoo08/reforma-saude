@@ -16,10 +16,11 @@
    "04/12/2026: a Fiesp anunciou que vai recorrer para adiar a reforma para janeiro de 2028; em 6/12 Appy defendeu até nove meses de testes sem cobrança. Governo diz que não cogita adiar; sem ato oficial e sem manifestação de AGU ou Congresso no STF até esta data (segundo imprensa).",
    "Em 16/12, Toffoli negou a liminar para adiar a CBS e o IBS de 2027; o plenário virtual do STF referenda a decisão em 17 e 18/12. O Ato Conjunto RFB/CGIBS nº 15 amplia o prazo de pagamento do saldo de CBS e IBS de janeiro a outubro de 2027.",
    "Em 18/12/2026, segundo o Migalhas, o STF referendou por 7 a 3 a decisão de Toffoli que manteve CBS e IBS em 1º/01/2027 (liminar; mérito pendente).",
-   "Em 19/12/2026, Fazenda, AGU e Comitê Gestor do IBS anunciaram que vão propor ao STF um acordo para adiar a cobrança plena da CBS, do IBS e do Imposto Seletivo para 1º/03/2027; janeiro e fevereiro seguem como teste e PIS/Cofins/IPI continuam até 28/02/2027. Até o STF homologar (a AGU pediu decisão individual de Toffoli), vale 1º/01/2027 (nota conjunta; detalhes segundo a imprensa)."
+   "Em 19/12/2026, Fazenda, AGU e Comitê Gestor do IBS anunciaram que vão propor ao STF um acordo para adiar a cobrança plena da CBS, do IBS e do Imposto Seletivo para 1º/03/2027; janeiro e fevereiro seguem como teste e PIS/Cofins/IPI continuam até 28/02/2027. Até o STF homologar (a AGU pediu decisão individual de Toffoli), vale 1º/01/2027 (nota conjunta; detalhes segundo a imprensa).",
+   "Em 21/12/2026, segundo a Agência Brasil, Toffoli homologou o acordo que adia para 1º/03/2027 a cobrança da CBS, do IBS e do Imposto Seletivo; PIS, Cofins, IPI e IOF-Seguros seguem até 28/02/2027. Decisão com efeito imediato, ainda sujeita ao plenário; mérito das ADIs 8.053 e 8.071 pendente."
   ],
   "impacto": "Até o fim de 2028 o cliente médico convive com o ISS municipal e com o IBS/CBS ao mesmo tempo: duas apurações, dois conjuntos de regras e notas mais complexas. A partir de 2027 o PIS/Cofins sai e a CBS entra, o que muda o preço e a margem dos serviços.",
-  "acao": "Montar para cada cliente uma linha do tempo 2026–2033 com os tributos de cada ano. Preparar os clientes para 1º/01/2027 até o STF homologar o adiamento para 1º/03. Revisar contratos de longo prazo (convênios, prestação a hospitais) para incluir cláusula de repasse ou reequilíbrio por mudança tributária.",
+  "acao": "Montar para cada cliente uma linha do tempo 2026–2033 com os tributos de cada ano. Orientar os clientes pelo novo calendário (CBS plena em 1º/03/2027; PIS/Cofins em jan. e fev.), sem parar a preparação. Revisar contratos de longo prazo (convênios, prestação a hospitais) para incluir cláusula de repasse ou reequilíbrio por mudança tributária.",
   "status": "em vigor",
   "fontes": [
    {
@@ -85,6 +86,18 @@
    {
     "nome": "Agência Brasil: Governo aceita aumentar período de testes",
     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria"
+   },
+   {
+    "nome": "Agência Brasil: Toffoli homologa acordo que adia reforma tributária em dois meses",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+   },
+   {
+    "nome": "Migalhas: Toffoli homologa acordo e adia reforma tributária para março de 2027",
+    "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027"
+   },
+   {
+    "nome": "InfoMoney: Toffoli valida acordo e adia cobrança de CBS e IBS para março",
+    "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
    }
   ],
   "atualizadoEm": "2026-12-21"
