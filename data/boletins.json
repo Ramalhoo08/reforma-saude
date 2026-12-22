@@ -1,5 +1,175 @@
 [
  {
+  "data": "2026-12-22",
+  "edicao": 49,
+  "resumo": "Para os clientes médicos: a Abimo (indústria de dispositivos médicos) reclama que entidades imunes pagam menos ao importar equipamentos do que ao comprar no Brasil; é posição de entidade, sem ato oficial. No geral: Dino pediu destaque e levou ao plenário físico do STF o acordo que adia a CBS e o IBS para 1º/03/2027; a homologação segue valendo por ora, sem data de julgamento. Também saem uma decisão do TJSP sobre IBS/CBS na base do ISS e a documentação técnica do split payment.",
+  "itens": [
+   {
+    "titulo": "Fato novo: Dino pede destaque e leva ao plenário físico do STF o julgamento do acordo que adia a CBS e o IBS; 1º/03/2027 segue valendo por ora",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-21",
+    "oQueMudou": "Na noite de 21/12, o ministro Flávio Dino pediu destaque e interrompeu o julgamento virtual do acordo homologado por Toffoli; o caso será analisado de novo no plenário físico, em data a definir por Fachin, segundo a Agência Brasil. Antes disso, Toffoli, Fux e Mendonça tinham votado pelo adiamento. A Agência Brasil diz que a homologação segue em vigor; a JOTA informa que os votos já dados são zerados. A homologação não decide a constitucionalidade das normas.",
+    "impacto": "Vale para todas as empresas, inclusive clínicas, consultórios, hospitais e médicos PJ. Por ora, a cobrança da CBS, do IBS e do Imposto Seletivo fica para 1º/03/2027 e PIS/Cofins seguem em janeiro e fevereiro, mas há risco jurídico de o plenário mudar o calendário. Ainda sem ato oficial sobre a nova data do julgamento.",
+    "acao": "Orientar os clientes pelo calendário de 1º/03/2027, sem parar a preparação (CNPJ técnico, notas com IBS/CBS, DeRE) e sem retirar o PIS/Cofins de janeiro e fevereiro. Acompanhar a pauta do plenário do STF.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Agência Brasil: Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+     },
+     {
+      "nome": "JOTA: Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dino-paralisa-julgamento-sobre-adiamento-da-reforma-tributaria-mas-data-de-1o-de-marco-permanece"
+     }
+    ]
+   },
+   {
+    "titulo": "Indústria de dispositivos médicos (Abimo) reclama de distorção: entidades imunes pagam menos ao importar do que ao comprar de fabricante nacional",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-21",
+    "oQueMudou": "Segundo o ND Mais, a Abimo (indústria de dispositivos médicos) afirma que, pelas regras da reforma, entidades com imunidade, como hospitais filantrópicos, pagam menos ao importar equipamentos do que ao comprá-los no Brasil, e pede tratamento igual nas duas situações. É posição de entidade do setor, ainda sem ato oficial.",
+    "impacto": "Pode mudar o preço e a origem de equipamentos comprados por hospitais e clínicas, sobretudo as imunes. Para clínicas e consultórios comuns, não há efeito direto hoje.",
+    "acao": "Se algum cliente imune ou filantrópico planeja compra de equipamento, comparar o custo da importação e da compra nacional. Acompanhar eventual ajuste na regulamentação.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "ND Mais: Indústria médica reclama de distorção na reforma tributária que favorece importação",
+      "url": "https://ndmais.com.br/economia/negocios/reforma-tributaria-saude-industria-medica-abimo/"
+     }
+    ]
+   },
+   {
+    "titulo": "Desembargador do TJSP afasta IBS e CBS da base do ISS de uma consultoria em São Paulo; decisão vale só para a autora",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-21",
+    "oQueMudou": "Segundo a JOTA, o desembargador Rezende Silveira (TJSP) concedeu tutela de urgência (decisão de 15/12, divulgada em 21/12) para a empresa recolher o ISS de São Paulo sem incluir IBS e CBS na base, a partir de 2027 e durante a transição. Ele entendeu que o município não pode ampliar a base fixada pela LC 116/03. A Prefeitura de São Paulo orienta a incluir IBS e CBS na base do ISS em 2027. O mérito ainda será julgado.",
+    "impacto": "Vale só para a empresa que ajuizou. Para clínicas e médicos PJ que pagam ISS em São Paulo, a base do ISS em 2027 segue em disputa; sem decisão própria, vale a regra da prefeitura.",
+    "acao": "Não aplicar a tese sem decisão própria. Mapear clientes com ISS relevante em São Paulo e avaliar com o jurídico a ação, pesando custo e risco de autuação.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "JOTA: Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp"
+     },
+     {
+      "nome": "Migalhas: Desembargador afasta IBS e CBS da base de cálculo do ISS de empresa",
+      "url": "https://www.migalhas.com.br/quentes/471008/desembargador-afasta-ibs-e-cbs-da-base-de-calculo-do-iss-de-empresa"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita e Comitê Gestor aprovam nova documentação técnica da Plataforma Pública do Split Payment (Ato Técnico Conjunto nº 17)",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-21",
+    "oQueMudou": "Segundo o Atlas Público, o Ato Técnico Conjunto nº 17, assinado em 17/12 e publicado no DOU em 21/12, aprova seis documentos técnicos da plataforma, entre eles o Guia Introdutório (v1.0.0), o Manual de Integração (v1.2.0) e o OpenAPI (v1.2.0). A aprovação não fixa, por si só, a obrigatoriedade do split payment.",
+    "impacto": "Interessa sobretudo a operadoras, bancos e softwares que vão integrar a plataforma. Para clínicas e consultórios, o split payment segue opcional no início, segundo a Receita.",
+    "acao": "Perguntar ao fornecedor do sistema de gestão e ao banco da clínica se terão integração ao split payment. Nenhuma providência obrigatória agora.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Atlas Público: Receita Federal e CGIBS aprovam nova documentação técnica da Plataforma Pública do Split Payment",
+      "url": "https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica-113267"
+     }
+    ]
+   },
+   {
+    "titulo": "Cerca de 37% dos que optaram pelo Simples híbrido já pediram para sair, segundo o InvestNews",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-21",
+    "oQueMudou": "Segundo o InvestNews, foram 368.799 pedidos de cancelamento até 15/12, em mais de 1 milhão de opções pelo regime regular de IBS e CBS; o prazo de cancelamento terminou em 20/12. O número é apuração jornalística, não balanço oficial da Receita; a alíquota de 10,5% da CBS aprovada pelo Senado pesou na decisão.",
+    "impacto": "Quem não cancelou até 20/12 segue no regime regular para o 1º semestre de 2027; nova janela de opção abre em 1º/03/2027. Quem receber ressarcimento de créditos em dinheiro no híbrido fica impedido de voltar ao DAS para IBS/CBS.",
+    "acao": "Conferir no portal do Simples a situação final de cada cliente após 20/12 e comunicar o regime de 2027. Organizar a nova simulação para a janela de março.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "InvestNews: Quase 4 em cada 10 empresas desistem do Simples híbrido",
+      "url": "https://investnews.com.br/negocios/simples-hibrido-desistencia/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-15",
+    "evento": "Prazo da DeRE do período de dezembro/2026 (CGIBS)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-02-01",
+    "evento": "API do novo PGDAS-D disponível, para o período de janeiro/2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, segundo a Agência Brasil (a MP 1.399 cita 1º/02; Lei 15.588/2026 sancionada em 16/12)."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-02-28",
+    "evento": "PIS, Cofins, IPI e IOF-Seguros seguem em vigor até esta data, pelo acordo homologado por Toffoli em 21/12 (Agência Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Início da cobrança plena de CBS, IBS e Imposto Seletivo, pelo acordo homologado por Toffoli em 21/12; Dino pediu destaque e o plenário físico do STF ainda vai julgar, sem data (Agência Brasil)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para apurar o crédito presumido de CBS sobre o estoque, também para optantes do Simples no regime regular (ADI RFB nº 10/2026, segundo o Conjur)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-21",
   "edicao": 48,
   "resumo": "Para os clientes médicos: sem fato novo específico do setor além da LC 242 (PDPs do SUS); o PLP 45 das filantrópicas segue na Câmara, sem data. No geral: Toffoli homologou em 21/12 o acordo que adia a CBS, o IBS e o Imposto Seletivo para 1º/03/2027 (PIS/Cofins seguem em janeiro e fevereiro; falta o plenário do STF). O teto do Simples ficou para 2027.",
@@ -203,7 +373,7 @@
    },
    {
     "data": "2027-03-01",
-    "evento": "Início da cobrança plena de CBS, IBS e Imposto Seletivo, pelo acordo homologado por Toffoli em 21/12 (ainda será submetido ao plenário do STF; Agência Brasil)."
+    "evento": "Início da cobrança plena de CBS, IBS e Imposto Seletivo, pelo acordo homologado por Toffoli em 21/12; Dino pediu destaque e o plenário físico do STF ainda vai julgar, sem data (Agência Brasil)."
    },
    {
     "data": "2027-06-30",
