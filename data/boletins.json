@@ -2,7 +2,7 @@
  {
   "data": "2026-12-22",
   "edicao": 49,
-  "resumo": "Para os clientes médicos: a Abimo (indústria de dispositivos médicos) reclama que entidades imunes pagam menos ao importar equipamentos do que ao comprar no Brasil; é posição de entidade, sem ato oficial. No geral: Dino pediu destaque e levou ao plenário físico do STF o acordo que adia a CBS e o IBS para 1º/03/2027; a homologação segue valendo por ora, sem data de julgamento. Também saem uma decisão do TJSP sobre IBS/CBS na base do ISS e a documentação técnica do split payment.",
+  "resumo": "Para os clientes médicos: o CNPJ técnico dos médicos autônomos tende a ir para 1º/03/2027 com o adiamento, segundo a imprensa contábil, sem ato da Receita ainda; a Abimo reclama de distorção na importação por entidades imunes (posição de entidade). No geral: Dino levou ao plenário físico do STF o acordo que adia a CBS e o IBS para 1º/03/2027, que segue valendo por ora; a Receita e o CGIBS publicaram cinco atos e a Fazenda deve recorrer da liminar da noventena.",
   "itens": [
    {
     "titulo": "Fato novo: Dino pede destaque e leva ao plenário físico do STF o julgamento do acordo que adia a CBS e o IBS; 1º/03/2027 segue valendo por ora",
@@ -22,6 +22,27 @@
      {
       "nome": "JOTA: Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
       "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dino-paralisa-julgamento-sobre-adiamento-da-reforma-tributaria-mas-data-de-1o-de-marco-permanece"
+     }
+    ]
+   },
+   {
+    "titulo": "Fato novo: com o adiamento para 1º/03/2027, o CNPJ técnico dos médicos autônomos também passa para março, segundo a imprensa contábil",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "Segundo o Contadores.cnt.br, na leitura do governo onde a legislação diz 1º de janeiro de 2027 passa a valer 1º de março, e isso inclui a inscrição no CNPJ técnico de profissionais liberais pessoas físicas, entre eles médicos. A Receita ainda não publicou ato específico sobre o CNPJ técnico, e o acordo depende de julgamento no plenário físico do STF (Dino pediu destaque), sem data.",
+    "impacto": "Médicos autônomos (PF) ganham dois meses, mas a inscrição segue necessária. Como o acordo ainda pode ser revisto pelo STF, quem se preparou para janeiro não deve desmontar o plano.",
+    "acao": "Manter a lista de médicos PF que precisam de CNPJ técnico e a inscrição pronta; tratar março como data provável, e não definitiva, até haver ato da Receita.",
+    "prazo": "2027-03-01",
+    "fontes": [
+     {
+      "nome": "Contadores.cnt.br: Com adiamento da reforma, CNPJ técnico passa a valer em 1º de março de 2027",
+      "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/com-adiamento-da-reforma-cnpj-tecnico-passa-a-valer-em-1o-de-marco-de-2027.html"
+     },
+     {
+      "nome": "CRMV-MG: Prazo para inscrição no CNPJ técnico é prorrogado para 1º de março de 2027",
+      "url": "https://portal.crmvmg.gov.br/2026/12/22/prazo-para-inscricao-no-cnpj-tecnico-e-prorrogado-para-1o-de-marco-de-2027/"
      }
     ]
    },
@@ -96,6 +117,61 @@
       "url": "https://investnews.com.br/negocios/simples-hibrido-desistencia/"
      }
     ]
+   },
+   {
+    "titulo": "Receita e CGIBS publicam cinco atos conjuntos em edição extra do DOU (21/12): importação, incorporação imobiliária, laudo para carro de PcD e seguros",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "Segundo o InfoMoney, os atos definem os componentes da base de cálculo de CBS e IBS na importação de bens materiais, a alocação de créditos em incorporações e loteamentos, o recálculo dos tributos quando se usam valores estimados no início das vendas, o laudo que comprova deficiência ou autismo para a alíquota zero na compra de automóveis e a base de cálculo em seguros de ramos elementares e de pessoas sem cobertura por sobrevivência. Os órgãos seguem editando regras mesmo com o adiamento.",
+    "impacto": "Nenhum dos atos trata de serviços médicos. Pode interessar a clientes que importam equipamentos (base de cálculo na importação) e a quem compra veículo com isenção por deficiência.",
+    "acao": "Avisar clientes que importam equipamentos médicos sobre o ato da base de cálculo na importação. Nenhuma providência para os demais.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "InfoMoney: Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária",
+      "url": "https://www.infomoney.com.br/economia/receita-e-cgibs-publicam-5-atos-para-operacionalizar-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fazenda vai recorrer da liminar que aplicou a noventena à CBS, segundo o JOTA",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "Segundo o JOTA, o Ministério da Fazenda deve recorrer (PGFN e AGU) da decisão da 26ª Vara Cível Federal de SP que obriga a noventena para a CBS de uma confecção. O argumento é que o STF já afastou a noventena para a CBS. Ainda sem decisão de segunda instância; vale só para a autora.",
+    "impacto": "A decisão não vale para os demais contribuintes, mas mostra que a data de início da CBS pode ser questionada na Justiça por empresas, inclusive clínicas.",
+    "acao": "Acompanhar; não tomar medida judicial própria sem avaliar o custo e a orientação do cliente.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "JOTA: Fazenda vê noventena na CBS contrariar STF e deve recorrer de decisão",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-ve-noventena-na-cbs-contrariar-stf-e-deve-recorrer-de-decisao"
+     }
+    ]
+   },
+   {
+    "titulo": "Fenacon e CFC são admitidos como amici curiae na ação do STF sobre a reforma do consumo (ADI 8053), segundo as próprias entidades",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "A Fenacon e o Conselho Federal de Contabilidade divulgaram que foram admitidos como amici curiae na ADI 8053, onde tramita o adiamento da CBS e do IBS. A informação vem das entidades; o despacho não foi conferido no portal do STF.",
+    "impacto": "A contabilidade passa a ter voz formal na ação que decide o calendário da reforma, o que não muda prazos hoje.",
+    "acao": "Nenhuma providência; acompanhar o julgamento no plenário físico, ainda sem data.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Fenacon: Contabilidade ganha voz no STF",
+      "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/"
+     },
+     {
+      "nome": "CFC: CFC e Fenacon integram debate sobre a Reforma Tributária",
+      "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/"
+     }
+    ]
    }
   ],
   "agenda": [
@@ -109,7 +185,7 @@
    },
    {
     "data": "2027-01-01",
-    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes. Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes (a imprensa contábil aponta 01/03/2027 para o CNPJ técnico com o adiamento, sem ato da Receita). Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
    },
    {
     "data": "2027-01-01",
@@ -154,6 +230,10 @@
    {
     "data": "2027-03-01",
     "evento": "Início da cobrança plena de CBS, IBS e Imposto Seletivo, pelo acordo homologado por Toffoli em 21/12; Dino pediu destaque e o plenário físico do STF ainda vai julgar, sem data (Agência Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "CNPJ técnico de médicos autônomos PF: início provável com o adiamento, segundo o Contadores.cnt.br (sem ato da Receita; depende do STF)."
    },
    {
     "data": "2027-06-30",

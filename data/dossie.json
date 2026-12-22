@@ -606,7 +606,8 @@
    "30/11/2026: o ADE Cocad nº 96 criou a natureza jurídica 413-8 no CNPJ para pessoas físicas obrigadas à inscrição só por CBS/IBS (Atlas Público, Legisweb). As notícias não citam médicos; conferir no ato se o médico PF contribuinte se enquadra.",
    "01/12/2026: a Receita informou a disponibilização de funcionalidades para PFAE; pela página oficial do CNPJ da Pessoa Física, a primeira versão do aplicativo (a partir de 30/11) faz inscrição e alteração de autônomos e profissionais liberais, com Gov.br; a segunda versão trará baixa, consultas e comprovantes. A inscrição não transforma a PF em empresa.",
    "Segundo o Moon BH (07/12/2026), a Fhemig (MG) já exige CNPJ de médicos autônomos em editais de plantão de dezembro; informação de imprensa, sem o texto dos editais.",
-   "15/12/2026: a Receita publicou página orientativa do CNPJ da pessoa física, com guia interativo 'Preciso de CNPJ?'; inscrição disponível desde 30/11 e obrigatória em 01/01/2027 para quem se enquadra (Receita Federal e prefeituras)."
+   "15/12/2026: a Receita publicou página orientativa do CNPJ da pessoa física, com guia interativo 'Preciso de CNPJ?'; inscrição disponível desde 30/11 e obrigatória em 01/01/2027 para quem se enquadra (Receita Federal e prefeituras).",
+   "22/12/2026: segundo o Contadores.cnt.br e o CRMV-MG, com o adiamento do acordo do STF a inscrição no CNPJ técnico passaria de 01/01/2027 para 01/03/2027; a Receita ainda não publicou ato e o acordo aguarda julgamento no plenário físico do STF."
   ],
   "impacto": "Médicos que atendem como autônomos (carnê-leão) com receita relevante passarão a ter CNPJ para IBS/CBS, a emitir nota e a apurar os tributos a partir de 2027, além do IR. Isso muda a comparação entre atuar como PF ou como PJ.",
   "acao": "Listar os clientes médicos PF com receita de autônomo e estimar se passam do limite de nanoempreendedor. Preparar a inscrição e a emissão de documentos para janeiro de 2027 e reavaliar a migração para PJ.",
@@ -643,9 +644,13 @@
    {
     "nome": "Receita Federal – página orientativa sobre o CNPJ técnico (15/12/2026)",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
+   },
+   {
+    "nome": "Contadores.cnt.br: Com adiamento da reforma, CNPJ técnico passa a valer em 1º de março de 2027",
+    "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/com-adiamento-da-reforma-cnpj-tecnico-passa-a-valer-em-1o-de-marco-de-2027.html"
    }
   ],
-  "atualizadoEm": "2026-12-16"
+  "atualizadoEm": "2026-12-22"
  },
  {
   "id": "aliquota-referencia-2027",
