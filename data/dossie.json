@@ -399,7 +399,8 @@
    "Câmara tirou da pauta o PLP 108 (teto de R$ 7 milhões), sem data nova, segundo A Crítica (18/12/2026); Durigan estima custo de até R$ 100 bi por ano.",
    "Segundo reportagens (Facesp, Metrópoles), em 17/12/2026 Motta adiou para 2027 a votação do teto do Simples (PLP 108/2021); o relator não foi reeleito. Sem ato oficial.",
    "Segundo o InvestNews (apuração jornalística), cerca de 37% dos optantes pelo regime regular (368.799 pedidos até 15/12) cancelaram a opção; o prazo terminou em 20/12.",
-   "22/12: o relator do PLP 108/2021, Jorge Goetten, diz que o impacto do novo teto seria de R$ 20 a 30 bilhões, contra até R$ 100 bilhões da Fazenda (SBT News); texto fica para 2027, sem ato oficial."
+   "22/12: o relator do PLP 108/2021, Jorge Goetten, diz que o impacto do novo teto seria de R$ 20 a 30 bilhões, contra até R$ 100 bilhões da Fazenda (SBT News); texto fica para 2027, sem ato oficial.",
+   "Resolução CGSN nº 199 (DOU 22/12/2026, vigência 01/01/2027): ajuste da apuração assistida de IBS e CBS quando os documentos fiscais estiverem errados ou ausentes (art. 144-I da Resolução CGSN 140), segundo o Contábeis."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -496,6 +497,10 @@
    {
     "nome": "SBT News: Relator do novo Simples Nacional contesta impacto fiscal de R$ 100 bilhões",
     "url": "https://sbtnews.sbt.com.br/noticia/economia/relator-do-novo-simples-nacional-contesta-impacto-fiscal-de-r-100-bilhoes"
+   },
+   {
+    "nome": "Contábeis - Resolução CGSN nº 199",
+    "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs"
    }
   ],
   "atualizadoEm": "2026-12-23"

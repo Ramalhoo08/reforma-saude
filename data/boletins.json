@@ -2,8 +2,50 @@
  {
   "data": "2026-12-23",
   "edicao": 50,
-  "resumo": "Para clientes médicos: sem fato específico da saúde hoje; o adiamento da CBS e do IBS para 01/03/2027 segue valendo, e o STF só deve rediscutir em fevereiro, segundo a imprensa. No geral: o Rio passou a incluir IBS e CBS na base do ISS, o relator do Simples contesta o custo de R$ 100 bi, o TCU definiu critérios de reequilíbrio de contratos e saíram as tabelas do Imposto Seletivo.",
+  "resumo": "Para clientes médicos: sem fato específico da saúde hoje; o adiamento da CBS e do IBS para 01/03/2027 segue valendo, e o STF só deve rediscutir em fevereiro, segundo a imprensa. No geral: o Rio passou a incluir IBS e CBS na base do ISS, o relator do Simples contesta o custo de R$ 100 bi, o TCU definiu critérios de reequilíbrio de contratos e saíram as tabelas do Imposto Seletivo. Edição extra das 17h: saiu a Resolução CGSN nº 199 (ajuste da apuração de IBS e CBS no Simples) e a Justiça de Goiás e do Mato Grosso manteve IBS e CBS na base do ICMS em liminares.",
   "itens": [
+   {
+    "titulo": "Resolução CGSN nº 199 (DOU 22/12): empresas do Simples terão de ajustar a apuração de IBS e CBS quando os dados dos documentos fiscais estiverem errados ou faltando",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "O Comitê Gestor do Simples Nacional publicou a Resolução CGSN nº 199, que altera as Resoluções CGSN 140/2018 e 196/2026 e vale a partir de 01/01/2027. Um novo art. 144-I da Resolução 140 manda a empresa ajustar a apuração assistida de IBS e CBS quando os documentos fiscais eletrônicos estiverem ausentes, incompletos, incorretos ou divergentes a ponto de impedir o cálculo correto. A resolução também traz novas tabelas de alíquotas (Anexo V de 2027 a 2033 e Anexo I a partir de 2029), segundo o Contábeis e o Atlas Público. O Contábeis também cita 05/04/2027 como início da autenticação via gov.br, informação que não consegui confirmar no texto oficial.",
+    "impacto": "Para as empresas do Simples, a nota fiscal mal preenchida passa a gerar erro no cálculo do imposto, e a correção cabe à empresa. Para clínicas e consultórios médicos no Simples, isso vale principalmente para a NFS-e: os campos de IBS e CBS precisam estar certos desde o início.",
+    "acao": "Avisar os clientes do Simples de que o cadastro de serviços e os campos de IBS/CBS da nota precisam ser conferidos antes de janeiro; ler a Resolução CGSN 199 no DOU e montar rotina de conferência da apuração assistida no PGDAS-D.",
+    "prazo": "2027-01-01",
+    "fontes": [
+     {
+      "nome": "Contábeis - Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
+      "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs"
+     },
+     {
+      "nome": "Atlas Público - Comitê Gestor do Simples Nacional define ajustes de IBS e CBS e novas tabelas a partir de 2027",
+      "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214"
+     }
+    ]
+   },
+   {
+    "titulo": "Justiça de Goiás (15/12) e TJMT (23/12) negam liminares e mantêm IBS e CBS na base do ICMS em 2027; decisões valem só para as autoras",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-23",
+    "oQueMudou": "Segundo o JOTA, um juiz da 2ª Vara da Fazenda Pública de Goiânia negou liminar à Acieg, que queria excluir IBS e CBS da base do ICMS em 2027; ele entendeu que a base do ICMS é o valor da operação (LC 87/1996). Segundo veículos de Mato Grosso, o desembargador plantonista do TJMT negou liminar às Casas Bahia no mesmo tema, e o mérito ainda será julgado. Ainda não há ato oficial nem decisão de tribunal superior. Em outras ações, como a noticiada pelo Migalhas em 17/12, houve decisões favoráveis aos contribuintes.",
+    "impacto": "A questão está dividida na Justiça: quem tem ICMS na operação (venda de mercadorias, como em laboratórios e clínicas com revenda de produtos) pode pagar mais ICMS em 2027. Para serviços médicos, que pagam ISS, o tema mais próximo é o da base do ISS (como no Rio, já publicado).",
+    "acao": "Avisar clientes com ICMS de que a tese de exclusão é incerta e ainda não há decisão geral; acompanhar as ações antes de ajustar preços ou provisões.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "JOTA - Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias"
+     },
+     {
+      "nome": "Olhar Direto - Casas Bahia alega prejuízo, mas TJ mantém impostos na base do ICMS",
+      "url": "https://www.olhardireto.com.br/juridico/noticias/grupo-casas-bahia-alega-prejuizo-as-atividades-mas-tj-mantem-impostos-na-base-do-icms"
+     }
+    ]
+   },
    {
     "titulo": "Prefeitura do Rio inclui IBS e CBS na base de cálculo do ISS a partir de 2027 (Resolução SMF nº 3.443/2026)",
     "alcance": "geral",
@@ -145,6 +187,10 @@
    {
     "data": "2027-03-01",
     "evento": "CNPJ técnico de médicos autônomos PF: início provável com o adiamento, segundo o Contadores.cnt.br (sem ato da Receita; depende do STF)."
+   },
+   {
+    "data": "2027-04-05",
+    "evento": "Início da autenticação via gov.br no Simples Nacional, segundo o Contábeis sobre a Resolução CGSN nº 199 (data não confirmada no texto oficial)."
    },
    {
     "data": "2027-06-30",
