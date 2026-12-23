@@ -1,5 +1,166 @@
 [
  {
+  "data": "2026-12-23",
+  "edicao": 50,
+  "resumo": "Para clientes médicos: sem fato específico da saúde hoje; o adiamento da CBS e do IBS para 01/03/2027 segue valendo, e o STF só deve rediscutir em fevereiro, segundo a imprensa. No geral: o Rio passou a incluir IBS e CBS na base do ISS, o relator do Simples contesta o custo de R$ 100 bi, o TCU definiu critérios de reequilíbrio de contratos e saíram as tabelas do Imposto Seletivo.",
+  "itens": [
+   {
+    "titulo": "Prefeitura do Rio inclui IBS e CBS na base de cálculo do ISS a partir de 2027 (Resolução SMF nº 3.443/2026)",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "A Prefeitura do Rio de Janeiro publicou em 22/12 a Resolução SMF nº 3.443/2026, que manda incluir na base do ISS as parcelas estadual e municipal do IBS e a CBS durante a transição. A prefeitura diz que não há regra legal que exclua os novos tributos dessa base. Advogados ouvidos pela imprensa apontam que a medida pode ser contestada na Justiça, e a Fecomércio-RJ avalia que outros municípios podem seguir o mesmo caminho.",
+    "impacto": "Prestadores de serviço no Rio, inclusive clínicas, consultórios e laboratórios que pagam ISS, podem ter ISS calculado sobre um valor maior em 2027. Em outros municípios, a regra ainda não foi alterada.",
+    "acao": "Identificar quais clientes médicos estão no Rio e simular o ISS com a nova base. Acompanhar se outros municípios adotam o mesmo entendimento e avaliar medida de contestação com o jurídico.",
+    "prazo": "2027-01-01",
+    "fontes": [
+     {
+      "nome": "Fecomércio-RJ: Rio de Janeiro inclui IBS e CBS na base de cálculo do ISS",
+      "url": "https://fecomercio-rj.portaldocomercio.org.br/economia/rio-de-janeiro-inclui-ibs-e-cbs-na-base-de-calculo-do-iss/"
+     },
+     {
+      "nome": "Martinelli Advogados: Município do Rio determina a inclusão do IBS e da CBS na base do ISS em 2027",
+      "url": "https://www.martinelli.adv.br/reforma-tributaria-municipio-do-rio-de-janeiro-determina-a-inclusao-do-ibs-e-da-cbs-na-base-de-calculo-do-iss-em-2027/"
+     }
+    ]
+   },
+   {
+    "titulo": "Relator do novo Simples contesta a Fazenda: impacto do teto de R$ 7 milhões seria de R$ 20 a 30 bilhões, e não R$ 100 bilhões",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "Segundo o SBT News, o deputado Jorge Goetten, relator do PLP 108/2021, diz que o impacto fiscal de elevar o teto do Simples ficaria abaixo de R$ 30 bilhões (em outro trecho, pouco mais de R$ 20 bilhões), e que o texto traz medidas de compensação. A Fazenda fala em até R$ 100 bilhões por ano. Ainda sem ato oficial: o projeto saiu da pauta da Câmara e fica para 2027, e Goetten não foi reeleito, então a relatoria será trocada.",
+    "impacto": "O teto do Simples continua em R$ 4,8 milhões por enquanto. A proposta do relator subiria o limite por etapas (R$ 5,4 milhões em 07/2027, R$ 6 milhões em 2028 e R$ 7 milhões em 2029), segundo a imprensa; nada disso vale hoje.",
+    "acao": "Não alterar planejamento de clientes médicos no Simples com base no projeto. Seguir usando o teto atual e acompanhar a definição do novo relator em 2027.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "SBT News: Relator do novo Simples Nacional contesta impacto fiscal de R$ 100 bilhões",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/relator-do-novo-simples-nacional-contesta-impacto-fiscal-de-r-100-bilhoes"
+     },
+     {
+      "nome": "Agência Brasil: Durigan estima impacto de R$ 100 bi de aumento do teto do Simples",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples"
+     }
+    ]
+   },
+   {
+    "titulo": "Informe Técnico 2026.004 traz as tabelas do Imposto Seletivo para NF-e e NFC-e; homologação em 21/01/2027 e produção em 02/02/2027",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "O Portal da NF-e publicou o Informe Técnico 2026.004 (v1.00) com as tabelas de classificação do Imposto Seletivo (cClassTribIS), os códigos de situação tributária (CST-IS) e a tabela NCMIS dos produtos sujeitos ao tributo, segundo a Fenacon. Homologação a partir de 21/01/2027 e produção a partir de 02/02/2027.",
+    "impacto": "Atinge sobretudo quem emite nota de produtos sujeitos ao Imposto Seletivo. Clínicas e consultórios, em regra, não emitem esses itens, mas o sistema de emissão precisa estar atualizado.",
+    "acao": "Confirmar com o fornecedor do sistema de notas dos clientes que a atualização das tabelas do Imposto Seletivo está prevista, em especial para quem vende produtos.",
+    "prazo": "2027-02-02",
+    "fontes": [
+     {
+      "nome": "Fenacon: Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
+      "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/"
+     }
+    ]
+   },
+   {
+    "titulo": "TCU aprova o Acórdão 3.290/2026 com critérios para reequilibrar contratos de serviços terceirizados na troca de PIS/Cofins por CBS",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "Segundo o Conjur, o TCU fixou parâmetros provisórios para orçamentos e reequilíbrio de contratos de serviços terceirizados dos órgãos federais: vale a carga tributária efetiva do contrato, já descontados os créditos de IBS e CBS das compras. Não cabe reequilíbrio quando a variação vem de escolha da empresa (como mudar de regime). O pedido deve ser decidido em até 90 dias, prorrogáveis uma vez. Concessões, PPPs e obras ficaram de fora.",
+    "impacto": "Vale para quem presta serviço ao governo federal e deve servir de referência para outros órgãos. Clínicas e laboratórios que atendem órgãos públicos podem usar o critério para pedir revisão de preço.",
+    "acao": "Levantar clientes médicos com contratos públicos e calcular a carga efetiva antes e depois da CBS para embasar eventual pedido de reequilíbrio.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Conjur: Orientações do TCU diante da substituição do PIS/Cofins pela CBS",
+      "url": "https://conjur.com.br/2026-dez-22/orientacoes-do-tcu-diante-da-substituicao-do-pis-cofins-pela-cbs/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes (a imprensa contábil aponta 01/03/2027 para o CNPJ técnico com o adiamento, sem ato da Receita). Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-15",
+    "evento": "Prazo da DeRE do período de dezembro/2026 (CGIBS)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-01-21",
+    "evento": "Início da homologação das tabelas do Imposto Seletivo na NF-e e NFC-e (Informe Técnico 2026.004, segundo a Fenacon)."
+   },
+   {
+    "data": "2027-02-01",
+    "evento": "API do novo PGDAS-D disponível, para o período de janeiro/2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, segundo a Agência Brasil (a MP 1.399 cita 1º/02; Lei 15.588/2026 sancionada em 16/12)."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-02-28",
+    "evento": "PIS, Cofins, IPI e IOF-Seguros seguem em vigor até esta data, pelo acordo homologado por Toffoli em 21/12 (Agência Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Início da cobrança plena de CBS, IBS e Imposto Seletivo, pelo acordo homologado por Toffoli em 21/12; Dino pediu destaque e o plenário físico do STF ainda vai julgar, sem data (Agência Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "CNPJ técnico de médicos autônomos PF: início provável com o adiamento, segundo o Contadores.cnt.br (sem ato da Receita; depende do STF)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para apurar o crédito presumido de CBS sobre o estoque, também para optantes do Simples no regime regular (ADI RFB nº 10/2026, segundo o Conjur)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-22",
   "edicao": 49,
   "resumo": "Para os clientes médicos: o CNPJ técnico dos médicos autônomos tende a ir para 1º/03/2027 com o adiamento, segundo a imprensa contábil, sem ato da Receita ainda; a Abimo reclama de distorção na importação por entidades imunes (posição de entidade). No geral: Dino levou ao plenário físico do STF o acordo que adia a CBS e o IBS para 1º/03/2027, que segue valendo por ora; a Receita e o CGIBS publicaram cinco atos e a Fazenda deve recorrer da liminar da noventena.",
@@ -198,6 +359,10 @@
    {
     "data": "2027-01-20",
     "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-01-21",
+    "evento": "Início da homologação das tabelas do Imposto Seletivo na NF-e e NFC-e (Informe Técnico 2026.004, segundo a Fenacon)."
    },
    {
     "data": "2027-02-01",
