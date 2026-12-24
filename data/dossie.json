@@ -164,7 +164,8 @@
    "Ato Conjunto RFB/CGIBS nº 7, assinado em 11/11/2026 e publicado em 13/11/2026 (segundo o Atlas Público e o Correio Braziliense): altera o Ato Conjunto nº 4 e muda as datas de treze documentos fiscais. Para 01/03/2027: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01. Para 01/01/2027: NFGas (modelo 76), NFAg (modelo 75), locações e arrendamentos, receitas condominiais e demais serviços — a data de 01/12/2026 das locações deixa de valer. A NFS-e dos serviços de saúde (item 4 da lista do ISS) não está entre os documentos adiados.",
    "26/11: o Release 2 da NT 009 (itens 2.9 a 2.14: vAjusteBCIBSCBSComExt, verCalcIBSCBS e novas validações de endereço) foi liberado na produção restrita; Releases 1 e 2 vão à produção em 07/12/2026, segundo o cronograma de 25/11 (Portal da NFS-e, Contábeis).",
    "Receita (07/12/2026): novo modelo da NFS-e Nacional com campos de IBS/CBS, Simples, locações e condomínios; até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas é desconformidade.",
-   "Ato Conjunto RFB/CGIBS nº 12 (14/12/2026) consolida as regras de 18 documentos fiscais eletrônicos; segundo o Mattos Filho, o emissor público nacional é obrigatório em alguns casos (MEI e Simples) e os prazos de cancelamento só valem de 2028."
+   "Ato Conjunto RFB/CGIBS nº 12 (14/12/2026) consolida as regras de 18 documentos fiscais eletrônicos; segundo o Mattos Filho, o emissor público nacional é obrigatório em alguns casos (MEI e Simples) e os prazos de cancelamento só valem de 2028.",
+   "24/12/2026: segundo a CNM, o Emissor Nacional passou a aceitar, desde 23/12, as operações 99.02 (bens imateriais), 99.03 (locação de imóveis), 99.04 (locação de bens móveis) e 99.05 (condomínio), em produção e em teste; a obrigatoriedade começa em 1º/03/2027."
   ],
   "impacto": "Uma nota com NBS ou classificação tributária errada perde a redução de 60% da saúde e pode gerar divergência com o tomador (operadora, hospital), que poderá contestar a nota pelo evento de manifestação. Clínicas do Simples que ainda emitem pelo sistema da prefeitura precisam migrar até 01/11/2026.",
   "acao": "Conferir se o emissor de cada cliente já está no leiaute RTC (NT 009 v1.01). Montar a tabela item LC 116 → NBS → cClassTrib por tipo de serviço (consulta, exame, cirurgia, imagem, laboratório). Refazer o calendário por cliente com o Ato Conjunto nº 7: clínicas do Simples que emitem NF-e de mercadoria vão para 01/03/2027 e as receitas de sublocação de salas, para 01/01/2027.",
@@ -213,9 +214,13 @@
    {
     "nome": "Receita Federal",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+   },
+   {
+    "nome": "CNM: Emissor Nacional da NFS-e passa a contemplar operações da Reforma Tributária",
+    "url": "https://cnm.org.br/comunicacao/noticias/emissor-nacional-da-nfs-e-passa-a-contemplar-operacoes-da-reforma-tributaria-em-ambiente-de-teste"
    }
   ],
-  "atualizadoEm": "2026-12-15"
+  "atualizadoEm": "2026-12-24"
  },
  {
   "id": "reducao-60-servicos-saude",
@@ -228,7 +233,8 @@
    "Valores glosados pela auditoria médica dos planos de saúde e não pagos não entram na base de cálculo do IBS/CBS (LC 214, art. 130, parágrafo único).",
    "Médicos não estão na lista de profissões intelectuais com redução de 30% (LC 214, art. 127). Para eles vale a redução de 60%, desde que o serviço esteja no Anexo III.",
    "Serviços que não estão no Anexo III, como estética sem finalidade de saúde, cursos ou locação de sala, seguem a alíquota cheia ou a regra própria. Isto é leitura do texto da lei; cada caso deve ser analisado.",
-   "A alíquota cheia de referência de 2027 ainda não foi fixada (ver tópico sobre a alíquota de referência)."
+   "A alíquota cheia de referência de 2027 ainda não foi fixada (ver tópico sobre a alíquota de referência).",
+   "24/12/2026: segundo o Migalhas, Toffoli aplicou o rito abreviado na ADI 8060 (Conselho Nacional dos Profissionais de Beleza), que pede a redução de 60% para estética, acupuntura, massoterapia, podologia, quiropraxia e naturologia; há pedido subsidiário de prazo para o Congresso atualizar a lista. Sem decisão de mérito."
   ],
   "impacto": "Para clínicas, hospitais e laboratórios no regime regular, a carga de IBS/CBS sobre a receita médica fica em 40% da alíquota padrão, menos os créditos das compras. A glosa não paga deixa de ser tributada, por isso o controle de glosas passa a ter efeito fiscal.",
   "acao": "Classificar cada serviço do cliente na NBS correta e separar as receitas fora do Anexo III. Criar um controle mensal de glosas (glosado, recursado, recuperado) que se concilie com a apuração. Simular a carga em 2027 assim que o Senado fixar a alíquota de referência.",
@@ -241,9 +247,13 @@
    {
     "nome": "Decreto nº 12.955/2026 – art. 205 (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
+   },
+   {
+    "nome": "Migalhas: Toffoli aplica rito abreviado em ADIn sobre serviços de estética",
+    "url": "https://www.migalhas.com.br/quentes/470442/toffoli-aplica-rito-abreviado-em-adin-sobre-servicos-de-estetica"
    }
   ],
-  "atualizadoEm": "2026-10-18"
+  "atualizadoEm": "2026-12-24"
  },
  {
   "id": "dispositivos-medicos-medicamentos",

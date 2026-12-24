@@ -2,8 +2,25 @@
  {
   "data": "2026-12-24",
   "edicao": 51,
-  "resumo": "Para os clientes médicos: sem fato específico da saúde hoje; o PLP 45 das filantrópicas segue na Câmara e o CNPJ técnico dos médicos autônomos tende a março, sem ato da Receita. No geral: Receita e CGIBS detalham a transição (cobrança em 1º/03/2027, IBS e CBS de teste nas notas em janeiro), a OAB pede adiar para 2028 e o PRD aciona o STF sobre a fiscalização do IBS.",
+  "resumo": "Para os clientes médicos: o STF (Toffoli) aplicou o rito abreviado na ação que quer estender a redução de 60% a estética e terapias complementares, sem decisão; o PLP 45 das filantrópicas segue na Câmara. No geral: Receita reabre o Beta da CBS em 04/01/2027 com notas reais, abre canal de manifestações do programa de conformidade e o Emissor Nacional da NFS-e já aceita as novas operações; a cobrança segue em 1º/03/2027, e a OAB e o PRD pedem mais ao STF.",
   "itens": [
+   {
+    "titulo": "Toffoli aplica rito abreviado na ação que pede a redução de 60% da saúde para estética e terapias complementares (ADI 8060), segundo o Migalhas",
+    "alcance": "saúde",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-24",
+    "oQueMudou": "Segundo o Migalhas, o ministro Toffoli determinou o rito do art. 12 da Lei 9.868/99 na ADI 8060, do Conselho Nacional dos Profissionais de Beleza contra a LC 214/2025. A entidade quer que estética, acupuntura, massoterapia, podologia, quiropraxia e naturologia também tenham a redução de 60% e pede, subsidiariamente, prazo para o Congresso atualizar a lista. Toffoli pediu informações ao presidente da República e ao Congresso e abriu vista de cinco dias à AGU e à PGR. Ainda sem decisão de mérito e sem ato oficial; o plenário do STF vai julgar.",
+    "impacto": "A lista do Anexo III segue como está: a redução de 60% vale pelo serviço de saúde prestado, e não pela profissão. Uma eventual ampliação da lista é remota e só viria por decisão do STF ou nova lei.",
+    "acao": "Nada a mudar na classificação dos serviços dos clientes por ora; acompanhar o julgamento.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Migalhas: Toffoli aplica rito abreviado em ADIn sobre serviços de estética",
+      "url": "https://www.migalhas.com.br/quentes/470442/toffoli-aplica-rito-abreviado-em-adin-sobre-servicos-de-estetica"
+     }
+    ]
+   },
    {
     "titulo": "Receita e Comitê Gestor do IBS publicam comunicado conjunto (23/12) com a transição após o adiamento: cobrança em 1º/03/2027, mas notas já trazem IBS e CBS de teste em janeiro",
     "alcance": "geral",
@@ -62,6 +79,65 @@
       "url": "https://www.gazetadopovo.com.br/economia/prd-pede-ao-stf-que-estados-e-municipios-tenham-liberdade-para-definir-quem-fiscaliza-o-ibs/"
      }
     ]
+   },
+   {
+    "titulo": "Receita reabre o ambiente Beta da CBS em 04/01/2027, com documentos fiscais reais; fechamento previsto em meados de fevereiro, segundo o Contábeis",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-23",
+    "oQueMudou": "Segundo o Contábeis, que cita o comunicado conjunto Receita/CGIBS de 23/12, o Beta da CBS volta em 04/01/2027 e processa documentos fiscais reais, para a empresa conferir a apuração com as notas que emitiu. A Receita prevê fechá-lo de novo em meados de fevereiro para preparar a operação definitiva de 1º/03/2027. O Piloto, com documentos simulados, segue disponível, com breve pausa na virada do ano. O primeiro período do módulo de apuração será março/2027, com uso pelos contribuintes a partir de 16/04. Testes não geram efeito fiscal. Datas conforme a imprensa; confira no texto do comunicado.",
+    "impacto": "Em janeiro e fevereiro as empresas podem comparar o resultado do Beta com as notas reais antes da cobrança. Vale para clínicas e médicos PJ no regime regular, que emitem NFS-e com IBS/CBS.",
+    "acao": "Programar a conferência das notas dos clientes no Beta a partir de 04/01 e guardar as divergências para corrigir antes de 1º/03/2027. Ler o comunicado conjunto no site da Receita.",
+    "prazo": "2027-01-04",
+    "fontes": [
+     {
+      "nome": "Contábeis: Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027",
+      "url": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/"
+     },
+     {
+      "nome": "Receita Federal: comunicado conjunto RFB e CGIBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+     }
+    ]
+   },
+   {
+    "titulo": "Receita abre canal para manifestações técnicas sobre a aplicação da CBS no Programa de Conformidade (PNCT 2027)",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-24",
+    "oQueMudou": "Segundo a Receita (notícia de 24/12) e a imprensa, passa a existir um canal para receber manifestações técnicas sobre dúvidas na interpretação da CBS, previstas no Ato Conjunto RFB/CGIBS nº 9/2026. Podem enviar entidades representativas de categorias econômicas e o Conselho Federal de Contabilidade; os documentos vão à Receita ou ao CGIBS. A manifestação descreve a operação, as normas em dúvida, a interpretação adotada e a justificativa. Receita e CGIBS analisam em conjunto e podem orientar, editar normas ou levar o tema ao Comitê de Harmonização. O programa vale até 31/12/2027.",
+    "impacto": "Quem adota interpretação de boa-fé em dúvida real pode ficar protegido de penalidades acessórias no programa. Contribuinte individual não envia direto: o caminho é por entidade ou pelo CFC.",
+    "acao": "Registrar as dúvidas de interpretação que surgirem nos clientes médicos (por exemplo, classificação na NBS e redução de 60%) e levá-las ao sindicato, à entidade ou ao CFC. Ler a notícia completa no site da Receita.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Receita Federal: abre canal para manifestações técnicas de conformidade no PNCT 2027",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027"
+     },
+     {
+      "nome": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/24/1052428-receita-abre-canal-para-manifestacoes-sobre-aplicacao-da-cbs-no-pnct-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Emissor Nacional da NFS-e já aceita as novas operações da reforma (códigos 99.02 a 99.05) em produção e em teste; emissão obrigatória só em 1º/03/2027",
+    "alcance": "geral",
+    "tema": "nfse",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-24",
+    "oQueMudou": "Segundo a CNM, desde 23/12 o Emissor Nacional aceita as operações de bens imateriais (99.02), locação de imóveis (99.03), locação de bens móveis (99.04) e condomínio (99.05), em produção e em ambiente de teste. A emissão ainda não é obrigatória: ato conjunto RFB/CGIBS levou o início para 1º/03/2027. Essas operações devem ficar separadas dos serviços do ISS.",
+    "impacto": "Clínicas que sublocam salas ou consultórios podem começar a emitir a nota de locação no Emissor Nacional, sem obrigação até março.",
+    "acao": "Mapear os clientes com receita de sublocação de salas e testar a nota de locação (99.03) antes de 1º/03/2027.",
+    "prazo": "2027-03-01",
+    "fontes": [
+     {
+      "nome": "CNM: Emissor Nacional da NFS-e passa a contemplar operações da Reforma Tributária",
+      "url": "https://cnm.org.br/comunicacao/noticias/emissor-nacional-da-nfs-e-passa-a-contemplar-operacoes-da-reforma-tributaria-em-ambiente-de-teste"
+     }
+    ]
    }
   ],
   "agenda": [
@@ -80,6 +156,10 @@
    {
     "data": "2027-01-01",
     "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-04",
+    "evento": "Receita reabre o ambiente Beta da CBS com documentos fiscais reais; fechamento previsto em meados de fevereiro (Contábeis, sobre o comunicado conjunto de 23/12)."
    },
    {
     "data": "2027-01-15",
