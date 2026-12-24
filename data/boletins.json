@@ -1,5 +1,157 @@
 [
  {
+  "data": "2026-12-24",
+  "edicao": 51,
+  "resumo": "Para os clientes médicos: sem fato específico da saúde hoje; o PLP 45 das filantrópicas segue na Câmara e o CNPJ técnico dos médicos autônomos tende a março, sem ato da Receita. No geral: Receita e CGIBS detalham a transição (cobrança em 1º/03/2027, IBS e CBS de teste nas notas em janeiro), a OAB pede adiar para 2028 e o PRD aciona o STF sobre a fiscalização do IBS.",
+  "itens": [
+   {
+    "titulo": "Receita e Comitê Gestor do IBS publicam comunicado conjunto (23/12) com a transição após o adiamento: cobrança em 1º/03/2027, mas notas já trazem IBS e CBS de teste em janeiro",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-23",
+    "oQueMudou": "No comunicado conjunto de 23/12, Receita Federal e CGIBS detalham a transição do acordo homologado no STF: a incidência e a cobrança de CBS, do novo IBS e do Imposto Seletivo começam em 1º/03/2027. Segundo o Times Brasil, desde 1º/01/2027 as notas devem informar IBS e CBS apenas como teste (CBS a 10,4% e IBS a 0,1%, com os redutores). O Programa de Conformidade (Ato Conjunto nº 5/2026) vai até 28/02/2027, e empresas do Simples que não optaram pelo regime regular têm até 28/02/2027 para destacar os novos tributos. Como o split payment ainda não está disponível nos bancos, os órgãos recomendam que a empresa pague o tributo por conta própria até lá. Valores e prazos conforme a imprensa; confira o texto no site do CGIBS.",
+    "impacto": "Janeiro e fevereiro de 2027 seguem como período de teste, sem cobrança, mas o sistema de notas precisa estar pronto desde 1º/01. Para clínicas, consultórios e médicos PJ, vale o ajuste dos emissores de NFS-e e NF-e já para janeiro.",
+    "acao": "Confirmar com cada cliente que o emissor de notas informa IBS e CBS de teste a partir de 1º/01/2027; avisar os do Simples que o destaque obrigatório vai até 28/02/2027 e orientar o pagamento direto da CBS enquanto o split payment não estiver nos bancos. Ler o comunicado completo no CGIBS.",
+    "prazo": "2027-03-01",
+    "fontes": [
+     {
+      "nome": "CGIBS: comunicado conjunto sobre o adiamento",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+     },
+     {
+      "nome": "Times Brasil (CNBC)",
+      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-receita-detalha-regras-para-empresas-apos-adiamento-da-cobranca-de-novos-impostos/"
+     }
+    ]
+   },
+   {
+    "titulo": "OAB pede ao STF adiar as etapas de 2027 da reforma para 1º/01/2028, mesmo após o acordo que levou a cobrança a março, segundo a Gazeta do Povo",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-23",
+    "oQueMudou": "Segundo a Gazeta do Povo e o Migalhas, o Conselho Federal e as seccionais da OAB defendem em manifesto passar a troca de PIS/Cofins pela CBS e o Imposto Seletivo para 2028, com pedido subsidiário de prazo mínimo de 90 dias. A imprensa não é clara sobre a situação da ação protocolada; ainda sem decisão do STF.",
+    "impacto": "Mais um pedido de adiamento que mantém a incerteza sobre o calendário, embora o adiamento para 1º/03/2027 siga valendo por ora (o plenário do STF só deve voltar ao tema em fevereiro).",
+    "acao": "Seguir orientando os clientes pelo calendário de 1º/03/2027, sem parar a preparação, e acompanhar o plenário do STF.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Gazeta do Povo: OAB pede adiamento para 2028 após acordo homologado por Toffoli",
+      "url": "https://www.gazetadopovo.com.br/economia/oab-pede-adiamento-da-reforma-tributaria-para-2028-apos-acordo-homologado-por-toffoli/"
+     },
+     {
+      "nome": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/467893/oab-pede-adiamento-da-reforma-tributaria-para-2028"
+     }
+    ]
+   },
+   {
+    "titulo": "PRD aciona o STF contra a definição de autoridade fiscal do IBS: agentes de estados e municípios poderiam ficar de fora da fiscalização, segundo a Gazeta do Povo",
+    "alcance": "geral",
+    "tema": "obrigacoes",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-23",
+    "oQueMudou": "Segundo a Gazeta do Povo, o PRD questiona no STF a definição restrita de autoridade fiscal da lei complementar do IBS; o partido alega risco de anulação de autos e cobranças. Sem decisão do STF e sem mudança nas regras de fiscalização por ora.",
+    "impacto": "Sem efeito prático imediato para as empresas; o tema pode afetar a validade de futuras autuações do IBS.",
+    "acao": "Apenas acompanhar.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Gazeta do Povo: PRD pede ao STF liberdade para estados e municípios definirem quem fiscaliza o IBS",
+      "url": "https://www.gazetadopovo.com.br/economia/prd-pede-ao-stf-que-estados-e-municipios-tenham-liberdade-para-definir-quem-fiscaliza-o-ibs/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-24",
+    "evento": "Release 4 da NT 009 da NFS-e Nacional em produção, segundo o cronograma divulgado pelo Comitê Gestor da NFS-e (noticiado por Carmelitas)."
+   },
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes (a imprensa contábil aponta 01/03/2027 para o CNPJ técnico com o adiamento, sem ato da Receita). Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-15",
+    "evento": "Prazo da DeRE do período de dezembro/2026 (CGIBS)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-01-21",
+    "evento": "Início da homologação das tabelas do Imposto Seletivo na NF-e e NFC-e (Informe Técnico 2026.004, segundo a Fenacon)."
+   },
+   {
+    "data": "2027-02-01",
+    "evento": "API do novo PGDAS-D disponível, para o período de janeiro/2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, segundo a Agência Brasil (a MP 1.399 cita 1º/02; Lei 15.588/2026 sancionada em 16/12)."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-02-28",
+    "evento": "PIS, Cofins, IPI e IOF-Seguros seguem em vigor até esta data, pelo acordo homologado por Toffoli em 21/12 (Agência Brasil)."
+   },
+   {
+    "data": "2027-02-28",
+    "evento": "Fim do Programa de Conformidade (Ato Conjunto nº 5/2026) e do prazo para empresas do Simples que não optaram pelo regime regular destacarem IBS e CBS nas notas, segundo o comunicado conjunto Receita/CGIBS de 23/12 (noticiado pelo Times Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Início da cobrança plena de CBS, IBS e Imposto Seletivo, pelo acordo homologado por Toffoli em 21/12; Dino pediu destaque e o plenário físico do STF ainda vai julgar, sem data (Agência Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "CNPJ técnico de médicos autônomos PF: início provável com o adiamento, segundo o Contadores.cnt.br (sem ato da Receita; depende do STF)."
+   },
+   {
+    "data": "2027-04-05",
+    "evento": "Início da autenticação via gov.br no Simples Nacional, segundo o Contábeis sobre a Resolução CGSN nº 199 (data não confirmada no texto oficial)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para apurar o crédito presumido de CBS sobre o estoque, também para optantes do Simples no regime regular (ADI RFB nº 10/2026, segundo o Conjur)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-23",
   "edicao": 50,
   "resumo": "Para clientes médicos: sem fato específico da saúde hoje; o adiamento da CBS e do IBS para 01/03/2027 segue valendo, e o STF só deve rediscutir em fevereiro, segundo a imprensa. No geral: o Rio passou a incluir IBS e CBS na base do ISS, o relator do Simples contesta o custo de R$ 100 bi, o TCU definiu critérios de reequilíbrio de contratos e saíram as tabelas do Imposto Seletivo. Edição extra das 17h: saiu a Resolução CGSN nº 199 (ajuste da apuração de IBS e CBS no Simples) e a Justiça de Goiás e do Mato Grosso manteve IBS e CBS na base do ICMS em liminares.",
