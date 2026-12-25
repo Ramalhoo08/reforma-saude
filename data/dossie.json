@@ -415,7 +415,8 @@
    "Segundo reportagens (Facesp, Metrópoles), em 17/12/2026 Motta adiou para 2027 a votação do teto do Simples (PLP 108/2021); o relator não foi reeleito. Sem ato oficial.",
    "Segundo o InvestNews (apuração jornalística), cerca de 37% dos optantes pelo regime regular (368.799 pedidos até 15/12) cancelaram a opção; o prazo terminou em 20/12.",
    "22/12: o relator do PLP 108/2021, Jorge Goetten, diz que o impacto do novo teto seria de R$ 20 a 30 bilhões, contra até R$ 100 bilhões da Fazenda (SBT News); texto fica para 2027, sem ato oficial.",
-   "Resolução CGSN nº 199 (DOU 22/12/2026, vigência 01/01/2027): ajuste da apuração assistida de IBS e CBS quando os documentos fiscais estiverem errados ou ausentes (art. 144-I da Resolução CGSN 140), segundo o Contábeis."
+   "Resolução CGSN nº 199 (DOU 22/12/2026, vigência 01/01/2027): ajuste da apuração assistida de IBS e CBS quando os documentos fiscais estiverem errados ou ausentes (art. 144-I da Resolução CGSN 140), segundo o Contábeis.",
+   "MEI: com salário mínimo de R$ 1.743, o INSS do DAS-MEI vai a R$ 87,15 em 2027; R$ 1 fixo de CBS/IBS some-se a isso, mas, segundo o Seu Dinheiro, só aparece na guia a partir do vencimento de abril/2027 (estimativa da imprensa, sem ato oficial)."
   ],
   "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
   "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
@@ -516,9 +517,17 @@
    {
     "nome": "Contábeis - Resolução CGSN nº 199",
     "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs"
+   },
+   {
+    "nome": "Seu Dinheiro",
+    "url": "https://www.seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov/"
+   },
+   {
+    "nome": "Agência Sebrae",
+    "url": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/"
    }
   ],
-  "atualizadoEm": "2026-12-23"
+  "atualizadoEm": "2026-12-25"
  },
  {
   "id": "creditos-split-payment",

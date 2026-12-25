@@ -1,5 +1,119 @@
 [
  {
+  "data": "2026-12-25",
+  "edicao": 52,
+  "resumo": "Dia de Natal, sem novidade nova para os clientes médicos: segue o acordo do STF que leva a cobrança de CBS e IBS a 1º/03/2027 (Dino levou o julgamento ao plenário presencial, sem data). No geral, a imprensa projeta o DAS-MEI pelo menos R$ 7,10 mais caro em 2027, ainda sem ato oficial.",
+  "itens": [
+   {
+    "titulo": "DAS-MEI sobe pelo menos R$ 7,10 em 2027: INSS vai a R$ 87,15 e CBS/IBS somam R$ 1 fixo, mas os tributos só aparecem na guia a partir de abril, segundo o Seu Dinheiro",
+    "alcance": "geral",
+    "tema": "simples",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-24",
+    "oQueMudou": "Com o salário mínimo de R$ 1.743, a parcela previdenciária do MEI passa de R$ 81,05 para R$ 87,15 (+R$ 6,10), segundo a Agência Sebrae. Somados R$ 1 fixo de CBS e IBS previsto para o MEI, o DAS iria a R$ 89,15 (comércio/indústria), R$ 93,15 (serviços) ou R$ 94,15 (misto), segundo o Seu Dinheiro. Com o adiamento da cobrança para 1º/03/2027, o Seu Dinheiro diz que o valor definitivo com CBS/IBS só aparece na guia com vencimento em abril de 2027. A estimativa é da imprensa, ainda sem ato oficial com os valores finais.",
+    "impacto": "Para o MEI e para quem presta serviço a ele, o custo mensal sobe pouco. O reajuste do INSS vale para o DAS de janeiro/2027 (vencimento em fevereiro); a guia de dezembro/2026, que vence em 20/01, segue com o salário mínimo antigo. Para clientes médicos, o efeito é indireto (fornecedores MEI); médicos PF e PJ não são MEI.",
+    "acao": "Avisar os clientes MEI do novo valor do DAS, conferir a guia de janeiro/2027 no PGMEI e acompanhar a regulamentação do CGSN sobre a cobrança de CBS e IBS na guia.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Seu Dinheiro",
+      "url": "https://www.seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov/"
+     },
+     {
+      "nome": "Agência Sebrae",
+      "url": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/"
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "data": "2026-12-31",
+    "evento": "Prazo do PNCT para corrigir as inconsistências comunicadas nos documentos fiscais de 2026."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "CBS cobrada de verdade, PIS e Cofins extintos, IBS a 0,1%. Simples passa a informar IBS/CBS, fim do regime de caixa no Simples e CNPJ e notas para médicos PF contribuintes (a imprensa contábil aponta 01/03/2027 para o CNPJ técnico com o adiamento, sem ato da Receita). Pelo Ato Conjunto nº 7, entram nesta data a NFS-e de locações, arrendamentos e receitas condominiais (antes 01/12/2026), a NFGas e a NFAg."
+   },
+   {
+    "data": "2027-01-01",
+    "evento": "Receita e PGFN passam a aplicar o perdão automático das dívidas previdenciárias do MEI (DAS-MEI vencido até 13/10/2026); para manter o perdão, o MEI precisa pagar o DAS em dia de janeiro a junho de 2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-01-04",
+    "evento": "Receita reabre o ambiente Beta da CBS com documentos fiscais reais; fechamento previsto em meados de fevereiro (Contábeis, sobre o comunicado conjunto de 23/12)."
+   },
+   {
+    "data": "2027-01-15",
+    "evento": "Prazo da DeRE do período de dezembro/2026 (CGIBS)."
+   },
+   {
+    "data": "2027-01-20",
+    "evento": "Prazo da Receita para regularização voluntária na Operação Fármacos II (créditos presumidos de PIS/Cofins do setor farmacêutico)."
+   },
+   {
+    "data": "2027-01-21",
+    "evento": "Início da homologação das tabelas do Imposto Seletivo na NF-e e NFC-e (Informe Técnico 2026.004, segundo a Fenacon)."
+   },
+   {
+    "data": "2027-02-01",
+    "evento": "API do novo PGDAS-D disponível, para o período de janeiro/2027 (Receita Federal)."
+   },
+   {
+    "data": "2027-02-02",
+    "evento": "Início da cobrança do Imposto Seletivo, segundo a Agência Brasil (a MP 1.399 cita 1º/02; Lei 15.588/2026 sancionada em 16/12)."
+   },
+   {
+    "data": "2027-02-15",
+    "evento": "Início dos eventos da alínea “c” da DeRE (primeiro período: janeiro/2027), segundo o Ato Conjunto nº 7 noticiado por Fazenda do RS e Contábeis."
+   },
+   {
+    "data": "2027-02-28",
+    "evento": "PIS, Cofins, IPI e IOF-Seguros seguem em vigor até esta data, pelo acordo homologado por Toffoli em 21/12 (Agência Brasil)."
+   },
+   {
+    "data": "2027-02-28",
+    "evento": "Fim do Programa de Conformidade (Ato Conjunto nº 5/2026) e do prazo para empresas do Simples que não optaram pelo regime regular destacarem IBS e CBS nas notas, segundo o comunicado conjunto Receita/CGIBS de 23/12 (noticiado pelo Times Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Pelo Ato Conjunto RFB/CGIBS nº 7: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 da lista do ISS."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Abre a janela (até 31/03/2027) de opção pelo regime regular de IBS/CBS para o 2º semestre de 2027."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Segundo o Contábeis, início do acréscimo de 20% na presunção da CSLL do Lucro Presumido sobre a receita acima de R$ 5 milhões (IRPJ: 01/01/2027), pela LC 239/2026."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "Início da cobrança plena de CBS, IBS e Imposto Seletivo, pelo acordo homologado por Toffoli em 21/12; Dino pediu destaque e o plenário físico do STF ainda vai julgar, sem data (Agência Brasil)."
+   },
+   {
+    "data": "2027-03-01",
+    "evento": "CNPJ técnico de médicos autônomos PF: início provável com o adiamento, segundo o Contadores.cnt.br (sem ato da Receita; depende do STF)."
+   },
+   {
+    "data": "2027-04-05",
+    "evento": "Início da autenticação via gov.br no Simples Nacional, segundo o Contábeis sobre a Resolução CGSN nº 199 (data não confirmada no texto oficial)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para escriturar no F150 da EFD-Contribuições o crédito presumido de CBS sobre o estoque de abertura (Mix Vale e Contábeis, com base na Nota Técnica da EFD)."
+   },
+   {
+    "data": "2027-06-30",
+    "evento": "Prazo para apurar o crédito presumido de CBS sobre o estoque, também para optantes do Simples no regime regular (ADI RFB nº 10/2026, segundo o Conjur)."
+   },
+   {
+    "data": "2027-12-31",
+    "evento": "Fim da vigência das regras do Programa Nacional de Conformidade Tributária para 2027 (Ato Conjunto RFB/CGIBS nº 9)."
+   }
+  ]
+ },
+ {
   "data": "2026-12-24",
   "edicao": 51,
   "resumo": "Para os clientes médicos: o STF (Toffoli) aplicou o rito abreviado na ação que quer estender a redução de 60% a estética e terapias complementares, sem decisão; o PLP 45 das filantrópicas segue na Câmara. No geral: Receita reabre o Beta da CBS em 04/01/2027 com notas reais, abre canal de manifestações do programa de conformidade e o Emissor Nacional da NFS-e já aceita as novas operações; a cobrança segue em 1º/03/2027, e a OAB e o PRD pedem mais ao STF.",
