@@ -1,0 +1,25 @@
+{
+ "gerado_em": "2026-12-26 12:40",
+ "fontes": {
+  "google:reforma:1d": "ok, 54 notícias",
+  "google:reforma:2d": "ok, 100 notícias",
+  "google:reforma:7d": "ok, 100 notícias",
+  "google:ibs_cbs:1d": "ok, 38 notícias",
+  "google:ibs_cbs:2d": "ok, 92 notícias",
+  "google:ibs_cbs:7d": "ok, 100 notícias",
+  "google:saude:1d": "ok, 58 notícias",
+  "google:saude:2d": "ok, 54 notícias",
+  "google:saude:7d": "ok, 63 notícias",
+  "google:simples_nfse:1d": "ok, 15 notícias",
+  "google:simples_nfse:2d": "ok, 27 notícias",
+  "google:simples_nfse:7d": "ok, 55 notícias",
+  "google:renda:1d": "ok, 2 notícias",
+  "google:renda:2d": "ok, 8 notícias",
+  "google:renda:7d": "ok, 24 notícias",
+  "pagina:receita-2026-12": "ok, 40 linhas",
+  "pagina:fazenda": "ok, 39 linhas",
+  "pagina:senado": "ok, 28 linhas",
+  "pagina:cgibs": "ok, 8 linhas",
+  "pagina:fenacon": "ok, 16 linhas"
+ }
+}
