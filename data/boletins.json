@@ -2,7 +2,7 @@
  {
   "data": "2026-12-26",
   "edicao": 53,
-  "resumo": "Para médicos: a Receita aceita o CNPJ técnico de autônomos até 28/02/2027, e medicina não entra na dispensa de nanoempreendedor. No geral: a nota de aluguel de salas e a do Simples ficam para 01/03/2027, a Fazenda nega novo adiamento, e o app registra a decisão do STF que tirou o ISS da base do PIS e da Cofins.",
+  "resumo": "Para médicos: a Receita aceita o CNPJ técnico de autônomos até 28/02/2027, e medicina não entra na dispensa de nanoempreendedor. No geral: a nota de aluguel de salas e a do Simples ficam para 01/03/2027, a Fazenda nega novo adiamento, e o STF tirou o ISS da base do PIS e da Cofins (decisão de outubro).",
   "itens": [
    {
     "titulo": "Receita aceita o CNPJ técnico de médicos autônomos até 28/02/2027",
@@ -56,7 +56,7 @@
     "tema": "consumo",
     "status": "em discussão",
     "dataPublicacao": "2026-10-21",
-    "oQueMudou": "Em 21/10/2026, o plenário do STF decidiu que o ISS não é receita da empresa e, por isso, não entra na base do PIS e da Cofins (Tema 118). O tribunal ainda não disse se a decisão alcança o passado: esse ponto pode ser examinado em recurso. A decisão é de outubro e ainda não tinha saído neste app.",
+    "oQueMudou": "Em 21/10/2026, o plenário do STF decidiu que o ISS não é receita da empresa e, por isso, não entra na base do PIS e da Cofins (Tema 118). O tribunal ainda não disse se a decisão alcança o passado: esse ponto pode ser examinado em recurso. A decisão é de outubro e só agora entra neste boletim.",
     "impacto": "Clínicas e outras empresas que pagam ISS sobre a receita e PIS e Cofins de 3,65% podem ter valor a recuperar e pagar menos em janeiro e fevereiro. Usar o crédito antes da definição tem risco.",
     "acao": "Levantar o ISS que entrou na base nos últimos cinco anos e avaliar com o jurídico antes de compensar.",
     "prazo": "",

@@ -1,5 +1,5 @@
 {
- "verificadoEm": "2026-12-26 20:32",
+ "verificadoEm": "2026-12-26 20:34",
  "situacao": {
   "titulo": "CBS e IBS só serão cobrados a partir de 1º de março de 2027",
   "texto": "Em janeiro e fevereiro os impostos são os mesmos de hoje, como PIS, Cofins e ISS. As notas de quem está fora do Simples trazem a CBS e o IBS só como teste. A data vale por decisão do STF, que o plenário ainda vai confirmar ou não, sem dia marcado.",
@@ -268,7 +268,7 @@
   },
   {
    "data": "2027-01-15",
-   "evento": "DeRE de dezembro",
+   "evento": "Planos de saúde, cooperativas operadoras e bancos: DeRE de dezembro",
    "detalhe": "Declaração de bancos, seguradoras, planos de saúde e cooperativas que operam plano. Vence todo dia 15. Clínica, consultório e hospital sem plano próprio não entregam.",
    "alcance": "todos",
    "situacao": "confirmado",
@@ -345,7 +345,7 @@
   },
   {
    "data": "2027-02-15",
-   "evento": "DeRE de janeiro: primeira relação de notas abatidas",
+   "evento": "Planos de saúde: DeRE de janeiro traz a primeira relação de notas abatidas",
    "detalhe": "A operadora lista as notas de hospitais, clínicas e laboratórios que tirou da base. Custo sem nota não pode ser abatido.",
    "alcance": "todos",
    "situacao": "confirmado",

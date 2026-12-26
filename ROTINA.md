@@ -15,6 +15,7 @@ O erro que mais prejudica o app é texto vencido: um prazo que já passou, uma a
 **Esta rotina é de pesquisa.** Siga todos os passos, na ordem, e faça as consultas de cada passo em paralelo. Nunca conclua nada a partir de uma busca genérica.
 
 ## 1. Começo
+- Comece pela versão publicada: `git checkout -q main && git pull -q --ff-only origin main` (a nuvem às vezes abre uma cópia antiga).
 - Data e hora em São Paulo: `TZ=America/Sao_Paulo date "+%F %H:%M %A"`.
 - Leia `data/painel.json` e `data/dossie.json` inteiros, e de `data/boletins.json` a maior `edicao`, a `data` do último boletim e os títulos dos últimos 15 (para não repetir).
 - Rode `python tools/validar.py` e guarde os AVISOS e o "REVISAR NESTA RODADA": são tarefas desta execução. (O erro de `verificadoEm` é esperado agora.)
@@ -76,6 +77,8 @@ Para cada candidato, WebSearch (`mode: "extended"`) com `allowed_domains` do ór
 - Não entra: opinião sem fato novo, propaganda, notícia regional sem efeito geral, repetição do que já foi publicado.
 
 ## 3. Novidades (`boletins.json`)
+As novidades e os prazos também saem impressos na Circular MED, do Departamento Fiscal: cada título e cada `evento` precisa fazer sentido sozinho, e nenhum texto diz "neste app".
+
 Sem boletim de hoje, e havendo novidade, insira **no início** da lista:
 
 ```json
