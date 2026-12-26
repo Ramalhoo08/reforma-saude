@@ -1,0 +1,677 @@
+{
+ "verificadoEm": "2026-12-26 20:27",
+ "situacao": {
+  "titulo": "CBS e IBS só serão cobrados a partir de 1º de março de 2027",
+  "texto": "Em janeiro e fevereiro os impostos são os mesmos de hoje, como PIS, Cofins e ISS. As notas de quem está fora do Simples trazem a CBS e o IBS só como teste. A data vale por decisão do STF, que o plenário ainda vai confirmar ou não, sem dia marcado.",
+  "status": "em vigor",
+  "data": "2027-03-01",
+  "fontes": [
+   {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "STF: decisão que homologou o acordo, ADIs 8.053 e 8.071 (21/12/2026)",
+    "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393317066&ext=.pdf"
+   },
+   {
+    "nome": "Agência Brasil: Dino leva o acordo ao plenário físico (21/12/2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+   }
+  ]
+ },
+ "numeros": [
+  {
+   "valor": "10,5%",
+   "rotulo": "CBS de referência em 2027",
+   "nota": "Na nota vai 10,4%, porque o IBS leva 0,1 ponto. Cobrança a partir de 01/03/2027.",
+   "fonte": {
+    "nome": "Resolução do Senado nº 61/2026 (Portal da Câmara)",
+    "url": "https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-publicacaooriginal-182479-pl.html"
+   }
+  },
+  {
+   "valor": "4,2%",
+   "rotulo": "CBS e IBS na saúde, com redução de 60%",
+   "nota": "40% de 10,5%, conta nossa. Vale para os serviços do Anexo III da LC 214.",
+   "fonte": {
+    "nome": "Lei Complementar 214/2025 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   }
+  },
+  {
+   "valor": "3,65%",
+   "rotulo": "PIS e Cofins no Lucro Presumido",
+   "nota": "0,65% de PIS e 3% de Cofins. Valem até 28/02/2027.",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "valor": "10%",
+   "rotulo": "IR retido em lucros acima de R$ 50 mil",
+   "nota": "Por mês, da mesma empresa para o mesmo sócio, sobre o valor total.",
+   "fonte": {
+    "nome": "Lei 15.270/2025 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
+   }
+  }
+ ],
+ "perfis": [
+  {
+   "id": "clinica-simples",
+   "nome": "Clínica no Simples",
+   "hoje": "A guia única (DAS) continua, agora sempre sobre a nota emitida, não sobre o que entrou no caixa. Até 28/02/2027 a nota não precisa mostrar os impostos novos, CBS (federal) e IBS (estados e municípios), salvo se a clínica escolheu pagá-los fora do DAS.",
+   "muda": "A nota passa a trazer CBS e IBS. Quem ficou na guia única segue pagando tudo no DAS. Quem escolheu o regime regular começa a pagar 4,2% à parte, com direito a créditos. De 1º a 31 de março a clínica pode entrar nesse regime ou sair dele, com efeito a partir de julho.",
+   "fazer": [
+    "Incluir na apuração de dezembro/2026 as notas emitidas e ainda não recebidas, se a clínica usava regime de caixa.",
+    "Refazer o fluxo de caixa de quem recebe de convênio com prazo: o imposto agora vem antes do dinheiro.",
+    "Simular o regime regular em fevereiro para quem atende hospitais e empresas. Paciente particular não usa crédito.",
+    "Testar no Emissor Nacional, antes de março, a nota com o código do serviço (NBS) e a classificação certa."
+   ],
+   "temas": [
+    "simples-nacional",
+    "notas-fiscais",
+    "reducao-60-saude",
+    "dividendos-ir-minimo"
+   ],
+   "atualizadoEm": "2026-12-26"
+  },
+  {
+   "id": "clinica-presumido",
+   "nome": "Clínica no Lucro Presumido",
+   "hoje": "PIS e Cofins de 3,65% seguem até 28/02/2027. A nota mostra, só como teste, os impostos novos: CBS (federal) de 4,16% e IBS (estados e municípios) de 0,04%. O imposto de renda da empresa (IRPJ) já sobe na parte da receita acima de R$ 5 milhões por ano.",
+   "muda": "Saem PIS e Cofins e entram CBS e IBS: 4,2% sobre serviços de saúde, menos o crédito das compras. A CSLL também sobe acima de R$ 5 milhões por ano: nessa parte, a presunção de 32% vai a 38,4%. O primeiro pagamento, referente a março, está previsto para 30/04/2027.",
+   "fazer": [
+    "Dar a cada serviço o código certo (NBS) e separar o que não é saúde: estética, cursos e aluguel de sala.",
+    "Pedir nota com CBS e IBS de aluguel, equipamentos e materiais: é o que vira crédito a partir de março.",
+    "Comparar com o Lucro Real antes do primeiro IRPJ do ano, se a receita passa de R$ 5 milhões.",
+    "Levantar o ISS que entrou no PIS e na Cofins: o STF mandou tirar (Tema 118), mas falta definir desde quando."
+   ],
+   "temas": [
+    "reducao-60-saude",
+    "lucro-presumido",
+    "creditos-split-payment",
+    "iss-sociedades-medicas"
+   ],
+   "atualizadoEm": "2026-12-26"
+  },
+  {
+   "id": "medico-autonomo",
+   "nome": "Médico autônomo (PF)",
+   "hoje": "Ainda não há cobrança dos impostos novos, CBS (federal) e IBS (estados e municípios). A Receita pede o CNPJ técnico até 28/02/2027, mas há prefeituras que avisaram que a nota com CPF acaba já em 01/01/2027. Imposto de Renda, INSS e ISS não mudam.",
+   "muda": "Começa a pagar 4,2% de CBS e IBS sobre o que recebe como pessoa física, em qualquer faixa de renda. Pode descontar o imposto das despesas da atividade que tenham nota no CNPJ técnico. O primeiro pagamento está previsto para 30/04/2027.",
+   "fazer": [
+    "Fazer o CNPJ técnico em janeiro, no portal da Receita, com conta gov.br prata ou ouro.",
+    "Testar a nota com o código 200055 (autônomo, redução de 60%) e continuar emitindo o Receita Saúde.",
+    "Combinar com hospitais e clínicas quem arca com os 4,2% a partir de março.",
+    "Comparar com abrir empresa no Simples, com os números do próprio médico."
+   ],
+   "temas": [
+    "medico-autonomo",
+    "reducao-60-saude",
+    "notas-fiscais",
+    "calendario"
+   ],
+   "atualizadoEm": "2026-12-26"
+  },
+  {
+   "id": "cooperativa-medica",
+   "nome": "Cooperativa médica",
+   "hoje": "PIS e Cofins seguem como estão até 28/02/2027. A nota mostra, só como teste, os impostos novos: CBS (federal) e IBS (estados e municípios). A cooperativa que opera plano de saúde já entrega a DeRE, declaração mensal que vence no dia 15.",
+   "muda": "Entram CBS e IBS de 4,2%. Quem optou pelo regime das cooperativas até 15/12/2026 recebe o serviço do cooperado com alíquota zero, mas não abate esse repasse se opera plano. Quem não optou abate o repasse que tiver nota, e o cooperado paga os 4,2%.",
+   "fazer": [
+    "Conferir o recibo da opção e da lista de associados enviadas até 15/12/2026.",
+    "Simular o valor do repasse com e sem a opção antes de fechar a tabela de março.",
+    "Pedir aos cooperados pessoa física o CNPJ técnico e um teste de nota até fevereiro.",
+    "Preparar a DeRE de 15/02/2027, a primeira com a relação de notas abatidas, se opera plano."
+   ],
+   "temas": [
+    "cooperativas-medicas",
+    "convenios-operadoras",
+    "medico-autonomo",
+    "notas-fiscais"
+   ],
+   "atualizadoEm": "2026-12-26"
+  },
+  {
+   "id": "hospital-laboratorio",
+   "nome": "Hospital e laboratório",
+   "hoje": "PIS e Cofins de 3,65% sobre os serviços seguem até 28/02/2027. A nota mostra, só como teste, os impostos novos: CBS (federal) de 4,16% e IBS (estados e municípios) de 0,04%. O hospital filantrópico continua imune.",
+   "muda": "Entram CBS e IBS de 4,2%, com crédito de insumos, energia, equipamentos e serviços contratados. Salário não dá crédito. Em contrato direto com órgão público, inclusive pelo SUS, a CBS tem corte extra de 39,7%. O filantrópico não paga, mas não recupera o imposto das compras.",
+   "fazer": [
+    "Fechar o inventário de materiais e remédios de 31/12/2026: ele pode gerar crédito de 9,25% contra a CBS.",
+    "Rever tabelas com operadoras e calcular o reequilíbrio dos contratos públicos antes de renovar.",
+    "Ligar cada glosa ao número da nota e testar o tipo 105 no emissor.",
+    "Conferir o CEBAS do filantrópico e enviá-lo aos fornecedores para comprar com alíquota zero."
+   ],
+   "temas": [
+    "convenios-operadoras",
+    "compras-saude",
+    "filantropicas",
+    "creditos-split-payment"
+   ],
+   "atualizadoEm": "2026-12-26"
+  }
+ ],
+ "prazos": [
+  {
+   "data": "2026-12-31",
+   "evento": "Simples: último dia do regime de caixa",
+   "detalhe": "O que foi faturado e não recebido até esta data entra na apuração de dezembro. O que for recebido depois não paga de novo. Pesa mais em quem atende convênio, que paga com prazo.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Resolução CGSN nº 196/2026 (Diário Oficial)",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719"
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "evento": "Inventário de materiais e remédios em estoque",
+   "detalhe": "O estoque pode dar crédito de 9,25% contra a CBS a quem pagava PIS e Cofins de 3,65% ou, no Simples, optou por pagar por fora. Não entram itens comprados com PIS e Cofins zero.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Decreto 12.955/2026, regulamento da CBS (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "evento": "Correção das notas com erro avisado pela Receita",
+   "detalhe": "É a data do programa de conformidade de 2026. A extensão até 28/02/2027 foi anunciada, mas a norma ainda não saiu. Corrija agora, por segurança.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Ato Conjunto RFB/CGIBS nº 5/2026, programa de 2026 (CGIBS)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "evento": "Notas fora do Simples passam a trazer CBS de 10,4% e IBS de 0,1%",
+   "detalhe": "Na saúde, com a redução de 60%, são 4,16% e 0,04%. É teste até 28/02/2027, sem pagamento. O Simples que paga tudo no DAS está dispensado até essa data.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "evento": "Médico autônomo: prefeituras deixam de aceitar nota com CPF",
+   "detalhe": "Belo Horizonte já avisou que desativa os CPFs nesta data. A Receita aceita o CNPJ técnico até 28/02/2027, mas vale o aviso da sua cidade.",
+   "alcance": "saúde",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Decreto nº 13.075/2026 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13075.htm"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "evento": "Lucro Presumido: base do IRPJ sobe acima de R$ 5 milhões por ano",
+   "detalhe": "O acréscimo dobra, de 10% para 20%, só na receita que passar do limite, contado por trimestre (R$ 1,25 milhão).",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Lei Complementar 239/2026, arts. 4º e 15 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "evento": "Rio de Janeiro: ISS passa a ser calculado também sobre CBS e IBS",
+   "detalhe": "Resolução SMF 3.443/2026. O efeito prático começa em 01/03/2027, com a cobrança. Não atinge empresa do Simples nem com ISS fixo.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Fecomércio-RJ (22/12/2026)",
+    "url": "https://fecomercio-rj.portaldocomercio.org.br/economia/rio-de-janeiro-inclui-ibs-e-cbs-na-base-de-calculo-do-iss/"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "evento": "Planos de saúde: DeRE passa a identificar contratantes e beneficiários",
+   "detalhe": "A DeRE é a declaração mensal das operadoras, inclusive cooperativas. O novo evento é enviado em blocos semanais.",
+   "alcance": "saúde",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita: cronograma oficial (atualizado em 24/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "evento": "Nota eletrônica de gás, água, importação e serviços fora da lista do ISS",
+   "detalhe": "Também entram a nota de combustíveis e os eventos por operação da DeRE. Locações e condomínios ficaram para março.",
+   "alcance": "geral",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: cronograma oficial dos documentos fiscais",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+   }
+  },
+  {
+   "data": "2027-01-04",
+   "evento": "Receita reabre o ambiente Beta da CBS, com notas reais",
+   "detalhe": "Serve para conferir a apuração com as notas já emitidas, sem efeito fiscal. A Receita prevê fechar de novo em meados de fevereiro.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-01-15",
+   "evento": "DeRE de dezembro",
+   "detalhe": "Declaração de bancos, seguradoras, planos de saúde e cooperativas que operam plano. Vence todo dia 15. Clínica, consultório e hospital sem plano próprio não entregam.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: cronograma oficial dos documentos fiscais",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+   }
+  },
+  {
+   "data": "2027-01-20",
+   "evento": "Simples: vence o DAS de dezembro, com o saldo do regime de caixa",
+   "detalhe": "Para quem usava caixa, a guia inclui o que foi faturado e não recebido até 31/12. Reserve dinheiro para pagá-la.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Portal do Simples Nacional: agenda",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Agenda/Agenda.aspx"
+   }
+  },
+  {
+   "data": "2027-01-20",
+   "evento": "Simples: quem entra em janeiro informa receita e folha de dezembro",
+   "detalhe": "No módulo Receitas Anteriores do PGDAS-D. Sem a conferência, vale o dado pré-preenchido, e a alíquota do ano pode sair errada.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: receitas anteriores no Simples (16/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
+   }
+  },
+  {
+   "data": "2027-01-20",
+   "evento": "Vence a guia dos 10% sobre lucros pagos aos sócios em dezembro",
+   "detalhe": "Código 1841. Vale para a empresa ou clínica que pagou mais de R$ 50 mil no mês ao mesmo sócio.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita: perguntas e respostas sobre lucros e dividendos (questões 6 e 11)",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
+   }
+  },
+  {
+   "data": "2027-01-29",
+   "evento": "MEI desenquadrado por excesso de receita: último dia para pedir o retorno",
+   "detalhe": "Para quem faturou entre R$ 97.200,01 e R$ 110 mil em 2026. O pedido abre em 04/01 no Portal do Simples.",
+   "alcance": "geral",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Portal do Simples Nacional: reenquadramento do MEI (18/12/2026)",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7"
+   }
+  },
+  {
+   "data": "2027-02-01",
+   "evento": "Simples: novo PGDAS-D recebe a apuração de janeiro",
+   "detalhe": "A nova API para sistemas contábeis abre nesta data. O programa usa outra classificação de atividades, que precisa ser conferida cliente a cliente.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: nova API do PGDAS-D (15/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+   }
+  },
+  {
+   "data": "2027-02-02",
+   "evento": "Imposto Seletivo: tabelas entram no sistema da NF-e",
+   "detalhe": "Calendário técnico anterior ao adiamento, que pode mudar. A cobrança e o destaque na nota só começam em 01/03/2027.",
+   "alcance": "geral",
+   "situacao": "previsto",
+   "fonte": {
+    "nome": "Fenacon: tabelas do Imposto Seletivo na NF-e (IT 2026.004)",
+    "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/"
+   }
+  },
+  {
+   "data": "2027-02-15",
+   "evento": "DeRE de janeiro: primeira relação de notas abatidas",
+   "detalhe": "A operadora lista as notas de hospitais, clínicas e laboratórios que tirou da base. Custo sem nota não pode ser abatido.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Ato Conjunto RFB/CGIBS nº 7/2026 (CGIBS)",
+    "url": "https://cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
+   }
+  },
+  {
+   "data": "2027-02-22",
+   "evento": "Simples: vence o DAS de janeiro, o primeiro só por competência",
+   "detalhe": "O dia 20 cai no sábado, e o vencimento passa para segunda. Ainda falta norma sobre como essa guia vai tratar CBS e IBS.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Portal do Simples Nacional: agenda",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Agenda/Agenda.aspx"
+   }
+  },
+  {
+   "data": "2027-02-28",
+   "evento": "CNPJ técnico: limite para médicos autônomos e outras pessoas físicas",
+   "detalhe": "Quem se cadastra até esta data evita penalidade. Cai em um domingo, na véspera da cobrança: resolva em janeiro, antes da primeira nota.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita e CGIBS: comunicado conjunto de 23/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-02-28",
+   "evento": "Último dia de PIS e Cofins",
+   "detalhe": "Também acabam as regras atuais do IPI e do IOF-Seguros. Créditos de PIS e Cofins de janeiro e fevereiro poderão abater a CBS a partir de março.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-02-28",
+   "evento": "Fim do período sem punição por erro na nota",
+   "detalhe": "Vale para quem cumpre as condições do programa de conformidade de 2026. A extensão até esta data foi anunciada e depende de norma.",
+   "alcance": "todos",
+   "situacao": "previsto",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-02-28",
+   "evento": "Comerciais exportadoras: habilitação para suspender CBS e IBS",
+   "detalhe": "Quem compra para exportar precisa estar habilitado até esta data para usar a suspensão a partir de março.",
+   "alcance": "geral",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Começa a cobrança da CBS e do IBS",
+   "detalhe": "CBS de 10,4% e IBS de 0,1% na regra geral; 4,2% no total para serviços de saúde. A data vale por decisão do STF, que o plenário ainda vai confirmar ou não.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Simples que paga no DAS passa a informar CBS e IBS nas notas",
+   "detalhe": "Vale para nota de serviço e de mercadoria. O valor da guia não muda por causa disso: é obrigação de preenchimento.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Ato Conjunto RFB/CGIBS nº 27/2026 (CGIBS)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Aluguel e sublocação de salas passam a exigir nota fiscal",
+   "detalhe": "Inclui consultório cedido a colegas, aluguel de equipamentos e condomínios. O Emissor Nacional da NFS-e já aceita essas notas.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Ato Conjunto RFB/CGIBS nº 27/2026 (CGIBS)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Lucro Presumido: base da CSLL também sobe acima de R$ 5 milhões",
+   "detalhe": "O acréscimo passa de 10% para 20%. A mudança cai no meio do trimestre, e falta orientação da Receita sobre o cálculo.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Lei Complementar 239/2026, arts. 4º e 15 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Planos de saúde passam a pagar CBS e IBS de 4,2% sobre a margem",
+   "detalhe": "A base é o que a operadora recebe menos os custos assistenciais com nota. Nota errada do prestador trava o abatimento.",
+   "alcance": "saúde",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita e CGIBS: comunicado conjunto de 23/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Cooperativa que optou: serviço do cooperado passa a ter alíquota zero",
+   "detalhe": "Vale para a opção feita até 15/12/2026. A próxima janela vai de 01/09 a 30/11/2027, para 2028.",
+   "alcance": "saúde",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Decreto 12.955/2026, arts. 391 a 393 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Remédios e materiais médicos: alíquota zero ou redução de 60%",
+   "detalhe": "Falta a lista oficial dos remédios com alíquota zero. Confirme cada item com o fornecedor antes de contar com o zero.",
+   "alcance": "saúde",
+   "situacao": "previsto",
+   "fonte": {
+    "nome": "LC 214/2025, arts. 131, 133, 144 e 146 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "Começa a cobrança do Imposto Seletivo",
+   "detalhe": "Atinge veículos, cigarros, bebidas alcoólicas e açucaradas e apostas, entre outros. A lei previa 02/02/2027, e o acordo no STF mudou a data.",
+   "alcance": "geral",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-03-01",
+   "evento": "CBS e IBS na nota de software, plataformas digitais e passagens aéreas",
+   "detalhe": "Também entram transporte coletivo municipal e venda de imóveis, com nota própria.",
+   "alcance": "geral",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: cronograma oficial dos documentos fiscais",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+   }
+  },
+  {
+   "data": "2027-03-22",
+   "evento": "NF-e e NFC-e: mais regras de validação entram em produção",
+   "detalhe": "O sistema passa a conferir mais campos e pode rejeitar notas com erro. Outra leva de regras entra em 26/04/2027.",
+   "alcance": "geral",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Nota Técnica 2025.002 v1.61 da NF-e (CGIBS)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf"
+   }
+  },
+  {
+   "data": "2027-03-25",
+   "evento": "Último vencimento mensal de PIS e Cofins (fevereiro)",
+   "detalhe": "No regime de caixa, valores de serviços prestados antes da virada e recebidos depois ainda podem gerar PIS e Cofins.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "MP 2.158-35/2001, art. 18 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/mpv/2158-35.htm"
+   }
+  },
+  {
+   "data": "2027-03-31",
+   "evento": "Simples: fim da janela para pagar CBS e IBS fora do DAS",
+   "detalhe": "A janela abre em 01/03 e vale de julho a dezembro de 2027. Serve para entrar ou sair. Quem não fizer nada continua como está.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: prazos de opção no Simples (12/08/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo"
+   }
+  },
+  {
+   "data": "2027-03-31",
+   "evento": "Simples: entrega da Defis de 2026",
+   "detalhe": "Declaração anual feita no módulo PGDAS-D 2018. Vale para quem esteve no Simples em 2026.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Resolução CGSN nº 196/2026 (Diário Oficial)",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719"
+   }
+  },
+  {
+   "data": "2027-04-05",
+   "evento": "Simples: login gov.br prata ou ouro passa a ser exigido",
+   "detalhe": "Confira antes se o responsável de cada cliente tem conta no nível certo.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Resolução CGSN nº 199/2026 (Diário Oficial)",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-199-de-18-de-dezembro-de-2026-752249777"
+   }
+  },
+  {
+   "data": "2027-04-15",
+   "evento": "Planos de saúde: DeRE de março, a primeira com CBS e IBS a pagar",
+   "detalhe": "Fecha o primeiro mês de cobrança. A declaração vale como confissão do valor devido pela operadora.",
+   "alcance": "saúde",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Ato Conjunto RFB/CGIBS nº 7/2026 (CGIBS)",
+    "url": "https://cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
+   }
+  },
+  {
+   "data": "2027-04-16",
+   "evento": "Abre o módulo para ajustar a apuração de CBS e IBS de março",
+   "detalhe": "Março é o primeiro mês em que a Receita monta a conta a partir das notas. Uma versão de treino sai em janeiro.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   }
+  },
+  {
+   "data": "2027-04-20",
+   "evento": "Simples e MEI: primeira guia esperada com CBS e IBS (março)",
+   "detalhe": "É a expectativa depois do adiamento. Falta confirmação do Comitê Gestor do Simples Nacional.",
+   "alcance": "todos",
+   "situacao": "previsto",
+   "fonte": {
+    "nome": "Seu Dinheiro: DAS-MEI de 2027 (24/12/2026)",
+    "url": "https://www.seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov/"
+   }
+  },
+  {
+   "data": "2027-04-30",
+   "evento": "Fora do Simples: primeiro pagamento de CBS e IBS",
+   "detalhe": "Vence o valor estimado de março. O acerto final da CBS vai até 31/05/2027. A Receita ainda vai ajustar os atos ao adiamento.",
+   "alcance": "todos",
+   "situacao": "previsto",
+   "fonte": {
+    "nome": "Receita Federal: prazos de pagamento da CBS e do IBS (16/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+   }
+  },
+  {
+   "data": "2027-04-30",
+   "evento": "Lucro Presumido: primeira quota do IRPJ define o regime de 2027",
+   "detalhe": "Compare Lucro Presumido e Lucro Real antes de pagar. A escolha vale para o ano todo.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Lei 9.430/1996, arts. 5º e 26 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"
+   }
+  },
+  {
+   "data": "2027-05-31",
+   "evento": "CBS e IBS: estimativa de abril e saldo da CBS de março",
+   "detalhe": "Daí em diante, a cada fim de mês, paga-se a estimativa do mês e o saldo do anterior. A regra vai até a apuração de outubro.",
+   "alcance": "todos",
+   "situacao": "previsto",
+   "fonte": {
+    "nome": "Receita Federal: prazos de pagamento da CBS e do IBS (16/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+   }
+  },
+  {
+   "data": "2027-05-31",
+   "evento": "Simples: último dia para cancelar a opção feita em março",
+   "detalhe": "Depois disso, CBS e IBS ficam fora do DAS de julho a dezembro de 2027.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: prazos de opção no Simples (12/08/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo"
+   }
+  },
+  {
+   "data": "2027-06-30",
+   "evento": "Fim do prazo para lançar o crédito de CBS sobre o estoque",
+   "detalhe": "O crédito do inventário de 31/12/2026 é usado em 12 parcelas mensais e só abate CBS.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Lei Complementar 214/2025 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   }
+  },
+  {
+   "data": "2027-07-01",
+   "evento": "Simples: começa a valer a opção feita em março",
+   "detalhe": "A empresa passa a pagar CBS e IBS fora do DAS até dezembro de 2027.",
+   "alcance": "todos",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Receita Federal: prazos de opção no Simples (12/08/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo"
+   }
+  },
+  {
+   "data": "2027-07-31",
+   "evento": "Governo envia ao TCU a proposta de alíquota da CBS para 2028",
+   "detalhe": "O TCU entrega o cálculo até 15/09/2027, e o Senado fixa a alíquota até 31/10/2027.",
+   "alcance": "geral",
+   "situacao": "confirmado",
+   "fonte": {
+    "nome": "Lei Complementar 214/2025 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   }
+  }
+ ]
+}

@@ -1,954 +1,199 @@
 [
  {
-  "id": "cronograma-transicao-2026-2033",
-  "ordem": 1,
-  "titulo": "Cronograma da reforma do consumo (2026 a 2033)",
-  "resumo": "A EC 132/2023 criou a CBS (federal) e o IBS (estados e municípios) para substituir PIS, Cofins, ICMS e ISS. 2026 é ano-teste; a CBS passa a ser cobrada de verdade em 2027, e o ISS vai sendo reduzido de 2029 a 2032 até acabar em 2033.",
+  "id": "reducao-60-saude",
+  "publico": "médicos",
+  "titulo": "Redução de 60% para serviços de saúde",
+  "resumo": "Serviço de saúde da lista legal paga só 40% da alíquota dos impostos novos: CBS (federal) e IBS (estados e municípios). Em 2027 isso dá 4,2% (conta nossa: CBS de 4,16% e IBS de 0,04%), cobrados a partir de 1º de março, data que o plenário do STF ainda vai julgar. O desconto depende do serviço, não de quem presta.",
   "pontos": [
-   "2026: CBS de 0,9% e IBS de 0,1% apenas destacados na nota, sem pagamento para quem cumpre as obrigações acessórias (ADCT art. 125; LC 214/2025; Decreto 12.955/2026).",
-   "2027: CBS cobrada de verdade; PIS e Cofins são extintos (ADCT art. 126). IBS de 0,05% estadual + 0,05% municipal em 2027 e 2028, e a CBS é reduzida em 0,1 ponto (ADCT art. 127).",
-   "2029 a 2032: ISS e ICMS caem para 9/10, 8/10, 7/10 e 6/10 da alíquota atual (ADCT art. 128).",
-   "2033: ISS e ICMS extintos (ADCT art. 129); IBS em alíquota cheia.",
-   "A LC 214/2025 institui IBS, CBS e Imposto Seletivo; a LC 227/2026 (antigo PLP 108/2024, de 13/01/2026) institui o Comitê Gestor do IBS (CGIBS) e altera a LC 214.",
-   "Regulamentos publicados: Decreto 12.955, de 29/04/2026 (CBS), e Resolução CGIBS nº 6, de 30/04/2026 (IBS).",
-   "26/11/2026: CNA, CNC e CNT pediram ao STF (ação com Toffoli como relator) adiar a cobrança da CBS e do IBS; a OAB aprovou atuar no STF por 12 meses de adiamento. Sem decisão; o governo diz que não pretende adiar (segundo imprensa).",
-   "02/12/2026: Toffoli (ADI 8053) deu 5 dias a governo e Congresso, depois 3 dias a AGU e PGR, sem decidir a liminar. 03/12: a CNI pediu a Lula adiar a reforma para junho de 2027 ou ter seis meses de fiscalização sem multas; o governo não sinalizou adiar (segundo imprensa). Decreto 13.194/2026 revisou o regulamento da CBS em 2/12.",
-   "04/12/2026: a Fiesp anunciou que vai recorrer para adiar a reforma para janeiro de 2028; em 6/12 Appy defendeu até nove meses de testes sem cobrança. Governo diz que não cogita adiar; sem ato oficial e sem manifestação de AGU ou Congresso no STF até esta data (segundo imprensa).",
-   "Em 16/12, Toffoli negou a liminar para adiar a CBS e o IBS de 2027; o plenário virtual do STF referenda a decisão em 17 e 18/12. O Ato Conjunto RFB/CGIBS nº 15 amplia o prazo de pagamento do saldo de CBS e IBS de janeiro a outubro de 2027.",
-   "Em 18/12/2026, segundo o Migalhas, o STF referendou por 7 a 3 a decisão de Toffoli que manteve CBS e IBS em 1º/01/2027 (liminar; mérito pendente).",
-   "Em 19/12/2026, Fazenda, AGU e Comitê Gestor do IBS anunciaram que vão propor ao STF um acordo para adiar a cobrança plena da CBS, do IBS e do Imposto Seletivo para 1º/03/2027; janeiro e fevereiro seguem como teste e PIS/Cofins/IPI continuam até 28/02/2027. Até o STF homologar (a AGU pediu decisão individual de Toffoli), vale 1º/01/2027 (nota conjunta; detalhes segundo a imprensa).",
-   "Em 21/12/2026, segundo a Agência Brasil, Toffoli homologou o acordo que adia para 1º/03/2027 a cobrança da CBS, do IBS e do Imposto Seletivo; PIS, Cofins, IPI e IOF-Seguros seguem até 28/02/2027. Decisão com efeito imediato, ainda sujeita ao plenário; mérito das ADIs 8.053 e 8.071 pendente.",
-   "Em 21/12/2026, à noite, Dino pediu destaque e levou o julgamento do acordo ao plenário físico do STF, em data a definir por Fachin; segundo a Agência Brasil a homologação segue em vigor, e segundo a JOTA os votos já dados (Toffoli, Fux e Mendonça) são zerados.",
-   "Em 23/12/2026, Receita e CGIBS publicaram comunicado conjunto: cobrança em 1º/03/2027; em janeiro as notas informam IBS e CBS só como teste e o Programa de Conformidade vai até 28/02/2027 (segundo o Times Brasil). A OAB pede adiar as etapas de 2027 para 2028 (segundo a Gazeta do Povo); sem decisão."
+   "Entram consultas, cirurgias, UTI, urgência, exames de laboratório e de imagem, odontologia, psicologia, fisioterapia, enfermagem, nutrição e vacinação. Cada um tem um código de serviço (NBS) no Anexo III da LC 214/2025.",
+   "Glosa não paga fica fora do cálculo: o valor que a auditoria do plano cortou e não pagou não é tributado. Ainda falta regra para corrigir a nota já emitida e para a glosa recuperada depois.",
+   "Não entram estética sem finalidade de saúde nem cursos. Aluguel ou sublocação de sala segue a regra de imóveis, com redução de 70% (3,15% em 2027, conta nossa).",
+   "Médico não usa a redução de 30% das profissões regulamentadas: a lista da lei só traz o médico veterinário. As reduções não se somam e prevalece a maior.",
+   "No Simples, o desconto não diminui a guia única (DAS). Ele só vale para quem paga CBS e IBS fora dela, pelo regime regular.",
+   "Pode mudar: o STF vai julgar o pedido de estender os 60% a estética, acupuntura, massoterapia, podologia, quiropraxia e naturologia (ADI 8060). Ainda não há data."
   ],
-  "impacto": "Até o fim de 2028 o cliente médico convive com o ISS municipal e com o IBS/CBS ao mesmo tempo: duas apurações, dois conjuntos de regras e notas mais complexas. A partir de 2027 o PIS/Cofins sai e a CBS entra, o que muda o preço e a margem dos serviços.",
-  "acao": "Montar para cada cliente uma linha do tempo 2026–2033 com os tributos de cada ano. Orientar os clientes pelo novo calendário (CBS plena em 1º/03/2027; PIS/Cofins em jan. e fev.), sem parar a preparação. Revisar contratos de longo prazo (convênios, prestação a hospitais) para incluir cláusula de repasse ou reequilíbrio por mudança tributária.",
-  "status": "em vigor",
+  "impacto": "Fora do Simples, a clínica troca PIS e Cofins de 3,65% por CBS e IBS de 4,2% e passa a descontar o imposto de aluguel, equipamentos, materiais e serviços contratados. Salário, pró-labore e lucro não geram esse crédito. Quem gasta quase tudo com pessoal pode pagar mais do que hoje.",
+  "acao": "Dar a cada serviço o código NBS (clínica médica 1.2301.21.00, especialidade 1.2301.22.00, cirurgia 1.2301.11.00, laboratório 1.2301.93.00, imagem 1.2301.94.00) e usar na nota a classificação 200029 (clínica) ou 200055 (autônomo). Separar estética, cursos e salas. Controlar as glosas por mês: glosado, em recurso, recuperado e perdido.",
+  "status": "regulamentado",
   "fontes": [
    {
-    "nome": "Emenda Constitucional nº 132/2023 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
-   },
-   {
-    "nome": "Lei Complementar nº 214/2025 (Planalto)",
+    "nome": "LC 214/2025, arts. 127 e 130 e Anexo III (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
    },
    {
-    "nome": "Lei Complementar nº 227/2026 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    "nome": "Receita e CGIBS: comunicado conjunto de 23/12/2026, com as alíquotas de 2027",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
    },
    {
-    "nome": "Decreto nº 12.955/2026 – Regulamento da CBS (Planalto)",
+    "nome": "Tabela oficial de classificação tributária: códigos 200029 e 200055",
+    "url": "https://dfe-portal.svrs.rs.gov.br/DFE/ClassificacaoTributaria"
+   },
+   {
+    "nome": "STF: ação pede a redução para estética e terapias (ADI 8060)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/profissionais-de-beleza-pedem-no-stf-reducao-de-impostos-para-servicos-de-saude/"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "medico-autonomo",
+  "publico": "médicos",
+  "titulo": "Médico autônomo: CNPJ técnico, nota e imposto",
+  "resumo": "O médico que atende como pessoa física paga 4,2% (conta nossa) de CBS (imposto federal novo) e IBS (de estados e municípios) a partir de 1º de março de 2027, em qualquer faixa de renda. Precisa de nota fiscal e de CNPJ técnico, um cadastro que não cria empresa. A Receita pede o cadastro até 28/02/2027.",
+  "pontos": [
+   "Não há isenção por faturamento baixo: só quem pode ser MEI entra na faixa dispensada (nanoempreendedor), e medicina não está na lista de ocupações do MEI.",
+   "O decreto ainda marca 1º de janeiro de 2027 para o CNPJ e a nota. A Receita aceita regularizar o cadastro até 28/02/2027, sem penalidade. A cobrança em março ainda passa pelo plenário do STF.",
+   "A prefeitura pode exigir antes. Avisos feitos antes do adiamento: em Belo Horizonte, a nota com CPF acaba em 01/01/2027; em São Paulo, a nota passa a ser obrigatória para autônomos nessa data.",
+   "O cadastro é gratuito e pede conta gov.br prata ou ouro. Imposto de Renda, INSS e ISS continuam como pessoa física. A nota não substitui o Receita Saúde, o recibo eletrônico para pacientes.",
+   "Plantão com carteira assinada não paga CBS nem IBS. Quem recebe tudo pela própria empresa não precisa do CNPJ técnico.",
+   "Comparação rápida. Pessoa física: IR de até 27,5%, INSS de 20% até o teto e os 4,2%. Empresa no Simples: a partir de 6% se a folha chega a 28% da receita; abaixo disso, a partir de 15,5%."
+  ],
+  "impacto": "Consultório de pessoa física que recebe R$ 25 mil por mês passa a dever cerca de R$ 1.050 de CBS e IBS (conta nossa), menos o crédito de aluguel, materiais e serviços comprados com nota no CNPJ técnico. Hospital e clínica no regime regular usam esse imposto como crédito. O paciente particular não usa.",
+  "acao": "Listar os médicos que recebem por recibo, RPA ou repasse. Fazer o CNPJ técnico em janeiro, antes da primeira nota do ano. Testar a nota com o código 200055 (autônomo, redução de 60%). Antes de março, comparar pessoa física e empresa com os números de cada um e rever nos contratos quem paga os 4,2%.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Receita: guia do CNPJ para pessoas físicas, versão 1.2 (dezembro de 2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf"
+   },
+   {
+    "nome": "Receita e CGIBS: comunicado conjunto de 23/12/2026 (CNPJ técnico até 28/02/2027)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "Decreto nº 13.075/2026: CNPJ e nota da pessoa física em 01/01/2027 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13075.htm"
+   },
+   {
+    "nome": "Prefeitura de Belo Horizonte: nota de autônomo passa a exigir CNPJ",
+    "url": "https://prefeitura.pbh.gov.br/fazenda/bhiss/avisos"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "convenios-operadoras",
+  "publico": "médicos",
+  "titulo": "Convênios e operadoras: nota, glosa e contrato",
+  "resumo": "A operadora paga CBS (imposto federal novo) e IBS (de estados e municípios) sobre o que recebe menos o que gasta com assistência. Para abater o que pagou à clínica ou ao hospital, ela precisa da nota fiscal. A cobrança começa em 01/03/2027, por decisão que o plenário do STF ainda vai julgar.",
+  "pontos": [
+   "Regime próprio das operadoras: LC 214/2025, arts. 234 a 243. Contam os valores recebidos e pagos no mês, com alíquota reduzida em 60%: 4,2% em 2027 (conta nossa).",
+   "Custo sem nota não reduz a base da operadora (Decreto 12.955/2026, art. 332). O abatimento é pelo valor pago, seja o prestador do Simples ou do regime regular (leitura nossa da lei).",
+   "Glosa não paga não é tributada no prestador (LC 214, art. 130). O emissor nacional da nota de serviço (NFS-e) já tem campo para ela: o tipo 105, que reduz a base de CBS e IBS, mas não a do ISS.",
+   "A operadora pode confirmar ou rejeitar a nota no portal. Rejeição não cancela: o prestador cancela, substitui ou prova o serviço à prefeitura. Sem resposta no prazo do município, a nota é confirmada.",
+   "DeRE é a declaração mensal da operadora, inclusive cooperativa e autogestão. Vence no dia 15 do mês seguinte. A de 15/02/2027 traz a primeira relação de notas abatidas. Clínica e hospital sem plano não entregam.",
+   "Só contrato público tem reequilíbrio previsto na lei (LC 214, art. 374) e corte extra de 39,7% na CBS (Resolução do Senado 61/2026). Com a operadora, repassar os impostos depende de cláusula ou negociação."
+  ],
+  "impacto": "No regime regular, a conta do convênio passa a pagar 4,2%, no lugar de PIS e Cofins de 3,65%, com crédito das compras. O imposto nasce quando o serviço termina, não quando a operadora paga: prazo longo e glosa em recurso apertam o caixa. Nota com erro tende a atrasar o pagamento, porque a operadora precisa dela para abater.",
+  "acao": "Rever os contratos e incluir cláusula de repasse de CBS e IBS. Separar as contas atendidas antes da virada e ainda não pagas: quem apura PIS e Cofins pelo caixa paga esses tributos no recebimento, sem CBS (LC 214, art. 408). Ligar cada glosa ao número da nota. Definir quem confere, toda semana, as notas rejeitadas.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "LC 214/2025, arts. 130, 234 a 243, 373, 374 e 408 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   {
+    "nome": "Decreto 12.955/2026, arts. 11 e 330 a 344, regulamento da CBS (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
    },
    {
-    "nome": "Resolução CGIBS nº 6/2026 – Regulamento do IBS (CGIBS)",
-    "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf"
+    "nome": "Portal da NFS-e: perguntas frequentes, temas 25 (rejeição) e 32 (glosa)",
+    "url": "https://www.gov.br/nfse/pt-br/perguntas-frequentes"
    },
    {
-    "nome": "CartaCapital",
-    "url": "https://www.cartacapital.com.br/justica/toffoli-sera-o-relator-de-pedido-para-adiar-reforma-tributaria/"
-   },
-   {
-    "nome": "O Liberal",
-    "url": "https://www.oliberal.com/economia/toffoli-da-5-dias-a-governo-e-congresso-se-manifestarem-sobre-pedido-de-adiamento-da-tributaria-1.1200975"
-   },
-   {
-    "nome": "Exame",
-    "url": "https://exame.com/economia/cni-pede-a-lula-adiamento-da-reforma-tributaria-para-junho-de-2027/"
-   },
-   {
-    "nome": "Decreto nº 13.194/2026 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
-   },
-   {
-    "nome": "Jovem Pan – Fiesp promete recorrer para adiar a reforma",
-    "url": "https://jovempan.com.br/economia/fiesp-promete-recorrer-para-adiar-em-um-ano-entrada-em-vigor-da-reforma-tributaria/"
-   },
-   {
-    "nome": "TMC – Appy defende mais tempo para testes",
-    "url": "https://tmc.com.br/economia/appy-trabuco-reforma-tributaria-extensao-testes/"
-   },
-   {
-    "nome": "Agência Brasil - Toffoli nega liminar",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria"
-   },
-   {
-    "nome": "Receita Federal - prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
-   },
-   {
-    "nome": "Migalhas: STF mantém início da reforma tributária em janeiro de 2027",
-    "url": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
-   },
-   {
-    "nome": "Ministério da Fazenda: nota conjunta sobre a proposta de prorrogação",
-    "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
-   },
-   {
-    "nome": "Agência Brasil: Governo aceita aumentar período de testes",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria"
-   },
-   {
-    "nome": "Agência Brasil: Toffoli homologa acordo que adia reforma tributária em dois meses",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
-   },
-   {
-    "nome": "Migalhas: Toffoli homologa acordo e adia reforma tributária para março de 2027",
-    "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027"
-   },
-   {
-    "nome": "InfoMoney: Toffoli valida acordo e adia cobrança de CBS e IBS para março",
-    "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
-   },
-   {
-    "nome": "Agência Brasil: Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
-   },
-   {
-    "nome": "CGIBS: comunicado conjunto sobre o adiamento (23/12)",
-    "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    "nome": "Receita: cronograma oficial com as datas da DeRE (atualizado em 24/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
    }
   ],
-  "atualizadoEm": "2026-12-24"
+  "atualizadoEm": "2026-12-26"
  },
  {
-  "id": "ano-teste-2026-obrigacoes",
-  "ordem": 2,
-  "titulo": "Ano-teste 2026: destaque na nota, dispensa de pagamento e período sem multa",
-  "resumo": "Em 2026 a CBS (0,9%) e o IBS (0,1%) só são informados nos documentos fiscais, e o pagamento é dispensado para quem cumpre as obrigações acessórias. As regras de emissão valem desde 01/08/2026, e a Receita e o CGIBS criaram um programa de conformidade com tolerância até o fim de 2026.",
+  "id": "compras-saude",
+  "publico": "médicos",
+  "titulo": "Compra de equipamentos, materiais e remédios",
+  "resumo": "A partir de 01/03/2027, tomógrafo, ressonância, ultrassom e outros equipamentos têm alíquota zero de CBS (imposto federal novo) e IBS (de estados e municípios). Luvas, seringas, stents e reagentes pagam 4,2%. Remédio paga 4,2% ou zero, mas a lista oficial do zero ainda não foi publicada.",
   "pontos": [
-   "O Decreto 12.955/2026 (art. 619, I) faz a exigência de documento fiscal valer a partir do 1º dia do 4º mês após a publicação (DOU de 30/04/2026), ou seja, 01/08/2026.",
-   "A apuração da CBS em 2026 é apenas informativa para quem cumpre as obrigações acessórias. Se houver auto de infração, o contribuinte tem 60 dias para corrigir, e a multa é extinta (Decreto 12.955, arts. 583 e seguintes; LC 214, art. 348).",
-   "Para operações com redução de alíquota, como a saúde, a CBS-teste de 0,9% é aplicada já com a redução (Decreto 12.955, art. 582, parágrafo único, I).",
-   "As validações automáticas que rejeitariam NF-e e outros documentos sem os campos IBS/CBS foram adiadas, mas a obrigação de preencher continua (esclarecimento RFB/CGIBS de 06/08/2026).",
-   "O Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026 (DOU de 13/08/2026), regulamenta o Programa Nacional de Conformidade Tributária (PNCT) de 2026. Quem não cumprir tudo continua no programa se melhorar a emissão, atender as intimações, corrigir as inconsistências até 31/12/2026 e indicar um profissional de contabilidade responsável.",
-   "Optantes do Simples Nacional não são obrigados a destacar IBS/CBS em 2026 (Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, § 1º)."
+   "Alíquota zero para qualquer comprador (LC 214/2025, Anexo XII): tomógrafo, ressonância, ultrassom, raio X móvel, eletrocardiógrafo, monitor multiparâmetros, bomba de infusão e respirador.",
+   "Redução de 60% (Anexo IV): luvas, seringas, agulhas, cateteres, stents, marca-passos, filmes de raio X e reagentes de diagnóstico. O item precisa estar na lista e regularizado na Anvisa.",
+   "Remédios: o zero vale para câncer, diabetes, HIV e outras ISTs, doenças cardiovasculares, raras e negligenciadas, Farmácia Popular, soros e vacinas. A lista fixa da lei (Anexo XIV) foi revogada em 2026.",
+   "A nova lista sai por ato da Fazenda e do Comitê Gestor do IBS. Em 26/12/2026 não estava no Diário Oficial nem no site do Comitê. Falta também a regra de preços da CMED, que controla o preço dos remédios.",
+   "No regime regular, o imposto pago na compra vira crédito, mesmo vendendo com redução. Equipamento dá crédito integral e imediato. Compra com alíquota zero não gera crédito.",
+   "ICMS: a isenção de equipamentos e insumos de saúde (Convênio 01/99) foi prorrogada até 31/12/2027. A aplicação depende da norma de cada estado."
   ],
-  "impacto": "Clínicas e hospitais do Lucro Presumido ou Real já precisam emitir notas com IBS/CBS (a NFS-e desde 01/10/2026). Ainda não há imposto a pagar, mas erros de cadastro e de classificação aparecem agora e podem virar multa a partir de 2027.",
-  "acao": "Indicar o contador como responsável no PNCT (procuração eletrônica). Monitorar as comunicações de inconsistência e corrigir tudo até 31/12/2026. Usar o ano-teste para validar sistemas, NBS e a classificação tributária de cada serviço.",
+  "impacto": "Hoje, fora do Simples, o serviço de saúde paga PIS e Cofins sem direito a crédito. A partir de março, clínica, hospital e laboratório do regime regular recuperam o imposto de materiais, equipamentos, energia e aluguel. Quem paga tudo no DAS, a guia do Simples, não usa crédito. Item fora das listas paga 10,5%, que também vira crédito.",
+  "acao": "Fechar o inventário de materiais e remédios de 31/12/2026: no regime regular, ele pode dar crédito de 9,25%, exceto sobre itens comprados com PIS e Cofins zero. Pedir ao fornecedor a NCM (código do produto) e o registro na Anvisa. Em compra grande, comparar fevereiro e março. O STF ainda vai julgar a data de março.",
   "status": "regulamentado",
   "fontes": [
    {
-    "nome": "Decreto nº 12.955/2026 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
-   },
-   {
-    "nome": "Ato Conjunto RFB/CGIBS nº 5/2026 – PNCT (gov.br/sped)",
-    "url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/atos-conjuntos/ato-conjunto-rfb_cgibs-no-5-de-12-de-agosto-dee-2026.pdf/@@display-file/file"
-   },
-   {
-    "nome": "CGIBS – esclarecimento sobre adiamento das validações (06/08/2026)",
-    "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-esclarecem-adiamento-das-regras-de-validacao-dos-documentos-fiscais-eletronicos"
-   },
-   {
-    "nome": "Ato Conjunto RFB/CGIBS nº 4/2026 (CGIBS)",
-    "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf"
-   }
-  ],
-  "atualizadoEm": "2026-10-18"
- },
- {
-  "id": "nfse-nacional-ibs-cbs",
-  "ordem": 3,
-  "titulo": "NFS-e Nacional e campos de IBS/CBS",
-  "resumo": "Para serviços da lista do ISS, como os médicos, os campos de IBS/CBS na NFS-e são obrigatórios desde 01/10/2026 para quem está no regime regular. O Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 (publicado em 13/11), remarcou treze documentos: a NF-e das empresas do Simples, o BP-e, a NF-e ABI e a NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01 passam para 01/03/2027; locações, arrendamentos e receitas condominiais ficam em 01/01/2027. O Emissor Nacional da NFS-e é obrigatório para ME/EPP desde 01/11/2026.",
-  "pontos": [
-   "O Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, fixa a NFS-e com IBS/CBS em 01/10/2026 para serviços da lista da LC 116/2003 (inclui os serviços de saúde do item 4), exceto subitens 1.03, 1.05, 1.09 e 16.01.",
-   "Locação de bens móveis e locação ou cessão de imóveis fora da lista do ISS entram em 01/12/2026. Isso alcança clínicas que sublocam salas ou consultórios.",
-   "Simples Nacional: emissão com IBS/CBS só a partir de 01/01/2027 (Ato Conjunto nº 4, art. 1º, § 1º).",
-   "A Resolução CGSN nº 191, de 04/08/2026, obriga ME e EPP do Simples a emitir NFS-e pelo Emissor Nacional (web ou API) a partir de 01/11/2026. A data anterior, 01/09/2026, foi revogada.",
-   "O Ato Técnico Conjunto RFB/CGIBS nº 7, publicado em 01/10/2026, aprovou a NT 009 v1.01 da NFS-e (leiaute RTC, Anexos VI e VII) e a NT 010 (Evento de Manifestação do Adquirente). Com a NT 010, o tomador pode confirmar a nota ou informar divergência ou desconhecimento.",
-   "O Anexo VIII v1.01 da documentação técnica faz a correlação entre item de serviço, NBS, cClassTrib e cIndOp. Pelo próprio portal, ainda é um trabalho inicial.",
-   "Portal da NFS-e (29/10/2026): o leiaute da NT 009 está em produção restrita (testes), e a ausência do grupo de IBS/CBS não gera rejeição técnica no ambiente nacional, mesmo para quem é obrigado; a partir de 01/01/2027 o valor 'Desconhecido' deixa de ser aceito.",
-   "Ato Conjunto RFB/CGIBS nº 7, assinado em 11/11/2026 e publicado em 13/11/2026 (segundo o Atlas Público e o Correio Braziliense): altera o Ato Conjunto nº 4 e muda as datas de treze documentos fiscais. Para 01/03/2027: NF-e e NFC-e das empresas do Simples Nacional, NF-e ABI, BP-e e NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01. Para 01/01/2027: NFGas (modelo 76), NFAg (modelo 75), locações e arrendamentos, receitas condominiais e demais serviços — a data de 01/12/2026 das locações deixa de valer. A NFS-e dos serviços de saúde (item 4 da lista do ISS) não está entre os documentos adiados.",
-   "26/11: o Release 2 da NT 009 (itens 2.9 a 2.14: vAjusteBCIBSCBSComExt, verCalcIBSCBS e novas validações de endereço) foi liberado na produção restrita; Releases 1 e 2 vão à produção em 07/12/2026, segundo o cronograma de 25/11 (Portal da NFS-e, Contábeis).",
-   "Receita (07/12/2026): novo modelo da NFS-e Nacional com campos de IBS/CBS, Simples, locações e condomínios; até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas é desconformidade.",
-   "Ato Conjunto RFB/CGIBS nº 12 (14/12/2026) consolida as regras de 18 documentos fiscais eletrônicos; segundo o Mattos Filho, o emissor público nacional é obrigatório em alguns casos (MEI e Simples) e os prazos de cancelamento só valem de 2028.",
-   "24/12/2026: segundo a CNM, o Emissor Nacional passou a aceitar, desde 23/12, as operações 99.02 (bens imateriais), 99.03 (locação de imóveis), 99.04 (locação de bens móveis) e 99.05 (condomínio), em produção e em teste; a obrigatoriedade começa em 1º/03/2027."
-  ],
-  "impacto": "Uma nota com NBS ou classificação tributária errada perde a redução de 60% da saúde e pode gerar divergência com o tomador (operadora, hospital), que poderá contestar a nota pelo evento de manifestação. Clínicas do Simples que ainda emitem pelo sistema da prefeitura precisam migrar até 01/11/2026.",
-  "acao": "Conferir se o emissor de cada cliente já está no leiaute RTC (NT 009 v1.01). Montar a tabela item LC 116 → NBS → cClassTrib por tipo de serviço (consulta, exame, cirurgia, imagem, laboratório). Refazer o calendário por cliente com o Ato Conjunto nº 7: clínicas do Simples que emitem NF-e de mercadoria vão para 01/03/2027 e as receitas de sublocação de salas, para 01/01/2027.",
-  "status": "regulamentado",
-  "fontes": [
-   {
-    "nome": "Ato Conjunto RFB/CGIBS nº 4/2026 – cronograma de documentos fiscais",
-    "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf"
-   },
-   {
-    "nome": "Receita Federal – cronograma dos documentos fiscais eletrônicos",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-e-comite-gestor-do-ibs-publicam-o-cronograma-de-implementacao-dos-documentos-fiscais-eletronicos-da-reforma-tributaria-do-consumo"
-   },
-   {
-    "nome": "Portal NFS-e – documentação técnica RTC",
-    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc"
-   },
-   {
-    "nome": "Portal NFS-e – página inicial (Ato Técnico Conjunto nº 7)",
-    "url": "https://www.gov.br/nfse/pt-br"
-   },
-   {
-    "nome": "Receita Federal – NFS-e Nacional obrigatória para ME e EPP a partir de 01/11/2026",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026"
-   },
-   {
-    "nome": "Portal da NFS-e – orientações sobre leiaute em produção e status da NT 009 (29/10/2026)",
-    "url": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-confira-oas-rientacoes-sobre-leiaute-em-producao-regras-de-preenchimento-de-ibs-cbs-e-status-da-nota-tecnica-009"
-   },
-   {
-    "nome": "Atlas Público – Receita e CGIBS alteram datas de início da emissão de documentos fiscais eletrônicos do IBS e da CBS",
-    "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-alteram-datas-de-inicio-da-emissao-de-101717"
-   },
-   {
-    "nome": "Correio Braziliense – CG-IBS adia prazos para regularização de documentos fiscais",
-    "url": "https://www.correiobraziliense.com.br/economia/2026/11/7536849-reforma-tributaria-cg-ibs-adia-prazos-para-regularizacao-de-documentos-fiscais.html"
-   },
-   {
-    "nome": "Portal da NFS-e – Release 2 das evoluções da NT 009",
-    "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009"
-   },
-   {
-    "nome": "Receita Federal: Nota fiscal de serviço nacional ganha novo modelo em dezembro",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
-   },
-   {
-    "nome": "Receita Federal",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
-   },
-   {
-    "nome": "CNM: Emissor Nacional da NFS-e passa a contemplar operações da Reforma Tributária",
-    "url": "https://cnm.org.br/comunicacao/noticias/emissor-nacional-da-nfs-e-passa-a-contemplar-operacoes-da-reforma-tributaria-em-ambiente-de-teste"
-   }
-  ],
-  "atualizadoEm": "2026-12-24"
- },
- {
-  "id": "reducao-60-servicos-saude",
-  "ordem": 4,
-  "titulo": "Redução de 60% para serviços de saúde (Anexo III da LC 214)",
-  "resumo": "Os serviços de saúde listados no Anexo III da LC 214/2025, identificados pelo código NBS, pagam IBS e CBS com 60% de desconto na alíquota. Ou seja, pagam 40% da alíquota cheia. A redução vale pelo tipo de serviço, e não por quem presta.",
-  "pontos": [
-   "Base legal: LC 214/2025, art. 130, e Decreto 12.955/2026, art. 205.",
-   "Estão no Anexo III, entre outros: cirúrgicos (NBS 1.2301.11.00), ginecológicos e obstétricos (1.2301.12.00), psiquiátricos (1.2301.13.00), UTI (1.2301.14.00), urgência (1.2301.15.00), hospitalares (1.2301.19.00), clínica médica (1.2301.21.00), médicos especializados (1.2301.22.00), odontológicos (1.2301.23.00), laboratoriais (1.2301.93.00), diagnóstico por imagem (1.2301.94.00), ambulância (1.2301.96.00), psicologia (1.2301.98.00), vacinação, nutrição, fonoaudiologia e biomedicina (1.2301.99.00).",
-   "Valores glosados pela auditoria médica dos planos de saúde e não pagos não entram na base de cálculo do IBS/CBS (LC 214, art. 130, parágrafo único).",
-   "Médicos não estão na lista de profissões intelectuais com redução de 30% (LC 214, art. 127). Para eles vale a redução de 60%, desde que o serviço esteja no Anexo III.",
-   "Serviços que não estão no Anexo III, como estética sem finalidade de saúde, cursos ou locação de sala, seguem a alíquota cheia ou a regra própria. Isto é leitura do texto da lei; cada caso deve ser analisado.",
-   "A alíquota cheia de referência de 2027 ainda não foi fixada (ver tópico sobre a alíquota de referência).",
-   "24/12/2026: segundo o Migalhas, Toffoli aplicou o rito abreviado na ADI 8060 (Conselho Nacional dos Profissionais de Beleza), que pede a redução de 60% para estética, acupuntura, massoterapia, podologia, quiropraxia e naturologia; há pedido subsidiário de prazo para o Congresso atualizar a lista. Sem decisão de mérito."
-  ],
-  "impacto": "Para clínicas, hospitais e laboratórios no regime regular, a carga de IBS/CBS sobre a receita médica fica em 40% da alíquota padrão, menos os créditos das compras. A glosa não paga deixa de ser tributada, por isso o controle de glosas passa a ter efeito fiscal.",
-  "acao": "Classificar cada serviço do cliente na NBS correta e separar as receitas fora do Anexo III. Criar um controle mensal de glosas (glosado, recursado, recuperado) que se concilie com a apuração. Simular a carga em 2027 assim que o Senado fixar a alíquota de referência.",
-  "status": "em vigor",
-  "fontes": [
-   {
-    "nome": "LC 214/2025 – art. 130 e Anexo III (Planalto)",
+    "nome": "LC 214/2025, arts. 108, 131, 133, 144, 146 e 381, Anexos IV e XII (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
    },
    {
-    "nome": "Decreto nº 12.955/2026 – art. 205 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
+    "nome": "CGIBS: portarias conjuntas com a Fazenda (sem a lista de remédios em 26/12/2026)",
+    "url": "https://www.cgibs.gov.br/portarias-conjuntas"
    },
    {
-    "nome": "Migalhas: Toffoli aplica rito abreviado em ADIn sobre serviços de estética",
-    "url": "https://www.migalhas.com.br/quentes/470442/toffoli-aplica-rito-abreviado-em-adin-sobre-servicos-de-estetica"
+    "nome": "Febrafar: CMED, preços e lista de remédios após o adiamento (dezembro de 2026)",
+    "url": "https://febrafar.com.br/adiamento-da-reforma-tributaria-da-60-dias-extras-para-farmacias-adaptarem-sistemas-e-processos/"
+   },
+   {
+    "nome": "Convênio ICMS 133/2026, que prorroga o Convênio 01/99 (Confaz)",
+    "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV133_26"
    }
   ],
-  "atualizadoEm": "2026-12-24"
+  "atualizadoEm": "2026-12-26"
  },
  {
-  "id": "dispositivos-medicos-medicamentos",
-  "ordem": 5,
-  "titulo": "Dispositivos médicos e medicamentos",
-  "resumo": "Dispositivos médicos do Anexo IV e medicamentos registrados na Anvisa têm redução de 60% do IBS/CBS. Itens dos Anexos XII (dispositivos) e XIV (medicamentos) têm alíquota zero, assim como compras feitas por órgãos públicos e entidades de saúde com CEBAS-SUS.",
+  "id": "iss-sociedades-medicas",
+  "publico": "médicos",
+  "titulo": "ISS das clínicas: valor fixo e disputa de 2027",
+  "resumo": "Sociedade de médicos que paga ISS fixo por profissional continua assim até 2028. De 2029 a 2032 as alíquotas do ISS caem e, em 2033, o imposto acaba. Em 2027 a disputa é outra: prefeituras querem calcular o ISS também sobre os impostos novos, a CBS (federal) e o IBS (de estados e municípios).",
   "pontos": [
-   "Dispositivos médicos do Anexo IV, regularizados na Anvisa: redução de 60% (LC 214, art. 131). Exemplos: stents, marcapassos, reagentes de diagnóstico (NCM 3822.1), filmes de raio-X e fios de sutura.",
-   "Dispositivos do Anexo XII têm alíquota zero. Os do Anexo IV também ficam com alíquota zero quando comprados pela administração pública ou por entidades de saúde imunes com CEBAS por serviços ao SUS (LC 214, art. 144).",
-   "Medicamentos registrados na Anvisa ou de manipulação: redução de 60% (LC 214, art. 133). A redução depende de o fabricante ou importador ter compromisso com a União e o CGIBS ou cumprir a sistemática da CMED.",
-   "Medicamentos do Anexo XIV têm alíquota zero; qualquer medicamento registrado tem alíquota zero quando comprado por órgão público ou entidade CEBAS-SUS (LC 214, art. 146).",
-   "As listas são revistas por ato conjunto do Ministério da Fazenda e do CGIBS: a cada 120 dias para dispositivos e anualmente para o Anexo XIV.",
-   "Em 08/11/2026, seis entidades da cadeia farmacêutica pediram adiamento de um ano da CBS por risco de desabastecimento, segundo Estadão e Gazeta do Povo; ainda sem ato oficial.",
-   "Em 09/11/2026, segundo o Panorama Farmacêutico, a lista de medicamentos com alíquota zero está em análise final no Ministério da Saúde e deve seguir para a Receita; a indústria pede definição para produtos sem registro na Anvisa. Ainda sem ato oficial."
+   "Sociedade limitada também pode ter ISS fixo, decidiu o STJ (Tema 1323), se cumprir três condições: os sócios atendem pessoalmente, respondem tecnicamente pelo serviço e não há estrutura de empresa por trás.",
+   "Rio de Janeiro: a Resolução SMF 3.443/2026 manda somar CBS e IBS à base do ISS em 2027. Simples e ISS fixo ficam fora. Na prática, pesa a partir de 1º de março, quando começa a cobrança.",
+   "São Paulo: a prefeitura defende a mesma soma. A Justiça paulista tem decisões nos dois sentidos, e cada liminar vale só para a empresa que entrou com a ação.",
+   "CBS e IBS não têm valor fixo por médico: a sociedade fora do Simples paga 4,2% (conta nossa) sobre a receita a partir de março, além do ISS fixo.",
+   "A lei corta as alíquotas do ISS em 10%, 20%, 30% e 40%, ano a ano, de 2029 a 2032, mas não diz como aplicar isso ao valor fixo.",
+   "A favor das clínicas: o STF tirou o ISS da base do PIS e da Cofins (Tema 118, de 21/10/2026). Falta o tribunal definir desde quando a decisão vale."
   ],
-  "impacto": "Hospitais, clínicas cirúrgicas e laboratórios compram esses itens com carga menor. No regime regular, o IBS/CBS pago na compra vira crédito. Entidades filantrópicas com CEBAS-SUS compram com alíquota zero.",
-  "acao": "Revisar o cadastro de produtos (NCM) dos clientes hospitalares e laboratoriais para identificar o que está nos Anexos IV, XII e XIV. Conferir se os fornecedores destacam corretamente a redução. Para entidades CEBAS, verificar se a certificação está válida.",
-  "status": "em vigor",
+  "impacto": "Para a clínica com ISS de 5% sobre a receita, somar CBS e IBS à base custa R$ 210 a mais por R$ 100 mil faturados (conta nossa). Para a sociedade com ISS fixo, o peso vem da troca de PIS e Cofins de 3,65% por 4,2% em março e, principalmente, do IBS, que cresce a partir de 2029.",
+  "acao": "Separar os clientes por cidade e por tipo de ISS: fixo ou sobre a receita. No Rio e em São Paulo, simular março com CBS e IBS na base. Não tirar os impostos novos da base sem decisão judicial própria. Conferir as condições do ISS fixo: a equiparação hospitalar exige sociedade empresária e pode derrubar o ISS fixo (leitura nossa).",
+  "status": "em discussão",
   "fontes": [
    {
-    "nome": "LC 214/2025 – arts. 131, 133, 144 e 146 e Anexos IV, XII e XIV (Planalto)",
+    "nome": "LC 214/2025, arts. 508 e 543: redução e fim do ISS (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
    },
    {
-    "nome": "Gazeta do Povo",
-    "url": "https://www.gazetadopovo.com.br/economia/setor-farmaceutico-cita-risco-de-desabastecimento-e-pede-adiamento-da-reforma-tributaria/"
+    "nome": "STJ, Tema 1323: ISS fixo em sociedade limitada",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1323&cod_tema_final=1323"
    },
    {
-    "nome": "Panorama Farmacêutico",
-    "url": "https://panoramafarmaceutico.com.br/ministerio-da-saude-prepara-nova-lista-de-medicamentos-com-aliquota-zero/"
+    "nome": "Fecomércio-RJ: Rio inclui CBS e IBS na base do ISS (Resolução SMF 3.443/2026)",
+    "url": "https://fecomercio-rj.portaldocomercio.org.br/economia/rio-de-janeiro-inclui-ibs-e-cbs-na-base-de-calculo-do-iss/"
+   },
+   {
+    "nome": "Migalhas: TJSP afasta CBS e IBS da base do ISS de uma empresa",
+    "url": "https://www.migalhas.com.br/quentes/471008/desembargador-afasta-ibs-e-cbs-da-base-de-calculo-do-iss-de-empresa"
    }
   ],
-  "atualizadoEm": "2026-11-09"
+  "atualizadoEm": "2026-12-26"
  },
  {
-  "id": "planos-de-saude-operadoras-cooperativas",
-  "ordem": 6,
-  "titulo": "Regime específico dos planos de saúde e relação com operadoras e cooperativas",
-  "resumo": "As operadoras de planos de saúde têm regime próprio: pagam IBS/CBS com redução de 60% sobre a receita, descontados os custos assistenciais pagos aos prestadores. O prestador (clínica, hospital, laboratório) continua tributando a própria receita normalmente.",
+  "id": "dividendos-ir-minimo",
+  "publico": "médicos",
+  "titulo": "Lucro dos sócios: retenção de 10% e IR mínimo",
+  "resumo": "Desde 2026, a empresa que paga mais de R$ 50 mil de lucro no mês ao mesmo sócio retém 10% de imposto sobre o total, inclusive no Simples. Em 2027, quem teve renda acima de R$ 600 mil em 2026 calcula pela primeira vez o imposto mínimo na declaração. As regras detalhadas da Receita ainda não saíram.",
   "pontos": [
-   "Regime específico para seguradoras, administradoras de benefícios, cooperativas operadoras e demais operadoras (LC 214, arts. 234 a 243).",
-   "A base de cálculo da operadora é formada por prêmios e contraprestações recebidos, menos as indenizações pagas (custos assistenciais com prestadores e reembolsos), pelo regime de caixa (art. 235).",
-   "Alíquota igual à de referência com redução de 60% (art. 237). O adquirente do plano não toma crédito, salvo a empresa que paga plano a empregados por exigência de convenção ou acordo coletivo (art. 238, com redação da LC 227/2026).",
-   "As operadoras entregam a DeRE (Declaração de Regimes Específicos) e não destacam IBS/CBS em nota (FAQ DeRE da Receita). Os eventos de tabela da DeRE começaram em 01/10/2026; os eventos mensais começavam em 15/11/2026 (Ato Conjunto nº 4/2026); a 1ª entrega foi adiada para 15/12/2026, com competência de novembro (Ato Conjunto nº 7/2026).",
-   "Cooperativas (por exemplo, de trabalho médico) podem optar pelo regime específico do art. 271 da LC 214, com alíquota zero nas operações previstas em lei. A opção para 2027 ia até 31/10/2026 (novo fim: 15/12/2026, abaixo) e exige enviar a lista de cooperados (Orientação Conjunta RFB/CGIBS de 18/09/2026).",
-   "Leitura do art. 235: a operadora abate da base o valor pago ao prestador, qualquer que seja o regime dele. Por isso, nas receitas de convênio, o crédito não pesa como argumento para o prestador sair do Simples. Esta é uma análise do texto legal, sem ato oficial específico.",
-   "Em 10/11, a Receita e o CGIBS avisaram que o ambiente Beta da DeRE será atualizado em 11/11/2026, às 7h (CRC-MG, reproduzindo o comunicado).",
-   "Em 13/11/2026, o CGIBS divulgou a prorrogação da DeRE aprovada pelo Conselho Superior (Joinville/SC). Segundo CGIBS, Fazenda do RS e Contábeis, o Ato Conjunto RFB/CGIBS nº 7/2026 passou a 1ª entrega mensal de 15/11 para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027. Corrige a informação da manhã de que a entrega de 15/11 continuava de pé. Texto do ato não lido diretamente.",
-   "25/11/2026: segundo o NSC Total, liminar da 6ª Vara da Fazenda Pública do DF (22/10/2026) suspendeu o prazo de 31/10 de opção pelo regime específico para as cooperativas do Sistema OCB, até a publicação dos percentuais de crédito presumido de 2027, da revisão do regulamento do IBS e da resolução do Senado sobre a alíquota; depois, novo prazo de igual duração. Cooperativas fora da OCB seguem o prazo original. Decisão provisória, texto não lido.",
-   "30/11/2026: segundo a Fenacon, a Produção Restrita da DeRE passou a receber eventos transacionais (retorno D-9209), só para testes; envios não geram efeito fiscal e apenas a regra do campo de ambiente está ativa. A obrigação é das operadoras, não dos prestadores (Contábeis).",
-   "02/12/2026: segundo o Contábeis, o Ato Técnico Conjunto nº 13 (30/11/2026) aprovou a versão 1.4.0 da documentação técnica da DeRE, com documentação eletrônica interativa no portal do CGIBS. Texto do ato não lido.",
-   "02/12/2026: nota da Receita sobre o Decreto 13.194 e a Resolução CGIBS 23 informa que, em função de decisão judicial, a opção das cooperativas pelo regime específico termina em 15/12/2026. O Sistema OCB critica o decreto (segundo Canal Rural e Exame); nas cooperativas médicas, o ponto citado é a base de cálculo, sem detalhe. Texto do decreto não lido diretamente.",
-   "03/12/2026: segundo Gazeta do Povo e Sem Pauta News, a OCB diz que, para cooperativas de saúde, o decreto impede deduzir da base os repasses a médicos e dentistas cooperados; o governo afirma que não cria tributo nem aumenta a carga. Sem ato de ajuste; texto do decreto não lido diretamente.",
-   "DeRE: o ambiente Beta recebe os eventos mensais desde 04/12/2026; a 1ª entrega (novembro/2026) vence em 15/12 (Receita Federal).",
-   "09/12/2026: segundo Aqui Notícias e Exame, após conversas da OCB com o Executivo, a Receita reabriu o diálogo sobre os pontos contestados do Decreto 13.194 (para cooperativas de saúde, a não dedução dos repasses a médicos e dentistas cooperados). Sem acordo nem ato de ajuste; a Receita diz que não há aumento de carga.",
-   "DeRE: desde 10/12 os ambientes aceitam os códigos da versão 1.4.0 (87 de 759 códigos pedem atenção); plano de contas deve seguir uma única versão.",
-   "Segundo a imprensa (16/12), a Solução de Consulta Cosit nº 229/2026 diz que a reversão de provisões técnicas das operadoras não pode ser excluída da base do PIS/Pasep e da Cofins no regime cumulativo."
+   "A retenção pega o valor inteiro, não só o que passa: R$ 51 mil no mês geram R$ 5.100. Pagamentos da mesma empresa no mesmo mês se somam. O valor retido abate o imposto da declaração.",
+   "O imposto mínimo sobe de 0 a 10% entre R$ 600 mil e R$ 1,2 milhão de renda no ano e fica em 10% acima disso. Somam trabalho, lucros e a maior parte das outras rendas. Com R$ 900 mil, é de 5%.",
+   "Há desconto quando o imposto da empresa mais o do sócio passa de 34%. Clínica no Simples ou no Lucro Presumido costuma ficar abaixo disso e tende a não ter o desconto.",
+   "Lucro de 2025 aprovado até 31/12/2025 segue livre se for pago como combinado, até 2028. Aprovado em janeiro de 2026, depende de liminar que o plenário do STF ainda não confirmou.",
+   "Rendimento tributável de até R$ 5 mil por mês não paga IR. O desconto diminui até acabar em R$ 7.350.",
+   "Falta a norma final da Receita, que ouviu sugestões até 13/12/2026, e falta o STF julgar a retenção no Simples. Decisões que aliviam a faixa de R$ 50 mil a R$ 100 mil valem só para quem foi à Justiça."
   ],
-  "impacto": "A relação clínica–operadora não muda na forma de faturar, mas a nota passa a ter IBS/CBS, a glosa não paga sai da base do prestador e a operadora passa a controlar mais os documentos (manifestação do adquirente na NFS-e). Médicos cooperados e cooperativas médicas precisam decidir sobre o regime das cooperativas até 31/10/2026.",
-  "acao": "Para clientes que faturam a operadoras: revisar contratos e tabelas, alinhar o tratamento das glosas e avisar que a operadora poderá contestar a NFS-e. Para operadoras e cooperativas obrigadas à DeRE: programar a 1ª entrega mensal para 15/12/2026 (competência de novembro) e os eventos da alínea “c” para 15/02/2027, conferindo a data no Ato Conjunto nº 7. Para cooperativas do Sistema OCB, o prazo de opção está suspenso por liminar; confirmar o registro na OCB e acompanhar os atos pendentes.",
-  "status": "regulamentado",
-  "fontes": [
-   {
-    "nome": "LC 214/2025 – arts. 234 a 243 e 271 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
-   },
-   {
-    "nome": "Receita Federal – Perguntas frequentes DeRE",
-    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/dere/dere"
-   },
-   {
-    "nome": "Receita Federal – Orientação Conjunta RFB/CGIBS sobre cooperativas (18/09/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/orientacao-conjunta-rfb-cgibs"
-   },
-   {
-    "nome": "Ato Conjunto RFB/CGIBS nº 4/2026 (CGIBS)",
-    "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf"
-   },
-   {
-    "nome": "Receita Federal – Atualização do Ambiente Beta da DeRE",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/reforma-tributaria-atualizacao-do-ambiente-beta-da-dere"
-   },
-   {
-    "nome": "CGIBS – CGIBS aprova ajustes ao Regulamento do IBS e prorroga a DeRE (reunião em Joinville)",
-    "url": "https://www.cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville"
-   },
-   {
-    "nome": "Secretaria da Fazenda do RS – CGIBS aprova ajustes ao Regulamento e prorroga a DeRE por um mês",
-    "url": "https://fazenda.rs.gov.br/cgibs-aprova-ajustes-ao-regulamento-e-prorroga-a-dere-por-um-mes"
-   },
-   {
-    "nome": "Contábeis – IBS e CBS: Receita e CGIBS alteram prazos dos documentos fiscais",
-    "url": "https://www.contabeis.com.br/noticias/80858/ibs-e-cbs-receita-e-cgibs-alteram-prazos-dos-documentos-fiscais/"
-   },
-   {
-    "nome": "NSC Total: Justiça suspende prazo da reforma tributária para cooperativas escolherem alíquota zero em 2027",
-    "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/justica-suspende-prazo-da-reforma-tributaria-para-cooperativas-escolherem-aliquota-zero-em-2027"
-   },
-   {
-    "nome": "Fenacon – Recepção dos eventos transacionais na Produção Restrita da DeRE",
-    "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/"
-   },
-   {
-    "nome": "Contábeis – DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
-    "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
-   },
-   {
-    "nome": "Receita Federal: MF e CGIBS aperfeiçoam regulamento da CBS e do IBS",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
-   },
-   {
-    "nome": "Sem Pauta News: cooperativas consideram decreto uma ameaça",
-    "url": "https://sempauta.com.br/noticia/54195/reforma-tributaria-cooperativas-consideram-decreto-uma-ameaca-a-29-milhoes-de-pessoas-cooperadas.html"
-   },
-   {
-    "nome": "Receita Federal: DeRE Beta recebe eventos mensais",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
-   },
-   {
-    "nome": "Aqui Notícias – OCB negocia mudanças com a Receita",
-    "url": "https://aquinoticias.com/aqui-negocios/aqui-negocios/regras-da-reforma-tributaria-colocam-cooperativas-em-alerta-e-ocb-negocia-mudancas-com-receita/"
-   },
-   {
-    "nome": "Fenacon (nota CGIBS/Receita)",
-    "url": "https://fenacon.org.br/reforma-tributaria/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0/"
-   },
-   {
-    "nome": "Brasil 247 - Reversão de provisões dos planos de saúde no PIS e Cofins",
-    "url": "https://www.brasil247.com/economia/receita-federal-inclui-reversao-de-provisoes-dos-planos-de-saude-no-calculo-de-pis-e-cofins/"
-   }
-  ],
-  "atualizadoEm": "2026-12-16"
- },
- {
-  "id": "simples-nacional-ibs-cbs",
-  "ordem": 7,
-  "titulo": "Simples Nacional: IBS/CBS dentro ou fora do DAS",
-  "resumo": "A partir de 2027, a empresa do Simples pode continuar pagando IBS/CBS dentro do DAS ou optar por recolhê-los fora, no regime regular (o chamado Simples híbrido). A opção para o 1º semestre de 2027 vai até 30/10/2026, e há nova janela em março de 2027 para o 2º semestre.",
-  "pontos": [
-   "Resolução CGSN nº 194 (DOU de 28/09/2026): opção pelo Simples para 2027 de 01/09 a 15/10/2026 (já encerrada); regularização de pendências até 30/10/2026; opção pelo regime regular de IBS/CBS (janeiro a junho de 2027) de 01/09 a 30/10/2026; cancelamentos de 03/11 a 20/12/2026.",
-   "Segunda janela: de 1º a 31/03/2027, para o 2º semestre de 2027, com cancelamento até 31/05 (Receita Federal, notícia de 11/08/2026 sobre as Resoluções CGSN 190 e 191).",
-   "Quem opta pelo regime regular deixa de pagar CBS/IBS no DAS e passa a apurá-los pelas regras próprias, com débitos e créditos. Os valores de CBS/IBS pagos por fora não entram na receita bruta do Simples.",
-   "A partir de 2027 o regime de caixa deixa de existir no Simples: a base mensal passa a ser a receita faturada, em regra na emissão do documento fiscal (Receita, 14/08/2026).",
-   "Sublimite de R$ 3,6 milhões passa a considerar o IBS, além de ICMS e ISS; a Defis passa a ser informada no PGDAS-D, de janeiro a março.",
-   "Em 16/10/2026 a Receita contava 917.331 pedidos de opção pelo regime regular de IBS/CBS.",
-   "Em 29/10/2026 a Receita informou 1.000.142 optantes pelo regime regular de IBS/CBS; o prazo de 30/10 não seria prorrogado e o cancelamento vai até 20/12/2026.",
-   "PLP 108/2021: o relator diz ter compromisso do presidente da Câmara para votar em novembro tetos de R$ 870 mil (ME) e R$ 8,7 milhões (EPP), de forma gradual até 2029; ainda sem votação marcada.",
-   "Em 11/11, segundo BPMoney, a Receita anunciou adiar para março de 2027 a exigência de NF-e e NFC-e no novo modelo para o Simples que vende mercadorias; a NFS-e de serviços não muda. Ainda sem ato oficial.",
-   "Em 13/11/2026 a Receita informou que o PGDAS-D foi atualizado para a reforma a partir dos períodos 11/2026 e 12/2026: competência obrigatória em 2027, folha de 12 meses (FS12) obrigatória e Defis dentro do PGDAS-D, de janeiro a março.",
-   "Em 18/11/2026 a Receita informou 657.355 pedidos de opção pelo Simples (376.551 deferidos, 280.804 indeferidos) e 1.090.080 pelo regime regular de IBS/CBS; 30.370 cancelamentos do regime regular até então.",
-   "24/11/2026: Resolução CGSN nº 196 (de 16/11) reescreve os Anexos I a V com IBS e CBS para 2027, reconhece a receita na emissão do documento fiscal, leva à apuração de dezembro/2026 os valores não recebidos do regime de caixa, exige separar a receita de contratos públicos e faz prevalecer o PGDAS-D em divergência com os documentos fiscais (Receita, Atlas Público).",
-   "03/12/2026: o módulo de Receitas Brutas Anteriores do PGDAS-D permite conferir receita e folha de dez/2025 a nov/2026 até 20/12/2026 (roteiro da Receita de 1º/12); correções de dados vindos do PGDAS-D exigem retificar a declaração.",
-   "03/12/2026: segundo Mixvale e Contábeis, novos regulamentos vedam a volta ao DAS (para IBS/CBS) de quem recebeu ressarcimento de créditos no ano corrente ou no anterior (art. 40-E); o cancelamento da opção pelo regime regular segue até 20/12/2026.",
-   "Em dezembro de 2026 a Receita informou 657.355 opções pelo Simples, das quais 376.551 deferidas e 280.804 indeferidas; 1.090.080 opções pelo regime regular de IBS/CBS; cancelamento até 20/12.",
-   "15/12/2026: a Receita divulgou a documentação da nova API do PGDAS-D, que entra em produção em 01/02/2027, para o período de janeiro/2027.",
-   "Em 16/12, o Conjur noticiou o ADI RFB nº 10/2026: optantes do Simples no regime regular de CBS têm direito ao crédito presumido sobre o estoque de 01/01/2027. Também em 16/12, a Folha noticiou que Comsefaz e CNM criticam o substitutivo do PLP 108 (teto da ME a R$ 410 mil em jul/2027; perda de R$ 50 bilhões por ano segundo a Fazenda).",
-   "17/12/2026: Durigan estima até R$ 100 bilhões por ano de perda com teto de R$ 7 milhões (relator: pouco mais de R$ 20 bilhões); PLP 108/2021 foi pautado na Câmara sem votação e o governo ameaça vetar sem compensação (Gazeta Mercantil, InfoMoney).",
-   "Câmara tirou da pauta o PLP 108 (teto de R$ 7 milhões), sem data nova, segundo A Crítica (18/12/2026); Durigan estima custo de até R$ 100 bi por ano.",
-   "Segundo reportagens (Facesp, Metrópoles), em 17/12/2026 Motta adiou para 2027 a votação do teto do Simples (PLP 108/2021); o relator não foi reeleito. Sem ato oficial.",
-   "Segundo o InvestNews (apuração jornalística), cerca de 37% dos optantes pelo regime regular (368.799 pedidos até 15/12) cancelaram a opção; o prazo terminou em 20/12.",
-   "22/12: o relator do PLP 108/2021, Jorge Goetten, diz que o impacto do novo teto seria de R$ 20 a 30 bilhões, contra até R$ 100 bilhões da Fazenda (SBT News); texto fica para 2027, sem ato oficial.",
-   "Resolução CGSN nº 199 (DOU 22/12/2026, vigência 01/01/2027): ajuste da apuração assistida de IBS e CBS quando os documentos fiscais estiverem errados ou ausentes (art. 144-I da Resolução CGSN 140), segundo o Contábeis.",
-   "MEI: com salário mínimo de R$ 1.743, o INSS do DAS-MEI vai a R$ 87,15 em 2027; R$ 1 fixo de CBS/IBS some-se a isso, mas, segundo o Seu Dinheiro, só aparece na guia a partir do vencimento de abril/2027 (estimativa da imprensa, sem ato oficial)."
-  ],
-  "impacto": "Para a clínica do Simples que atende principalmente pacientes pessoa física e operadoras, sair do DAS tende a trazer pouco benefício de crédito ao tomador e mais trabalho. Para quem presta a empresas do regime regular (hospitais, medicina do trabalho para empresas), o crédito integral pode fazer diferença no preço. O fim do regime de caixa antecipa o imposto de quem fatura e só recebe depois (convênios com prazo longo).",
-  "acao": "Até 30/10/2026, simular para cada cliente do Simples as duas opções (DAS × regime regular), olhando o perfil dos tomadores, a margem e as compras com crédito. Registrar a decisão por escrito com o cliente. Ajustar o fluxo de caixa de 2027 de quem hoje usa regime de caixa. Lembrar da janela de cancelamento de 03/11 a 20/12/2026.",
-  "status": "regulamentado",
-  "fontes": [
-   {
-    "nome": "Receita Federal – Simples Nacional 2027: novos prazos (29/09/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade"
-   },
-   {
-    "nome": "Receita Federal – CGSN atualiza regras do Simples para a Reforma (11/08/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo"
-   },
-   {
-    "nome": "Receita Federal – Regime de caixa deixa de ser utilizado no Simples (14/08/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/regime-de-caixa-deixa-de-ser-utilizado-na-apuracao-do-simples-nacional"
-   },
-   {
-    "nome": "Receita Federal – números de opções (16/10/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs"
-   },
-   {
-    "nome": "Manual da Opção pelo Regime Regular do IBS e da CBS no Simples Nacional",
-    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Manual%20op%C3%A7%C3%A3o%20regime%20regular%20IBS%20e%20CBS%20no%20Simples%20Nacional.pdf"
-   },
-   {
-    "nome": "Receita Federal – Mais de 1 milhão de contribuintes já optaram pelo regime regular (29/10/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs"
-   },
-   {
-    "nome": "Fenacon",
-    "url": "https://fenacon.org.br/noticias/votacao-de-novo-teto-do-simples-pode-ocorrer-ainda-em-2026-afirmam-deputados/"
-   },
-   {
-    "nome": "BPMoney – Receita adia para março de 2027 emissão de notas fiscais do Simples, exceto serviços",
-    "url": "https://bpmoney.com.br/economia/receita-adia-marco-2027-nota-fiscal-simples-nacional/"
-   },
-   {
-    "nome": "Receita Federal – PGDAS-D é atualizado para atender à Reforma Tributária a partir de novembro de 2026",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026"
-   },
-   {
-    "nome": "Receita Federal – números de opção (18/11/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs"
-   },
-   {
-    "nome": "Receita Federal – CGSN publica novas regras para o Simples e para a transição (24/11/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
-   },
-   {
-    "nome": "Receita Federal – Roteiro do Módulo de Receitas Brutas Anteriores",
-    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf"
-   },
-   {
-    "nome": "Mixvale – Decreto veda saída do Simples após ressarcimento de IBS e CBS",
-    "url": "https://www.mixvale.com.br/2026/12/03/decreto-veda-saida-do-simples-nacional-apos-ressarcimento-de-ibs-e-cbs/"
-   },
-   {
-    "nome": "Fenacon: Receita defere 376 mil pedidos de opção pelo Simples para 2027",
-    "url": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/"
-   },
-   {
-    "nome": "Receita Federal – documentação da nova API do PGDAS-D (15/12/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
-   },
-   {
-    "nome": "Conjur - Empresas do Simples têm direito a crédito presumido de CBS",
-    "url": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
-   },
-   {
-    "nome": "Folha (via Repórter PB) - Estados dizem que ampliação do Simples pode elevar IBS e CBS",
-    "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/16/estados-dizem-que-ampliacao-do-simples-nacional-pode-elevar-ibs-e-cbs/150976.html"
-   },
-   {
-    "nome": "Gazeta Mercantil: aumento do teto do Simples pode custar R$ 100 bilhões por ano",
-    "url": "https://gazetamercantil.com/aumento-teto-simples-nacional-impacto-100-bilhoes"
-   },
-   {
-    "nome": "InfoMoney: governo ameaça vetar aumento do teto para R$ 7 mi sem compensação",
-    "url": "https://www.infomoney.com.br/politica/simples-governo-ameaca-vetar-aumento-do-teto-para-r-7-mi-sem-compensacao-fiscal/"
-   },
-   {
-    "nome": "A Crítica: Motta adia votação do novo teto de R$ 7 milhões",
-    "url": "https://acritica.net/economia/simples-nacional-motta-adia-votacao-teto-7-milhoes-sem-data/"
-   },
-   {
-    "nome": "Facesp: votação do novo teto do Simples fica para 2027",
-    "url": "https://facesp.com.br/votacao-do-novo-teto-do-simples-nacional-fica-para-2027/"
-   },
-   {
-    "nome": "InvestNews: Quase 4 em cada 10 empresas desistem do Simples híbrido",
-    "url": "https://investnews.com.br/negocios/simples-hibrido-desistencia/"
-   },
-   {
-    "nome": "SBT News: Relator do novo Simples Nacional contesta impacto fiscal de R$ 100 bilhões",
-    "url": "https://sbtnews.sbt.com.br/noticia/economia/relator-do-novo-simples-nacional-contesta-impacto-fiscal-de-r-100-bilhoes"
-   },
-   {
-    "nome": "Contábeis - Resolução CGSN nº 199",
-    "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs"
-   },
-   {
-    "nome": "Seu Dinheiro",
-    "url": "https://www.seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov/"
-   },
-   {
-    "nome": "Agência Sebrae",
-    "url": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/"
-   }
-  ],
-  "atualizadoEm": "2026-12-25"
- },
- {
-  "id": "creditos-split-payment",
-  "ordem": 8,
-  "titulo": "Créditos e split payment",
-  "resumo": "No regime regular, o IBS/CBS pago nas compras vira crédito para abater do imposto devido, desde que o débito do fornecedor tenha sido extinto. O split payment, que separa o imposto no momento do pagamento, está em fase de testes técnicos desde 15/10/2026, sem efeito para os contribuintes.",
-  "pontos": [
-   "Crédito amplo das aquisições, com exceções da lei. O crédito corresponde ao IBS/CBS destacado no documento fiscal e efetivamente extinto. A regra vale também para compras de fornecedor do Simples Nacional (Decreto 12.955/2026, art. 47, §§ 2º e 3º; LC 214, art. 47).",
-   "Operações com alíquota reduzida, como a saúde, não obrigam a estornar créditos, salvo previsão expressa (Decreto 12.955, art. 47, § 6º).",
-   "Plano de saúde pago a empregados por exigência de convenção ou acordo coletivo gera crédito para a empresa do regime regular (LC 214, art. 238, parágrafo único).",
-   "Split payment previsto na LC 214, arts. 31 a 35, com procedimento padrão e simplificado incluídos pela LC 227/2026.",
-   "Comunicado da Receita de 30/09/2026: testes de integração dos prestadores de serviços de pagamento (PSP) com a Plataforma Pública a partir de 15/10/2026, em ambiente controlado e sem transações definitivas.",
-   "O Manual de Tempos v1.0.1 (CGIBS/RFB) trata da Fase 1 do split payment, \"B2B Opcional\". A data de obrigatoriedade geral não foi confirmada em ato oficial.",
-   "Segundo o Conjur (04/11), o split payment não começa em janeiro de 2027; ApA-e e RAD (opcional) funcionam desde janeiro.",
-   "Segundo o Mix Vale e o Contábeis (20/11), o crédito presumido de CBS sobre o estoque de abertura (01/01/2027) deve ser escriturado uma única vez no F150 da EFD-Contribuições, até 30/06/2027, e usado em 12 parcelas mensais; passado o prazo, o direito se perde.",
-   "Receita prepara norma para usar créditos judiciais de PIS/Cofins (decisões definitivas a partir de 2027) e créditos de IPI na compensação da CBS; ainda sem ato publicado (Contábeis e TAGD, 19/11/2026).",
-   "Segundo o Atlas Público (11/12/2026; confira no DOU), a IN RFB 2.355 cria o Pedido de Utilização de Crédito (PUC), no PER/DCOMP Web, para usar saldos de PIS/Cofins existentes em 31/12/2026 contra a CBS; um pedido por trimestre, e o pedido sozinho não quita a CBS.",
-   "Segundo o Senado (16/12/2026), o Plenário aprovou o PLP 45/2026 (54 a 12), que deixa filantrópicas imunes de saúde, educação e assistência recuperarem os créditos de IBS/CBS das compras; o texto vai à Câmara, ainda sem ato oficial.",
-   "Segundo o Conjur (17/12), o Parecer Cosit nº 23/2026 diz que a CBS só pode ser quitada com créditos da própria CBS e créditos escriturais de PIS/Cofins; indébitos e créditos judiciais não valeriam. Tributaristas contestam, pois o parecer não vincula os contribuintes.",
-   "21/12/2026: Ato Técnico Conjunto nº 17 aprova nova documentação técnica da Plataforma Pública do Split Payment (Atlas Público).",
-   "23/12/2026: como o split payment ainda não está disponível nos bancos, Receita e CGIBS recomendam que as empresas paguem o tributo por conta própria até lá (comunicado conjunto, segundo o Times Brasil)."
-  ],
-  "impacto": "Hospitais e clínicas do regime regular poderão abater o IBS/CBS de aluguel, energia, equipamentos, materiais e serviços terceirizados, o que muda a conta de quem tem muitos insumos. Com o split payment, parte do valor recebido por cartão ou Pix poderá chegar já sem o imposto, o que afeta o caixa.",
-  "acao": "Levantar os principais fornecedores dos clientes do regime regular e o regime de cada um (Simples ou regular), para estimar os créditos de 2027. Acompanhar o cronograma do split payment e orientar os clientes a confirmar com os adquirentes e bancos quando a separação automática começará.",
-  "status": "regulamentado",
-  "fontes": [
-   {
-    "nome": "LC 214/2025 – arts. 31 a 35 e 47 e seguintes (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
-   },
-   {
-    "nome": "Decreto nº 12.955/2026 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
-   },
-   {
-    "nome": "Receita Federal – Comunicado sobre testes do split payment (30/09/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/comunicado-5"
-   },
-   {
-    "nome": "CGIBS/RFB – Split Payment Manual de Tempos v1.0.1",
-    "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24100954-split-payment-manual-de-tempos-v1-0-1.pdf"
-   },
-   {
-    "nome": "Conjur",
-    "url": "https://conjur.com.br/2026-nov-04/reforma-tributaria-split-payment-ainda-nao-mas-apa-e-e-rad-ja-funcionarao-em-janeiro/"
-   },
-   {
-    "nome": "Mix Vale: EFD-Contribuições, estoque da CBS até 30/06/2027",
-    "url": "https://www.mixvale.com.br/2026/11/20/efd-contribuicoes-estoque-da-cbs-deve-ser-transmitido-ate-30-de-junho-de-2027/"
-   },
-   {
-    "nome": "Contábeis: Receita prepara IN para compensação de créditos de PIS e Cofins na CBS",
-    "url": "https://www.contabeis.com.br/noticias/78967/receita-prepara-in-para-compensacao-de-creditos-de-pis-e-cofins-na-cbs"
-   },
-   {
-    "nome": "Atlas Público – Receita cria pedido para usar créditos de PIS e Cofins",
-    "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214"
-   },
-   {
-    "nome": "Senado Notícias – Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
-   },
-   {
-    "nome": "Conjur – Receita veda quitação de CBS com créditos judiciais de PIS/Cofins",
-    "url": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/"
-   },
-   {
-    "nome": "Atlas Público: nova documentação técnica da Plataforma Pública do Split Payment",
-    "url": "https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica-113267"
-   },
-   {
-    "nome": "Times Brasil: Receita detalha regras após o adiamento",
-    "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-receita-detalha-regras-para-empresas-apos-adiamento-da-cobranca-de-novos-impostos/"
-   }
-  ],
-  "atualizadoEm": "2026-12-24"
- },
- {
-  "id": "sociedades-uniprofissionais-iss-fixo",
-  "ordem": 9,
-  "titulo": "Sociedades uniprofissionais e o fim do ISS fixo",
-  "resumo": "O ISS fixo por profissional das sociedades uniprofissionais médicas continua enquanto o ISS existir. Ele será reduzido entre 2029 e 2032 e acaba em 2033. O IBS/CBS não tem regime fixo por profissional: a sociedade médica pagará sobre a receita, com a redução de 60% da saúde.",
-  "pontos": [
-   "O ISS (e com ele o regime fixo municipal) segue até 2028; de 2029 a 2032 as alíquotas caem para 9/10, 8/10, 7/10 e 6/10; em 2033 o ISS é extinto (ADCT, arts. 128 e 129, pela EC 132/2023).",
-   "A LC 214/2025 não traz regime de valor fixo para sociedades de profissionais no IBS/CBS. Quem está no regime regular paga sobre o valor de cada operação.",
-   "A redução de 30% para sociedades de profissões intelectuais (art. 127) não inclui médicos. Para eles vale a redução de 60% dos serviços de saúde do Anexo III (art. 130), sem as exigências societárias do art. 127.",
-   "Na prática, a sociedade uniprofissional médica no Lucro Presumido passa a ter, a partir de 2027, CBS sobre a receita (no lugar de PIS/Cofins) somada ao ISS fixo até 2028, e depois IBS crescente."
-  ],
-  "impacto": "Sociedades médicas que hoje pagam pouco ISS por causa do regime fixo tendem a ter aumento de carga no consumo ao longo da transição, principalmente a partir de 2029, quando o IBS cresce e o ISS fixo encolhe. Para elas, o benefício do ISS fixo vai diminuindo até sumir.",
-  "acao": "Identificar os clientes com ISS fixo (sociedades uniprofissionais) e simular a carga em 2027, 2029 e 2033. Rever preços e contratos de longo prazo e avaliar a reorganização societária, ligada também ao tópico de dividendos.",
-  "status": "em vigor",
-  "fontes": [
-   {
-    "nome": "Emenda Constitucional nº 132/2023 – ADCT arts. 125 a 129 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
-   },
-   {
-    "nome": "LC 214/2025 – arts. 127 e 130 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
-   }
-  ],
-  "atualizadoEm": "2026-10-18"
- },
- {
-  "id": "medico-pessoa-fisica",
-  "ordem": 10,
-  "titulo": "Médico pessoa física: quando é contribuinte de IBS/CBS",
-  "resumo": "O médico autônomo (PF) que presta serviços de forma habitual ou profissional é contribuinte de IBS/CBS, salvo se for nanoempreendedor (receita abaixo de 50% do limite do MEI). O Decreto 13.075/2026 adiou para 01/01/2027 a obrigação de a PF contribuinte se inscrever no CNPJ e emitir documento fiscal.",
-  "pontos": [
-   "É contribuinte quem fornece de forma habitual, profissional ou em volume que caracterize atividade econômica, mesmo que a profissão não seja regulamentada (LC 214, art. 21).",
-   "O nanoempreendedor, pessoa física com receita bruta inferior a 50% do limite de adesão ao MEI que não tenha aderido ao MEI, não é contribuinte (LC 214, art. 26, IV).",
-   "O Decreto 13.075, de 21/07/2026 (DOU de 22/07/2026), alterou o Regulamento da CBS: inscrição no CNPJ e emissão de documentos fiscais pela PF contribuinte ou responsável só a partir de 01/01/2027.",
-   "O serviço médico prestado pela PF também tem a redução de 60% quando está no Anexo III.",
-   "Em 23/10/2026 a Receita divulgou medidas para nanoempreendedores e MEIs; segundo a imprensa contábil, o Decreto 13.140/2026 e a Resolução CGSN 195/2026 dispensam o nanoempreendedor de CNPJ e de nota fiscal eletrônica ligada aos novos tributos. Conferir o texto das normas.",
-   "30/11/2026: o ADE Cocad nº 96 criou a natureza jurídica 413-8 no CNPJ para pessoas físicas obrigadas à inscrição só por CBS/IBS (Atlas Público, Legisweb). As notícias não citam médicos; conferir no ato se o médico PF contribuinte se enquadra.",
-   "01/12/2026: a Receita informou a disponibilização de funcionalidades para PFAE; pela página oficial do CNPJ da Pessoa Física, a primeira versão do aplicativo (a partir de 30/11) faz inscrição e alteração de autônomos e profissionais liberais, com Gov.br; a segunda versão trará baixa, consultas e comprovantes. A inscrição não transforma a PF em empresa.",
-   "Segundo o Moon BH (07/12/2026), a Fhemig (MG) já exige CNPJ de médicos autônomos em editais de plantão de dezembro; informação de imprensa, sem o texto dos editais.",
-   "15/12/2026: a Receita publicou página orientativa do CNPJ da pessoa física, com guia interativo 'Preciso de CNPJ?'; inscrição disponível desde 30/11 e obrigatória em 01/01/2027 para quem se enquadra (Receita Federal e prefeituras).",
-   "22/12/2026: segundo o Contadores.cnt.br e o CRMV-MG, com o adiamento do acordo do STF a inscrição no CNPJ técnico passaria de 01/01/2027 para 01/03/2027; a Receita ainda não publicou ato e o acordo aguarda julgamento no plenário físico do STF."
-  ],
-  "impacto": "Médicos que atendem como autônomos (carnê-leão) com receita relevante passarão a ter CNPJ para IBS/CBS, a emitir nota e a apurar os tributos a partir de 2027, além do IR. Isso muda a comparação entre atuar como PF ou como PJ.",
-  "acao": "Listar os clientes médicos PF com receita de autônomo e estimar se passam do limite de nanoempreendedor. Preparar a inscrição e a emissão de documentos para janeiro de 2027 e reavaliar a migração para PJ.",
-  "status": "regulamentado",
-  "fontes": [
-   {
-    "nome": "LC 214/2025 – arts. 21 e 26 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
-   },
-   {
-    "nome": "Decreto nº 13.075/2026 – publicação original (Câmara dos Deputados, Legislação Informatizada)",
-    "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13075-21-julho-2026-799662-publicacaooriginal-180556-pe.html"
-   },
-   {
-    "nome": "Decreto nº 12.955/2026, com alterações (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
-   },
-   {
-    "nome": "Receita Federal – Novas medidas simplificam obrigações para nanoempreendedores e MEIs (23/10/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/novas-medidas-simplificam-obrigacoes-da-reforma-tributaria-para-nanoempreendedores-e-meis"
-   },
-   {
-    "nome": "Atlas Público – Receita cria a natureza jurídica 413-8 no CNPJ",
-    "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-no-cnpj-a-natureza-juridica-413-8-para-106115"
-   },
-   {
-    "nome": "Receita Federal – RFB disponibiliza funcionalidades para PFAE (01/12/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
-   },
-   {
-    "nome": "Moon BH: Fhemig já exige novo CNPJ de médicos autônomos",
-    "url": "https://moonbh.com.br/capital-m/2026/12/07/fhemig-exige-novo-cnpj-medicos-autonomos-plantoes/"
-   },
-   {
-    "nome": "Receita Federal – página orientativa sobre o CNPJ técnico (15/12/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
-   },
-   {
-    "nome": "Contadores.cnt.br: Com adiamento da reforma, CNPJ técnico passa a valer em 1º de março de 2027",
-    "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/com-adiamento-da-reforma-cnpj-tecnico-passa-a-valer-em-1o-de-marco-de-2027.html"
-   }
-  ],
-  "atualizadoEm": "2026-12-22"
- },
- {
-  "id": "aliquota-referencia-2027",
-  "ordem": 11,
-  "titulo": "Alíquota de referência da CBS para 2027",
-  "resumo": "Fixada em 10,5% pela Resolução do Senado nº 61/2026 (publicada no DOU em 11/12; TCU: 11,3%). A redução de 60% da saúde incide sobre essa referência (perto de 4,2%, conta nossa).",
-  "pontos": [
-   "Na LC 214 (art. 349, § 1º), o TCU envia os cálculos até 15/09 e o Senado fixa até 31/10 do ano anterior. O Decreto 12.955/2026 (art. 590, § 2º) prorroga esses prazos em 45 dias em 2026, o que leva a 30/10 e 15/12.",
-   "Se o Senado não fixar a alíquota a tempo, vale a alíquota calculada pelo TCU (LC 214, art. 349, § 2º).",
-   "As alíquotas de referência do IBS só serão fixadas para 2029 a 2033; em 2027 e 2028 o IBS é de 0,1% no total.",
-   "O TCU fixou também redutor de cerca de 44,2% para compras da administração pública direta, autarquias e fundações.",
-   "É alíquota de referência: não é necessariamente o percentual efetivamente cobrado em cada operação.",
-   "Segundo o InfoMoney (31/10/2026), Eduardo Braga (MDB-AM) será relator da resolução na CAE do Senado; o debate deve começar em 11/11, com convite a Dario Durigan e Vital do Rêgo. Ainda sem ato oficial do Senado.",
-   "Segundo cálculo da Folha (via Diário do Comércio e Contábeis, 01/11/2026), a alíquota de 11,3% eleva a carga federal sobre o consumo: a diferença seria de R$ 45 a quase R$ 50 bilhões, por mudança no período de referência que tira o efeito da decisão do STF de 2021; para manter a arrecadação dos dez anos até 2024 bastariam 10,3%. Ainda sem ato oficial.",
-   "Em 02/11, segundo a imprensa, a Frente Parlamentar do Empreendedorismo pediu ao Senado que rejeite os 11,3% (setor esperava cerca de 9%) e a oposição disse que atuará para reduzir o percentual; ainda sem proposta formal.",
-   "Em 03/11, segundo o InfoMoney, o relator Eduardo Braga disse discordar dos 11,3% (esperava 8% a 9%) e que o TCU enviará os estudos ao Senado em 10/11. Ainda sem proposta formal de alíquota; sem resolução, vale o número do TCU.",
-   "Em 03/11, segundo Metrópoles e Brasil 247, Durigan disse que o TCU apresentou teto de 11,3% e média de cerca de 8,5%, que reduzir a alíquota depende de revisar exceções (discussão a partir de 2027) e que o Senado não pode cortar incentivos já previstos na Constituição antes de 2027. A bancada do agro (FPA) rejeita mudanças. Segundo o Senado, a meta é concluir a votação dos textos prioritários até 17/12. Tudo ainda sem ato oficial.",
-   "CNC estima (estudo próprio, sem metodologia divulgada) alta de até 54,3% na carga de segmentos de serviços com a CBS de 11,3% (04/11).",
-   "Em 04/11, segundo Senado Notícias e Reforma Tributária.com, a CAE aprovou audiência pública sobre o cálculo da CBS (REQ 107/2026, Izalci Lucas); a imprensa cita audiências em 10 ou 11/11 e possível adiamento do prazo do Senado até 22/12. No mesmo dia, OAB e CNI pediram adiar a CBS para 2028 e foi protocolada PEC nesse sentido (exigiria 3/5 das duas Casas antes de 01/01/2027); a Fazenda é contra. Tudo sem ato oficial.",
-   "Em 09/11, segundo estudo da Roit citado pela imprensa (Brasil em Folhas, InfoMoney), a alíquota de 11,3% daria à União cerca de R$ 784 bilhões em 2027 contra R$ 636,8 bilhões no projeto de orçamento (R$ 147 bilhões a mais); a Roit propõe alíquota que resultaria em R$ 9.800 por R$ 100 mil de base. Estimativa privada, sem ato oficial.",
-   "Em 10/11, segundo Brasil 247 e Contábeis, a CNI contestou o período do cálculo do TCU (2012 a 2021) e propôs dados mais recentes, que reduziriam a CBS para 10,3% (outras reportagens citam 10,8%). Segundo o Jornal Opção, o senador Izalci Lucas apresentou projeto de lei complementar para reduzir a alíquota quando a arrecadação federal superar o teto da reforma. Tudo sem ato oficial.",
-   "Em 10/11, segundo o Senado Notícias, o TCU entregou o acórdão (11,3%) ao Senado; o prazo para fixar a alíquota segue 15/12. Segundo O Povo, a sessão da CAE com Durigan e o presidente do TCU foi marcada para 17/11, não 11/11. Também em 10/11, segundo a Agência Brasil, deputados admitiram rever isenções se o IVA passar de 26,5% e descartaram adiar a reforma. Tudo sem ato oficial.",
-   "Em 11/11, segundo Metrópoles e BPMoney, o secretário da Receita disse que sem as isenções a alíquota média seria de cerca de 8,5% e que reduzir os 11,3% exigiria rever benefícios e alíquotas reduzidas. Segundo a imprensa, a CAE ouve Durigan e o TCU em 17/11 e FGV e OAB em 18/11. Ainda sem ato oficial.",
-   "Em 11/11 o TCU também recomendou à Receita e à Fazenda priorizar as normas críticas da CBS e um plano com marcos para o split payment (O Povo). CAE ouve Durigan, Receita e TCU em 17/11 e especialistas em 18/11; se o Senado não votar até 15/12, vale a alíquota do TCU (segundo a imprensa).",
-   "16/11: Tarcísio pede ao Senado que reduza a CBS de 11,3%; Tereza Cristina diz que a alíquota pode mudar, mas não vê adiamento (Exame, Seu Dinheiro; sem ato oficial).",
-   "17/11: na CAE, segundo a CNN Brasil, Durigan defendeu rever isenções e regimes diferenciados para reduzir a CBS em 2028, repetiu a média de 8,5% e o presidente do TCU atribuiu o 11,3% às exceções da lei; sem resolução até 15/12 vale o cálculo do TCU. Segunda audiência (especialistas) em 18/11. Ainda sem ato oficial do Senado.",
-   "18/11: na CAE de 17/11, segundo o Senado Notícias e a Agência Brasil, o relator Braga questionou a diferença para os 9,21% estimados antes pelo governo, pediu os critérios técnicos do TCU (sob sigilo) e preparou projeto de lei complementar com verificação anual da alíquota; Renan Calheiros criticou o adiamento da reforma. A segunda audiência (FGV e OAB) é em 18/11; sem data de votação em plenário; sem resolução até 15/12 vale o 11,3% do TCU. Ainda sem ato oficial.",
-   "19/11: após a 2ª audiência, segundo a Money Times, a CAE aprovou requerimento de Braga pedindo ao TCU estudos, metodologias e atas, e à Fazenda informações; Braga pediu simulações com 12,5%, 11% e 10%; especialistas apresentaram 8,62%, 10,3% e 10,91% (cálculos próprios); OAB pediu adiar a reforma. Ainda sem ato oficial.",
-   "Em 18-19/11, segundo a Agência Brasil, a OAB disse na CAE que o cálculo da CBS é uma \"caixa preta\" e pediu adiar as etapas de 2027 para 2028; Durigan rejeitou o adiamento. Ainda sem ato oficial.",
-   "23/11: segundo Canal Rural e Terra, Durigan disse esperar a definição da alíquota da CBS em cerca de duas semanas, recomendou a Braga não mudar o método do TCU e prevê poucas mudanças no percentual. Em 24/11 há audiência na CFT da Câmara sobre os 11,3%. Ainda sem ato oficial.",
-   "24/11: na audiência da CFT da Câmara, segundo ND Mais e Congresso em Foco, indústria, comércio e agro contestaram os 11,3%; o secretário do TCU disse que o tribunal não escolheu o percentual nem recomendou necessariamente que o Senado o adote. Ainda sem ato oficial.",
-   "Em 24/11, segundo a imprensa, frentes parlamentares levaram ao Senado três notas técnicas com alíquota entre 8,6% e 10,5% (diferença no hiato de conformidade: TCU usa 15,9%); Braga pediu à consultoria simulações com 12,5%, 11% e 10%. Ainda sem ato oficial.",
-   "Em 25/11, segundo o Jornal de Brasília e a Folha, CNA, CNC e CNT pediram ao STF o adiamento da cobrança efetiva da CBS e do IBS de janeiro de 2027, alegando prazo insuficiente (antecedência de 90 dias). Sem decisão do STF e sem ato oficial; a Receita mantém janeiro de 2027.",
-   "26/11: a IFI (órgão do Senado) entregou a Braga nota técnica: sem as exceções da lei a CBS seria de 7,0% (as exceções somam 4,3 pontos, 1,9 dos alimentos); com a regra atual de exclusão do ICMS da base na média 2012-2021, 10,78% (10,55% a 11,12%). A IFI diz que são cenários, não proposta. Também em 26/11, Braga defendeu medir o hiato de conformidade a cada trimestre e falou em concluir o texto até 9/12 (fontes variam), e as frentes parlamentares defenderam na Fazenda CBS abaixo de 11,3% (Senado Notícias, DGABC, O Antagonista). Sem ato oficial.",
-   "Segundo Contábeis e Mix Vale, o CGIBS calculou cerca de 12,3% para a CBS sem a premissa de redução da sonegação, contra 11,3% do TCU; o Senado decide até 15/12 e o relator Braga mira votar até 9/12.",
-   "01/12/2026: segundo o Estadão (via Terra) e o Brasil 247, Braga tende a adotar o estudo do TCU com um 'freio de arrumação': Receita, Fazenda e TCU informariam à CAE o hiato de conformidade a cada trimestre, o que poderia levar a ajustes; ele questiona a anualidade. Relatório citado para 9/12 e decisão até 14/12 ou 15/12 (fontes variam). Ainda sem ato oficial.",
-   "01/12/2026: segundo Times Brasil, Forbes Brasil e Portal IN (nota técnica da IFI de 26/11), das exceções que somam 4,3 pontos na CBS, serviços e dispositivos de saúde respondem por 0,44 ponto (medicamentos 0,55; alimentos 1,9). São cenários da IFI, sem ato oficial.",
-   "01/12/2026: segundo JOTA e Contábeis, Braga prevê recalcular a CBS com foco no hiato de conformidade de 15,9% do TCU e aprovar até 9/12; a resolução teria revisão trimestral e, pelos cenários da IFI, a alíquota ficaria entre 11,03% e 11,42%. Prazo formal: 15/12 (Agência Senado). Ainda sem ato oficial.",
-   "02/12/2026: segundo Mix Vale, Brasil 247 e Agora Litoral, o TCU homologou por unanimidade a metodologia da CBS de 2028 e do redutor de compras públicas (mesma estrutura de 2027, com ajustes sobre evasão); sem número de 2028 e sem acórdão publicado ainda. A alíquota de 2027 segue em 11,3% até a resolução do Senado (15/12). Ainda sem ato oficial do Senado.",
-   "04/12/2026: segundo o Senado Notícias, a CAE pôs o cálculo da alíquota da CBS como primeiro item da pauta de 8/12, às 10h; o relator Braga ainda não apresentou parecer e, depois da CAE, a definição vai ao Plenário. Prazo formal: 15/12; sem resolução vale o 11,3% do TCU (segundo a imprensa). Ainda sem ato oficial do Senado.",
-   "Segundo o IBPT (estudo com a PriceTax, 07/12/2026), a CBS não precisa passar de 9,53% para manter a arrecadação; a CAE do Senado tem a votação na pauta de 8/12, às 10h. Ainda sem ato oficial.",
-   "08/12/2026: segundo o Senado Notícias e o InfoMoney, a CAE adiou para 9/12, às 12h, o relatório de Braga, que quer mais tempo com a Fazenda sobre a base do TCU; ele defende cerca de 10%. Prazo formal: 15/12; sem resolução vale o 11,3%. Ainda sem ato oficial.",
-   "09/12/2026: segundo Brasil 247 e Tribuna do Sertão, Durigan disse que o governo chega a 'entendimentos comuns' com Braga (carga efetiva média de 8,5%); a CAE analisa o relatório às 12h de 9/12. O governo defende 11,3% e Braga cerca de 10%. Segundo a Folha, um assessor da Fazenda disse que o Senado pode fazer duas mudanças que reduzem a alíquota. Resultado da votação não publicado até esta pesquisa; ainda sem ato oficial.",
-   "09/12/2026: segundo o Senado Notícias e a Exame, a CAE aprovou o relatório de Braga que fixa a CBS de 2027 em 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% (TCU: 15,9%), só dados de 2024 e desconto de 39,6% nas compras públicas (antes 44,2%); alíquota média efetiva de 7,1% na cesta padrão. Urgência aprovada para o Plenário; falta a votação em Plenário, e sem resolução até 15/12 vale o 11,3%.",
-   "10/12/2026: segundo o Senado Notícias e a Agência Brasil, o Plenário aprovou em 9/12, em votação simbólica, a CBS de 10,5% para 2027; alíquota-padrão efetiva de 10,4% (0,1 ponto vai ao IBS de teste); texto vai à promulgação. Com a redução de 60%, a saúde ficaria perto de 4,2% (conta nossa).",
-   "14/12/2026: segundo a IOB, a resolução foi assinada em 10/12 e publicada no DOU em 11/12, com vigência imediata, e fixa redutor de 39,7% nas compras públicas; o relator Braga admite revisão futura para baixo.",
-   "17/12/2026: Durigan diz que benefícios aprovados pelo Senado (agro e filantrópicas) podem elevar a CBS em até 0,5 ponto a partir de 2027-2028; sem ato oficial e dependem da Câmara (Exame)."
-  ],
-  "impacto": "A referência de 2027 é 10,5%, já em vigor; a alíquota-padrão efetiva é 10,4% (Senado Notícias).",
-  "acao": "Simular 2027 com 10,5% (perto de 4,2% na saúde, conta nossa).",
-  "status": "regulamentado",
-  "fontes": [
-   {
-    "nome": "IOB – Resolução fixa a alíquota da CBS em 10,5%",
-    "url": "https://noticias.iob.com.br/aliquota-cbs-reforma-tributaria/"
-   },
-   {
-    "nome": "Senado Notícias – Senado fixa em 10,5% a alíquota de referência da CBS",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
-   },
-   {
-    "nome": "Senado Notícias – Comissão do Senado aprova CBS de 10,5% para 2027",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
-   },
-   {
-    "nome": "LC 214/2025 – art. 349 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
-   },
-   {
-    "nome": "Decreto nº 12.955/2026 – art. 590 (Planalto)",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
-   },
-   {
-    "nome": "TCU – Reforma Tributária",
-    "url": "https://sites.tcu.gov.br/reforma-tributaria/"
-   },
-   {
-    "nome": "Agência Brasil – TCU aprova cálculo da alíquota de referência da CBS em 11,3%",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/tcu-aprova-calculo-da-aliquota-de-referencia-da-cbs-em-113"
-   },
-   {
-    "nome": "TCU – TCU calcula alíquota de referência de 11,3% para novo tributo sobre consumo",
-    "url": "https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo"
-   },
-   {
-    "nome": "InfoMoney – Eduardo Braga será relator da alíquota da CBS; CAE convidará Durigan",
-    "url": "https://www.infomoney.com.br/mercados/eduardo-braga-relator-aliquota-cbs-senado/"
-   },
-   {
-    "nome": "Diário do Comércio – Alíquota da CBS a 11,3% aumenta carga tributária sobre consumo em 2027",
-    "url": "https://diariodocomercio.com.br/legislacao/aliquota-cbs-113-carga-tributaria-consumo/"
-   },
-   {
-    "nome": "Contábeis: Frente parlamentar defende rejeitar CBS de 11,3% no Senado",
-    "url": "https://www.contabeis.com.br/noticias/80447/frente-parlamentar-defende-rejeitar-cbs-de-11-3-no-senado/"
-   },
-   {
-    "nome": "O Antagonista: Oposição quer rever alíquotas da reforma tributária",
-    "url": "https://oantagonista.com.br/economia/oposicao-quer-rever-aliquotas-da-reforma-tributaria/"
-   },
-   {
-    "nome": "InfoMoney – Relator da CBS, Eduardo Braga diz não estar de acordo com alíquota de 11,3%",
-    "url": "https://www.infomoney.com.br/economia/relator-da-cbs-eduardo-braga-diz-nao-estar-de-acordo-com-aliquota-de-113/"
-   },
-   {
-    "nome": "Metrópoles – Durigan: governo pretende discutir 'exceções' para rever alíquota da CBS",
-    "url": "https://www.metropoles.com/brasil/durigan-governo-pretende-discutir-excecoes-para-rever-aliquota-da-cbs"
-   },
-   {
-    "nome": "Portal do Comércio",
-    "url": "https://portaldocomercio.org.br/economia/cbs-em-113-pode-gerar-aumento-da-carga-do-setor-de-servicos-em-ate-543-alerta-cnc/"
-   },
-   {
-    "nome": "Reforma Tributária.com – Comissão do Senado fará audiência pública sobre alíquota da CBS",
-    "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/comissao-do-senado-fara-audiencia-publica-sobre-aliquota-da-cbs"
-   },
-   {
-    "nome": "Conjur – Deputada protocola PEC para prorrogar cobranças da reforma para 2028",
-    "url": "https://conjur.com.br/2026-nov-04/deputada-protocola-pec-para-adiar-cobrancas-da-reforma-tributaria-para-2028/"
-   },
-   {
-    "nome": "Brasil em Folhas – Governo pode arrecadar R$ 147 bilhões a mais com a CBS",
-    "url": "https://brasilemfolhas.com.br/2026/11/governo-pode-arrecadar-r-147-bilhoes-a-mais-com-a-cbs/"
-   },
-   {
-    "nome": "Brasil 247 – Indústria propõe mudança no cálculo da CBS para 10,3%",
-    "url": "https://www.brasil247.com/industria/industria-propoe-mudanca-no-calculo-da-cbs-para-reduzir-aliquota-de-113-para-103/"
-   },
-   {
-    "nome": "Jornal Opção – Izalci propõe reduzir imposto federal se arrecadação superar limite",
-    "url": "https://entorno.jornalopcao.com.br/economia/senador-izalci-propoe-reduzir-imposto-federal-se-arrecadacao-superar-limite-previsto-na-reforma-tributaria-36038/"
-   },
-   {
-    "nome": "Senado Notícias – Senado recebe acórdão do TCU que propõe alíquota de 11,3% para a CBS",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/10/senado-recebe-acordao-do-tcu-que-propoe-aliquota-de-11-3-para-a-cbs"
-   },
-   {
-    "nome": "O Povo – Calheiros afirma que Durigan participará de sessão da CAE",
-    "url": "https://www.opovo.com.br/noticias/economia/2026/11/10/calheiros-afirma-que-durigan-participara-de-sessao-da-cae-para-debater-aliquota-da-cbs.html"
-   },
-   {
-    "nome": "Agência Brasil – Deputados admitem rever isenções se IVA superar 26,5%",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/deputados-admitem-rever-isencoes-se-iva-superar-265"
-   },
-   {
-    "nome": "Metrópoles – CBS: Receita diz que, sem isenções, novo imposto cairia de 11,3% para 8,5%",
-    "url": "https://www.metropoles.com/brasil/cbs-receita-diz-que-sem-isencoes-novo-imposto-cairia-de-113-para-85"
-   },
-   {
-    "nome": "O Povo – TCU pede priorização das normas críticas",
-    "url": "https://www.opovo.com.br/noticias/economia/2026/11/11/tcu-pede-que-governo-priorize-normas-criticas-da-reforma-tributaria-incluindo-split-payment.html"
-   },
-   {
-    "nome": "Exame",
-    "url": "https://exame.com/brasil/tarcisio-defende-que-senado-reduza-aliquota-da-cbs-e-diz-que-projeto-de-ajuste-de-lula-pune-estados/"
-   },
-   {
-    "nome": "CNN Brasil – Durigan defende revisar regimes especiais para reduzir CBS em 2028",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/durigan-defende-revisar-regimes-especiais-para-reduzir-cbs-em-2028/"
-   },
-   {
-    "nome": "Senado Notícias – No Senado, ministro da Fazenda defende novo tributo sobre o consumo",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo"
-   },
-   {
-    "nome": "Agência Brasil – Durigan explica no Senado alíquota de 11,3% da CBS",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/durigan-explica-no-senado-aliquota-de-113-da-cbs"
-   },
-   {
-    "nome": "Money Times – Senado pede explicações a TCU sobre alíquota de 11,3% da CBS",
-    "url": "https://www.moneytimes.com.br/senado-pede-explicacoes-a-tcu-sobre-aliquota-de-113-da-cbs-fets/"
-   },
-   {
-    "nome": "Agência Brasil: Senado pede explicações a TCU sobre alíquota de 11,3% da CBS",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/senado-pede-explicacoes-tcu-sobre-aliquota-de-113-da-cbs"
-   },
-   {
-    "nome": "Canal Rural – Durigan prevê resolução da alíquota da CBS em duas semanas",
-    "url": "https://www.canalrural.com.br/economia/durigan-preve-resolucao-de-indicacoes-pauta-fiscal-e-aliquota-da-cbs-em-duas-semanas/"
-   },
-   {
-    "nome": "ND Mais – Câmara debate alíquota da CBS e risco de aumento de impostos em 2027",
-    "url": "https://ndmais.com.br/politica/reforma-tributaria-camara-debate-aliquota-da-cbs/"
-   },
-   {
-    "nome": "Mix Vale: CBS de 11,3%: CAE pede explicações ao TCU antes de prazo no Senado",
-    "url": "https://www.mixvale.com.br/2026/11/24/cbs-de-113-cae-pede-explicacoes-ao-tcu-antes-de-prazo-no-senado/"
-   },
-   {
-    "nome": "Senado Notícias – IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga"
-   },
-   {
-    "nome": "Contábeis: CBS pode ter alíquota de 12,3% sem reduzir sonegação",
-    "url": "https://www.contabeis.com.br/noticias/81175/cbs-pode-ter-aliquota-de-12-3-sem-reduzir-sonegacao/"
-   },
-   {
-    "nome": "Terra/Estadão – Relator defende alíquota da CBS com 'freio de arrumação'",
-    "url": "https://www.terra.com.br/economia/relator-da-reforma-tributaria-defende-aliquota-da-cbs-com-freio-de-arrumacao-a-partir-de-2027,8198bdf1e13f2c8d3272185348b64203fcvpd7f2.html"
-   },
-   {
-    "nome": "Times Brasil – Benefícios fiscais elevam alíquota da CBS de 7% para 11,3%",
-    "url": "https://timesbrasil.com.br/brasil/economia-brasileira/beneficios-fiscais-elevam-aliquota-da-cbs-de-7-para-113/"
-   },
-   {
-    "nome": "JOTA – relator prevê recálculo e aprovação até 9 de dezembro",
-    "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro"
-   },
-   {
-    "nome": "Mix Vale – TCU aprova por unanimidade metodologia da CBS de 2028 e redutor de compras públicas",
-    "url": "https://www.mixvale.com.br/2026/12/02/tcu-aprova-por-unanimidade-metodologia-da-cbs-de-2028-e-redutor-de-compras-publicas/"
-   },
-   {
-    "nome": "Senado Notícias – Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
-   },
-   {
-    "nome": "IBPT: estudo aponta que a alíquota da CBS não deve passar de 9,53%",
-    "url": "https://ibpt.org.br/estudo-do-ibpt-aponta-que-a-aliquota-da-cbs-nao-deve-passar-de-953/"
-   },
-   {
-    "nome": "Senado Notícias – CAE adia análise da alíquota da CBS para quarta",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
-   },
-   {
-    "nome": "Brasil 247 – Governo avança em consenso sobre CBS com relator, diz Durigan",
-    "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan/"
-   },
-   {
-    "nome": "Exame: benefícios aprovados pelo Senado podem elevar a CBS, diz Durigan",
-    "url": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/"
-   }
-  ],
-  "atualizadoEm": "2026-12-18"
- },
- {
-  "id": "renda-lei-15270-dividendos",
-  "ordem": 12,
-  "titulo": "Reforma da renda: Lei 15.270/2025, dividendos e IR mínimo para médicos sócios",
-  "resumo": "Desde janeiro de 2026, lucros acima de R$ 50 mil por mês pagos por uma mesma empresa a um mesmo sócio PF sofrem retenção de 10% sobre o total. Quem tiver renda anual acima de R$ 600 mil passa a ter IR mínimo de até 10% na declaração de 2027. Em compensação, o IR fica zerado para rendimentos de até R$ 5 mil por mês.",
-  "pontos": [
-   "Lei 15.270, de 26/11/2025: redução que zera o IR mensal para rendimentos tributáveis de até R$ 5.000, com redução decrescente até R$ 7.350 (art. 3º-A da Lei 9.250); no ajuste anual, zera até R$ 60.000 e decresce até R$ 88.200.",
-   "Retenção de 10% sobre o total quando os lucros pagos por uma mesma PJ a uma mesma PF residente passam de R$ 50.000 no mês, sem deduções (art. 6º-A). A PJ recolhe por DARF com o código 1841 e informa na EFD-Reinf (R-4010).",
-   "A retenção vale também para empresas do Simples Nacional, segundo as Perguntas e Respostas da Receita (questão 10).",
-   "Não sofrem retenção os lucros apurados até 2025 cuja distribuição foi aprovada até 31/12/2025 e que sejam pagos conforme o ato de aprovação. Para o IR mínimo, a exclusão vale para pagamentos em 2026, 2027 e 2028. Uma liminar do STF (ADIs 7912 e 7914, de 26/12/2025) estendeu o prazo de aprovação para 31/01/2026; o referendo pelo Plenário não foi confirmado até 18/10/2026.",
-   "IR mínimo anual (art. 16-A): renda total acima de R$ 600 mil, com alíquota que sobe de 0 a 10% até R$ 1,2 milhão. Há um redutor quando a carga da PJ somada à da PF passa de 34% (art. 16-B). Empresas fora do Lucro Real podem usar o cálculo simplificado do lucro contábil.",
-   "Ponto relacionado: a LC 224/2025 aumentou em 10% os percentuais de presunção do Lucro Presumido sobre a parte da receita anual que passa de R$ 5 milhões, a partir de 2026 (IRPJ) e de abril de 2026 (CSLL).",
-   "Não confirmado: uma instrução normativa específica da Receita para a apuração anual do IR mínimo de 2026 (DAA 2027).",
-   "Em novembro/2026, segundo Contábeis e TAGD Advogados, decisões de primeira instância (1ª Vara Federal de Botucatu, 9ª Vara Cível Federal de SP) e liminar do TRF-4 afastam ou limitam a retenção de 10% para as partes envolvidas, com tese de retenção progressiva entre R$ 50 mil e R$ 100 mil; as ADIs no STF seguem sem decisão de mérito. Sem efeito geral.",
-   "PLP 299/2026 (ajuste fiscal): o Senado aprovou o texto-base em 12/11/2026, por 45 a 31, no substitutivo de Eduardo Braga, com quatro destaques adiados para 17/11. O projeto original eleva de 10% para 20% o acréscimo nos percentuais de presunção do IRPJ e da CSLL acima de R$ 5 milhões de receita anual e permite restringir compensações. As reportagens não confirmam se o ponto foi mantido no substitutivo, e o texto ainda irá à Câmara.",
-   "13/11/2026: bancada do PT protocolou o PL 5.854/2026, com retenção de 15% de IR sobre lucros e dividendos pagos a pessoas físicas e fim do limite de R$ 50 mil por mês; é só projeto, ainda sem tramitação concluída (Gazeta do Povo).",
-   "Proposta em discussão (18/11/2026): a bancada do PT protocolou projetos para taxar grandes fortunas (PL 5.852/2026) e reter 15% sobre dividendos sem o limite de R$ 50 mil (PL 5.854/2026), segundo a imprensa; sem votação marcada.",
-   "19/11/2026: segundo InfoMoney e Metrópoles, o líder do PT, Pedro Uczai, retirou projeto que isentava lucros até R$ 5 mil por mês e previa alíquotas de até 25% (temor de atingir MEIs), para fazer novos estudos técnicos. As reportagens divergem nos detalhes e não confirmam a situação do PL 5.854/2026. Sem efeito sobre a retenção de 10% vigente; sem ato oficial.",
-   "23/11/2026: segundo Contábeis e Mix Vale, os autores pediram à Câmara a retirada dos PLs 5.854/2026 e 5.889/2026 (dividendos); a retirada depende da Mesa e o tema pode voltar. A Câmara também aprovou o PLP 299/2026 (ajuste fiscal), que vai à sanção; confirmar na lei sancionada se o acréscimo na presunção do lucro presumido foi mantido.",
-   "25/11/2026: segundo o Contábeis, a LC 239/2026 (ajuste fiscal, sancionada) manteve a elevação de 10% para 20% do acréscimo nos percentuais de presunção do Lucro Presumido sobre a receita acima de R$ 5 milhões: IRPJ a partir de 01/01/2027 e CSLL a partir de 01/03/2027. Texto da lei não lido diretamente.",
-   "Em 27/11/2026 a Receita abriu consulta pública sobre a minuta de IN que regulamenta o IR mínimo das altas rendas e os lucros e dividendos; contribuições até 9/12/2026. A minuta ainda não é norma."
-  ],
-  "impacto": "Médicos sócios de clínicas lucrativas que retiram mais de R$ 50 mil por mês da mesma empresa já têm retenção de 10%. Na declaração de 2027, quem passar de R$ 600 mil anuais poderá ter IR complementar, conforme a carga efetiva da PJ. Clínicas no Lucro Presumido com receita acima de R$ 5 milhões pagam mais IRPJ e CSLL.",
-  "acao": "Revisar a política de distribuição de lucros dos clientes (calendário, valores por sócio e por empresa) e controlar os pagamentos de lucros de 2025 aprovados até 31/12/2025 ou 31/01/2026. Calcular a alíquota efetiva da PJ para estimar o redutor e simular o IR mínimo de 2026 de cada sócio. Conferir a EFD-Reinf R-4010 e os DARFs 1841. Simular o Lucro Presumido de 2027 com acréscimo de 20% na presunção para os clientes acima de R$ 5 milhões, já confirmado na LC 239/2026 segundo o Contábeis (conferir o texto).",
+  "impacto": "Não ter retenção não significa não dever. Um médico que recebe R$ 45 mil por mês de cada uma de duas clínicas não sofre retenção, mas soma R$ 1,08 milhão no ano: a alíquota mínima é de 8%, até R$ 86,4 mil antes dos abatimentos (conta nossa). A conta aparece na declaração de 2027.",
+  "acao": "Fechar os lucros pagos em 2026 por sócio e por mês e conferir as guias de código 1841; a de dezembro vence em 20/01/2027. Avisar quem passou de R$ 600 mil no ano para reservar caixa. Registrar na ata de que ano é cada lucro, como prevê a minuta da Receita. Seguir retendo, salvo decisão judicial própria.",
   "status": "em vigor",
   "fontes": [
    {
@@ -956,58 +201,378 @@
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
    },
    {
-    "nome": "Receita Federal – Perguntas e Respostas sobre lucros e dividendos (19/12/2025)",
+    "nome": "Receita: perguntas e respostas sobre lucros e dividendos",
     "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf"
    },
    {
-    "nome": "Ministério da Fazenda – orientação sobre o recolhimento do IRRF sobre lucros e dividendos (06/08/2026)",
-    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/agosto/receita-federal-orienta-sobre-recolhimento-do-imposto-retido-na-fonte-sobre-lucros-e-dividendos"
+    "nome": "Receita: consulta sobre IR mínimo e lucros foi até 13/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
    },
    {
-    "nome": "STF – prorrogação do prazo de aprovação de lucros e dividendos (26/12/2025)",
+    "nome": "STF: liminar levou a 31/01/2026 o prazo de aprovação dos lucros de 2025",
     "url": "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-prazo-para-aprovacao-de-lucros-e-dividendos-ate-janeiro-de-2026/"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "cooperativas-medicas",
+  "publico": "médicos",
+  "titulo": "Cooperativas médicas: opção e repasse ao cooperado",
+  "resumo": "A cooperativa pode optar por alíquota zero de CBS (imposto federal novo) e IBS (de estados e municípios) no serviço que o cooperado presta a ela. Para 2027, a Receita aceitou opções até 15/12/2026. Quem optou e opera plano de saúde não abate o repasse ao médico, regra que o setor contesta.",
+  "pontos": [
+   "A opção só alcança cooperado no regime regular (Decreto 12.955/2026, art. 392). A venda a pacientes, hospitais e operadoras paga 4,2% (conta nossa) a partir de 01/03/2027, data que o STF ainda vai julgar.",
+   "A escolha vale o ano inteiro e não pode ser desfeita. A próxima janela vai de 01/09 a 30/11/2027, com efeito em 2028. Cooperativa nova opta ao se registrar (Decreto 12.955, art. 393).",
+   "Uma liminar de 22/10/2026 previa novo prazo para cooperativas do Sistema OCB, a entidade do setor. A Receita só informou 15/12. Quem não optou deve checar o processo 0712927-23.2026.8.07.0018 no TJDFT, o tribunal do DF.",
+   "Quem optou e opera plano: o serviço que entrou com alíquota zero não reduz a base de cálculo (Decreto 12.955, art. 332, § 8º). Quem não optou abate o repasse, desde que haja nota do cooperado.",
+   "A OCB diz que essa trava não está na lei e pede mudança. A Receita afirma que o regulamento revisto em 02/12/2026 (Decreto 13.194) não cria tributo nem aumenta a carga. Até 26/12/2026 não achamos ajuste publicado.",
+   "O projeto de lei PLP 342/2026, aprovado no Senado em 16/12/2026, facilita passar créditos do cooperado à cooperativa. Falta a Câmara, e o texto não libera o abatimento dos repasses."
+  ],
+  "impacto": "Exemplo com R$ 1.000 de mensalidades e R$ 700 repassados a médicos (conta nossa, 4,2%, sem créditos). Sem a opção, a cooperativa paga cerca de R$ 12 e os médicos, R$ 28. Com a opção, os médicos não pagam e a cooperativa paga cerca de R$ 40. O total é parecido: muda quem paga, e isso pesa no valor do repasse.",
+  "acao": "Confirmar com cada cooperativa se a opção e a lista de associados foram enviadas até 15/12/2026 e guardar o recibo. Simular 2027 nos dois cenários. Orientar o cooperado pessoa física a fazer o CNPJ técnico até 28/02/2027. Combinar quem emite a nota do repasse: sem nota, não há abatimento.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Decreto 12.955/2026, arts. 332 e 391 a 395, já com o Decreto 13.194 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
    },
    {
-    "nome": "Lei Complementar nº 224/2025 (Planalto)",
+    "nome": "Receita: opção das cooperativas até 15/12/2026 (nota de 03/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+   },
+   {
+    "nome": "NSC Total: liminar do Sistema OCB sobre o prazo das cooperativas (22/10/2026)",
+    "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/justica-suspende-prazo-da-reforma-tributaria-para-cooperativas-escolherem-aliquota-zero-em-2027"
+   },
+   {
+    "nome": "Sistema OCB: crítica ao regulamento e o caso da saúde (dezembro de 2026)",
+    "url": "https://paranacooperativo.coop.br/noticias-representacao/decreto-da-reforma-tributaria-ameaca-a-continuidade-do-coop-brasileiro"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "filantropicas",
+  "publico": "médicos",
+  "titulo": "Filantrópicos e Santas Casas: imunes, mas sem crédito",
+  "resumo": "O hospital filantrópico não paga CBS (imposto federal novo) nem IBS (de estados e municípios) pelo que atende, mas arca com o imposto embutido nas compras. O projeto que devolve esse valor (PLP 45/2026) passou no Senado e depende da Câmara. A cobrança começa em 01/03/2027, data que o STF ainda vai julgar.",
+  "pontos": [
+   "A imunidade exige entidade sem fins lucrativos que cumpra o art. 14 do Código Tributário Nacional. Ela não alcança as compras e anula os créditos (LC 214/2025, arts. 9º e 51).",
+   "Remédios registrados na Anvisa e dispositivos médicos das listas da lei têm alíquota zero para quem tem CEBAS, o certificado de entidade beneficente, por prestar ao menos 60% dos serviços ao SUS.",
+   "CEBAS obtido por gratuidade, promoção da saúde ou Proadi (projetos de apoio ao SUS) não dá a alíquota zero nas compras (leitura nossa dos arts. 144 e 146).",
+   "Energia, alimentação, limpeza, sistemas e serviços médicos de terceiros continuam tributados e viram custo. Repasse público por convênio ou contrato de gestão fica fora dos impostos novos (art. 6º).",
+   "PLP 45/2026: 54 votos a 12 no Senado, em 16/12/2026. Mantém os créditos de entidades sem fins lucrativos de saúde, educação e assistência social, desde a publicação da lei. Em 26/12 ainda não aparecia na Câmara.",
+   "Segundo a Abimo, da indústria de dispositivos médicos, a entidade imune não paga na importação direta, mas paga ao comprar do fabricante nacional. A entidade pede regra igual. Não há mudança aprovada."
+  ],
+  "impacto": "O imposto das compras vira custo, difícil de repassar porque boa parte da receita vem do SUS. A confederação das Santas Casas (CMB) estima R$ 34 milhões a mais em nove instituições até 2033 e cerca de R$ 550 mil por ano em hospital pequeno. São números da entidade, sem confirmação oficial.",
+  "acao": "Conferir a validade do CEBAS e por qual caminho ele foi obtido. Enviar o certificado aos fornecedores, para a nota sair com alíquota zero. Fechar o orçamento de 2027 sem contar com o crédito do PLP 45. Cotar equipamento nacional e importado com o imposto na conta.",
+  "status": "em discussão",
+  "fontes": [
+   {
+    "nome": "LC 214/2025, arts. 6º, 9º, 51, 144 e 146 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   {
+    "nome": "Senado: tramitação e texto aprovado do PLP 45/2026",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921"
+   },
+   {
+    "nome": "LC 187/2021, arts. 7º a 14, regras do CEBAS na saúde (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp187.htm"
+   },
+   {
+    "nome": "Futuro da Saúde: estimativas da CMB e queixa da Abimo (dezembro de 2026)",
+    "url": "https://futurodasaude.com.br/reforma-tributaria-nova-etapa-indefinicoes-saude/"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "calendario",
+  "publico": "geral",
+  "titulo": "Calendário da reforma, de 2026 a 2033",
+  "resumo": "A reforma troca PIS e Cofins pela CBS (imposto federal novo) e, aos poucos, ICMS e ISS pelo IBS (de estados e municípios). O ano de 2026 foi de teste. A cobrança começaria em janeiro, mas um acordo homologado no STF levou o início para 1º de março de 2027. A troca termina em 2033.",
+  "pontos": [
+   "Janeiro e fevereiro de 2027: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam. CBS e IBS aparecem na nota só como teste, sem pagamento.",
+   "1º de março de 2027: começam a CBS, o IBS de 0,1% e o Imposto Seletivo. PIS e Cofins acabam, e o IPI vai a zero para quase todos os produtos.",
+   "2027 e 2028: o IBS fica em 0,1% (0,05% do estado e 0,05% do município). ICMS e ISS seguem inteiros.",
+   "2029 a 2032: ICMS e ISS caem para 90%, 80%, 70% e 60% das alíquotas atuais, um degrau por ano. O IBS sobe para compensar.",
+   "2033: ICMS e ISS deixam de existir. Ficam a CBS, o IBS e o Imposto Seletivo.",
+   "O que pode mudar: o plenário do STF ainda vai confirmar ou não o acordo, sem data marcada. Até lá, vale a decisão do ministro Dias Toffoli."
+  ],
+  "impacto": "Por dois meses, nada muda no valor pago. De março de 2027 até o fim de 2032, quem presta serviço convive com o ISS e com os tributos novos ao mesmo tempo, com regras diferentes de nota e de apuração. Contratos longos, como os de convênios e hospitais, atravessam a mudança.",
+  "acao": "Planejar com 1º de março de 2027 como início e manter PIS e Cofins em janeiro e fevereiro. Montar uma linha do tempo por cliente. Pôr nos contratos longos uma cláusula de revisão de preço por mudança de tributo, ligada ao início da cobrança e não só a uma data. Acompanhar a pauta do STF.",
+  "status": "em vigor",
+  "fontes": [
+   {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "STF: decisão que homologou o acordo, ADIs 8.053 e 8.071 (21/12/2026)",
+    "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393317066&ext=.pdf"
+   },
+   {
+    "nome": "Emenda Constitucional 132/2023 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+   },
+   {
+    "nome": "Agência Brasil: Dino leva o acordo ao plenário físico (21/12/2026)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "aliquota-cbs-2027",
+  "publico": "geral",
+  "titulo": "Alíquota da CBS em 2027: 10,5%",
+  "resumo": "O Senado fixou em 10,5% a alíquota de referência da CBS (imposto federal novo) para 2027. Na nota, a alíquota padrão é de 10,4%, porque 0,1 ponto fica com o IBS (de estados e municípios). Somados, os dois dão 10,5%. A cobrança começa em 1º de março de 2027.",
+  "pontos": [
+   "Base legal: Resolução do Senado nº 61/2026, publicada em 11/12/2026. O número de 11,3%, do Tribunal de Contas da União (TCU), não vale mais.",
+   "Saúde paga 40% da alíquota nos serviços do Anexo III da LC 214/2025: 4,16% de CBS e 0,04% de IBS, ou 4,2% no total (conta nossa).",
+   "O IBS é de 0,1% em 2027 e 2028. A partir de 2029, o Senado também fixa a alíquota de referência dele.",
+   "O teto de 26,5% é para a soma de CBS e IBS em 2033, com o sistema completo. Se a estimativa passar disso, o governo terá de propor ao Congresso cortes nos benefícios.",
+   "O que pode mudar: a Fazenda calcula que a CBS pode ir de 10,5% para 11%, em 2027 ou 2028, se a Câmara aprovar os benefícios que o Senado deu ao agro e às filantrópicas.",
+   "A alíquota é fixada ano a ano. Para 2028, o TCU entrega o cálculo até 15/09/2027 e o Senado decide até 31/10/2027."
+  ],
+  "impacto": "A CBS substitui PIS e Cofins de 3,65% no Lucro Presumido ou de 9,25% no Lucro Real, agora com crédito sobre quase todas as compras. Quem compra pouco e gasta mais com folha, como muitos prestadores de serviço, tende a sentir mais. Na saúde, a redução de 60% segura boa parte da alta.",
+  "acao": "Configurar nos sistemas 10,4% de CBS e 0,1% de IBS a partir de 1º de janeiro de 2027, com a redução quando couber. Simular preço e margem de cada cliente com a alíquota real e os créditos das compras. Não usar 10,5% no campo da CBS nem 26,5% nas projeções de 2027.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Resolução do Senado nº 61/2026 (Portal da Câmara)",
+    "url": "https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-publicacaooriginal-182479-pl.html"
+   },
+   {
+    "nome": "Lei Complementar 214/2025 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "Exame: benefícios aprovados no Senado podem elevar a CBS (17/12/2026)",
+    "url": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "notas-fiscais",
+  "publico": "geral",
+  "titulo": "Notas fiscais: o que muda em janeiro e em março",
+  "resumo": "A partir de 1º de janeiro de 2027, as notas do regime regular trazem CBS (imposto federal novo) de 10,4% e IBS (de estados e municípios) de 0,1%, com as reduções. Até 28 de fevereiro é teste, sem pagamento. O Simples que paga tudo no DAS, a guia única, só começa a informar em 1º de março.",
+  "pontos": [
+   "Regime regular (Lucro Presumido e Lucro Real): os campos já são obrigatórios na nota de mercadoria (NF-e e NFC-e) desde 03/08/2026, ou 01/12/2026 para quem não paga ICMS, e na de serviço (NFS-e) desde 01/10/2026.",
+   "Passaram para 1º de março pelo Ato Conjunto nº 27/2026: locações, condomínios, bens imateriais e a nota de serviço do Simples que paga no DAS. A de mercadoria já estava nessa data.",
+   "Já estavam em 1º de março pelo Ato Conjunto nº 7/2026: software e conteúdo digital, plataformas, transporte coletivo municipal, passagens aéreas e venda de imóveis.",
+   "Simples: a NFS-e sai pelo Emissor Nacional desde 01/11/2026, e não mais pelo sistema da prefeitura. Quem optou por pagar CBS e IBS por fora segue a regra do regime regular já em janeiro.",
+   "NF-e e NFC-e sem os campos ainda são aceitas, e a regra que vai barrá-las não tem data. Mas, se os campos forem preenchidos com alíquota errada, a nota é rejeitada.",
+   "NFS-e: o portal nacional só garante aceitar nota sem os campos até 31/12/2026. Não achamos orientação publicada para 2027."
+  ],
+  "impacto": "Erro na nota em janeiro e fevereiro não gera imposto nem punição para quem cumpre as condições do programa de conformidade. O risco é operacional: sistema que continuar com a alíquota de teste de 2026 (0,9%) pode ter a nota rejeitada e travar o faturamento. Em março, o erro passa a custar dinheiro.",
+  "acao": "Pedir ao fornecedor do sistema a troca de 0,9% para 10,4% de CBS e 0,1% de IBS em 1º de janeiro, com o código certo da redução, e emitir notas de teste. Listar os clientes que alugam ou sublocam salas e os do Simples, que entram em março. Conferir quem do Simples ainda emite pela prefeitura.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Receita Federal: cronograma oficial dos documentos fiscais",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+   },
+   {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "Nota Técnica 2025.002 v1.61 da NF-e (CGIBS)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf"
+   },
+   {
+    "nome": "Portal da NFS-e: perguntas frequentes",
+    "url": "https://www.gov.br/nfse/pt-br/perguntas-frequentes"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "simples-nacional",
+  "publico": "geral",
+  "titulo": "Simples Nacional: dentro ou fora do DAS em 2027",
+  "resumo": "A empresa do Simples pode pagar CBS (imposto federal novo) e IBS (de estados e municípios) no DAS, a guia única, ou por fora, no regime regular. A escolha para o 1º semestre de 2027 está fechada: o prazo de cancelar acabou em 20/12/2026. A próxima janela é em março e vale de julho a dezembro.",
+  "pontos": [
+   "Resultado: mais de 1 milhão de empresas pediram para pagar por fora, e cerca de 369 mil desistiram até 15/12/2026. O número final ainda não saiu.",
+   "Quem não cancelou fica por fora pelo menos até junho de 2027. Quem receber ressarcimento de créditos em dinheiro não pode voltar ao DAS naquele ano nem no seguinte.",
+   "Fim do regime de caixa: vale a partir de 1º de janeiro de 2027. Até 26/12, nenhuma norma mudou isso por causa do adiamento. O que foi faturado e não recebido até 31/12/2026 entra na apuração de dezembro.",
+   "Resolução CGSN nº 199/2026: a empresa corrige a apuração de CBS e IBS quando a nota faltar ou vier errada. O login gov.br prata ou ouro será exigido a partir de 05/04/2027.",
+   "O teto continua em R$ 4,8 milhões por ano. O projeto que o leva a R$ 7 milhões em 2029 (PLP 108/2021) ficou para 2027, sem data de votação.",
+   "Falta norma sobre o DAS de janeiro e fevereiro, inclusive para quem optou por pagar por fora. O comunicado de 23/12 trata das notas, mas não fala da guia."
+  ],
+  "impacto": "Para a clínica que atende pacientes particulares e convênios, ficar no DAS tende a ser mais simples. Para quem vende a empresas do regime regular, pagar por fora dá crédito cheio ao comprador e pode pesar na contratação. O fim do caixa antecipa o imposto de quem recebe com prazo longo.",
+  "acao": "Fechar em 31/12 a lista de contas a receber de quem usa caixa e reservar dinheiro para o DAS que vence em 20/01/2027. Conferir no portal do Simples em que regime cada cliente ficou. Refazer a conta dentro ou fora do DAS em fevereiro, antes da janela de março. Registrar a escolha por escrito.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Resolução CGSN nº 196/2026 (Diário Oficial)",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719"
+   },
+   {
+    "nome": "Resolução CGSN nº 199/2026 (Diário Oficial)",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-199-de-18-de-dezembro-de-2026-752249777"
+   },
+   {
+    "nome": "InvestNews: desistências do Simples híbrido, dados da Receita (21/12/2026)",
+    "url": "https://investnews.com.br/negocios/simples-hibrido-desistencia/"
+   },
+   {
+    "nome": "Facesp: votação do novo teto do Simples fica para 2027",
+    "url": "https://facesp.com.br/votacao-do-novo-teto-do-simples-nacional-fica-para-2027/"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "lucro-presumido",
+  "publico": "geral",
+  "titulo": "Lucro Presumido: base maior acima de R$ 5 milhões",
+  "resumo": "A Lei Complementar 239/2026 dobrou, de 10% para 20%, o acréscimo na base do Lucro Presumido. Ele só atinge a receita que passa de R$ 5 milhões no ano. Começa em 1º de janeiro de 2027 no IRPJ (imposto de renda) e em 1º de março de 2027 na CSLL (contribuição sobre o lucro).",
+  "pontos": [
+   "O limite é contado por trimestre: R$ 1,25 milhão. O que passar disso entra com a base maior, e há ajuste nos trimestres seguintes.",
+   "Serviços em geral, inclusive consultas: a presunção de 32% vira 38,4% sobre o excedente (conta nossa).",
+   "Serviços hospitalares e de diagnóstico que usam a presunção menor: 8% vira 9,6% no IRPJ e 12% vira 14,4% na CSLL, também só sobre o excedente (conta nossa).",
+   "Até fevereiro de 2027, o acréscimo da CSLL continua em 10%. Falta a Receita explicar o cálculo do 1º trimestre, porque a mudança cai no meio dele.",
+   "PIS e Cofins de 3,65% seguem em janeiro e fevereiro. Em março entra a CBS (imposto federal novo), de 10,4%, ou 4,16% na saúde (conta nossa), com crédito das compras.",
+   "Regime de caixa: serviço prestado antes da virada e recebido depois paga PIS e Cofins, não CBS (LC 214/2025, art. 408). A lei cita 31/12/2026, e a data ainda não foi ajustada ao adiamento."
+  ],
+  "impacto": "Quem fatura até R$ 5 milhões por ano não é afetado. Na presunção de 32%, cada R$ 1 milhão acima do limite custa cerca de R$ 10,9 mil a mais por ano do que em 2026, somando IRPJ com adicional e CSLL, em ano cheio (conta nossa).",
+  "acao": "Listar os clientes com receita acima ou perto de R$ 5 milhões por ano. Refazer a comparação com o Lucro Real antes de 30/04/2027, quando vence a primeira quota do IRPJ, que define o regime do ano. Acompanhar a orientação da Receita sobre a CSLL do 1º trimestre.",
+  "status": "em vigor",
+  "fontes": [
+   {
+    "nome": "Lei Complementar 239/2026, arts. 4º e 15 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+   },
+   {
+    "nome": "Lei Complementar 224/2025, art. 4º (Planalto)",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm"
    },
    {
-    "nome": "Contábeis – Juiz limita retenção de IR sobre dividendos acima de R$ 50 mil",
-    "url": "https://www.contabeis.com.br/noticias/80695/juiz-limita-retencao-de-ir-sobre-dividendos-acima-de-r-50-mil/"
+    "nome": "Receita Federal: perguntas e respostas sobre a LC 224 (30/07/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/beneficios-fiscais/perguntas-e-respostas-reducao-dos-incentivos-e-beneficios-tributarios-v5-final.pdf"
    },
    {
-    "nome": "Senado – tramitação e votações do PLP 299/2026",
-    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328"
-   },
-   {
-    "nome": "Gazeta do Povo (PL 5.854/2026)",
-    "url": "https://www.gazetadopovo.com.br/economia/pt-impostos-lucros-dividendos-lci-lca-grandes-fortunas/"
-   },
-   {
-    "nome": "InvestNews: pacote que taxa dividendos, produtos isentos e fortunas",
-    "url": "https://investnews.com.br/investimentos/base-governista-assusta-investidores-com-pacote-que-taxa-dividendos-produtos-isentos-e-fortunas/"
-   },
-   {
-    "nome": "InfoMoney – PT recua e retira projeto que poderia taxar lucros de MEIs em até 25%",
-    "url": "https://www.infomoney.com.br/politica/pt-recua-e-retira-projeto-que-poderia-taxar-lucros-de-meis-em-ate-25/"
-   },
-   {
-    "nome": "Metrópoles – Líder do PT retira projeto para tributar lucros que poderia atingir MEIs",
-    "url": "https://www.metropoles.com/colunas/andreza-matais/lider-do-pt-retira-projeto-para-tributar-lucros-que-poderia-atingir-meis"
-   },
-   {
-    "nome": "Contábeis – Tributação de dividendos: autores pedem retirada de PLs",
-    "url": "https://www.contabeis.com.br/noticias/81074/tributacao-de-dividendos-autores-pedem-retirada-de-pls/"
-   },
-   {
-    "nome": "Contábeis – Lucro presumido: lei sancionada aumenta custo em 2027",
-    "url": "https://www.contabeis.com.br/noticias/81129/lucro-presumido-lei-sancionada-aumenta-custo-em-2027/"
-   },
-   {
-    "nome": "Receita Federal: Receita abre consulta pública sobre a tributação mínima das altas rendas e de lucros e dividendos",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+    "nome": "Lei 9.430/1996, arts. 5º e 26 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"
    }
   ],
-  "atualizadoEm": "2026-11-30"
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "creditos-split-payment",
+  "publico": "geral",
+  "titulo": "Créditos e split payment",
+  "resumo": "No regime regular, a CBS (imposto federal novo) e o IBS (de estados e municípios) pagos nas compras viram crédito para abater do imposto devido, desde que o imposto da compra tenha sido quitado. O split payment, que separa o imposto na hora do pagamento, está em testes e não tem data oficial.",
+  "pontos": [
+   "O crédito vale para quase todas as compras da empresa, menos as de uso pessoal. Vender com alíquota reduzida, como na saúde, não obriga a estornar o crédito.",
+   "Comprar de empresa do Simples que paga no DAS (a guia única) também dá crédito, mas só do valor devido nessa guia.",
+   "Enquanto o split não chega, a Receita recomenda que o comprador recolha ele mesmo o imposto da compra (o chamado RAD), a partir de 1º de março de 2027, para garantir o crédito.",
+   "Estoque: quem estava no PIS e Cofins de 3,65% pode ter crédito de 9,25% sobre materiais novos, fora os comprados com alíquota zero. O inventário é em 31/12/2026, e o lançamento, até 30/06/2027.",
+   "Saldos de PIS e Cofins do regime não cumulativo continuam valendo e podem pagar CBS. Os créditos de janeiro e fevereiro de 2027 também entrarão, e a Receita vai ajustar a norma.",
+   "Split payment: a primeira fase deve ser opcional e só entre empresas. A Receita prevê o 2º semestre de 2027, mas nenhum ato publicado fixa a data."
+  ],
+  "impacto": "Quem compra muito (equipamentos, materiais, aluguel, energia, serviços de empresas) abate parte do imposto. Quem gasta quase tudo com folha abate pouco, porque salário não gera crédito. Como o crédito depende de o imposto da compra ser pago, a escolha do fornecedor passa a contar.",
+  "acao": "Fazer em 31/12/2026 o inventário de materiais dos clientes com direito ao crédito de estoque. Listar os principais fornecedores e o regime de cada um. Testar o recolhimento pelo comprador no ambiente Piloto da Receita. Perguntar ao banco e ao fornecedor do sistema quando terão o split payment.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Decreto 12.955/2026, regulamento da CBS (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12955.htm"
+   },
+   {
+    "nome": "Lei Complementar 214/2025 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "InfoMoney: guia do split payment",
+    "url": "https://www.infomoney.com.br/guias/split-payment-reforma-tributaria/"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "conformidade",
+  "publico": "geral",
+  "titulo": "Programas de conformidade, multas e testes",
+  "resumo": "O programa de 2026 cobre erros nas notas de teste de CBS (imposto federal novo) e IBS (de estados e municípios) e será estendido até 28/02/2027. O de 2027 inclui todas as empresas, sem pedido, e protege quem age de boa-fé diante de dúvida real sobre a lei. Vale até 31/12/2027.",
+  "pontos": [
+   "Programa de 2026: quem ainda erra segue protegido se aumentar as notas certas, responder aos avisos, corrigir os erros e indicar um contador responsável.",
+   "O texto do Ato Conjunto nº 5 pede as correções até 31/12/2026. A extensão até 28/02/2027 foi anunciada em 23/12, mas a norma ainda não saiu.",
+   "Programa de 2027 (Ato Conjunto nº 9): exige boa-fé, resposta aos avisos e correção no prazo. Afasta multa por obrigação acessória em caso de dúvida real, mas não livra do imposto devido.",
+   "Dúvidas sobre a lei vão por entidades setoriais ou pelo Conselho Federal de Contabilidade, em formulário aberto pela Receita. A empresa se manifesta quando for notificada.",
+   "Multas da LC 214/2025: 75% do imposto não declarado nem pago, R$ 4 mil por período de declaração em atraso e R$ 2 mil por falta de cadastro (conta nossa, com a unidade fiscal de R$ 200).",
+   "Testes: o ambiente Beta da CBS reabre em 04/01/2027 com notas reais e fecha em meados de fevereiro. O Piloto, com notas simuladas, continua aberto."
+  ],
+  "impacto": "Em janeiro e fevereiro, erro de preenchimento não gera punição para quem cumpre as condições. Depois, a proteção continua para dúvida real sobre a lei, mas não para imposto não pago, omissão ou aviso ignorado. O contador indicado recebe os avisos e ajuda na correção, sem assumir a dívida do cliente.",
+  "acao": "Indicar o contador responsável de cada cliente nos sistemas da Receita. Corrigir até 31/12/2026 os erros já avisados. A partir de 04/01/2027, conferir no Beta se a apuração bate com as notas emitidas. Guardar por escrito o fundamento de cada interpretação e levar as dúvidas à entidade ou ao CFC.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Ato Conjunto RFB/CGIBS nº 5/2026, programa de 2026 (CGIBS)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf"
+   },
+   {
+    "nome": "Ato Conjunto RFB/CGIBS nº 9/2026, programa de 2027 (CGIBS)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+   },
+   {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "Receita Federal: canal de manifestações técnicas (24/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
+ },
+ {
+  "id": "imposto-seletivo",
+  "publico": "geral",
+  "titulo": "Imposto Seletivo: início e produtos atingidos",
+  "resumo": "O Imposto Seletivo é um tributo federal extra sobre produtos nocivos à saúde ou ao meio ambiente. A Lei 15.588/2026 fixou as alíquotas e previa o início em 02/02/2027, mas o acordo no STF levou a cobrança para 1º de março de 2027. Até lá, continua o IPI.",
+  "pontos": [
+   "Itens atingidos: veículos, embarcações e aeronaves, cigarros e outros fumígenos, bebidas alcoólicas, bebidas açucaradas, bens minerais, apostas e fantasy sport.",
+   "É cobrado uma vez só, em regra do fabricante ou do importador, e não gera crédito para quem compra.",
+   "Carros partem de 6,3%, com ajustes para mais ou para menos conforme energia, eficiência e potência. Apostas pagam 0,5%. Caminhões ficam fora.",
+   "Bebidas e cigarros usam como ponto de partida as alíquotas do IPI. Minérios têm alíquota zero até 31/12/2027.",
+   "As regras da MP 1.399/2026 foram incorporadas à lei. As alíquotas de 2028 virão em outro projeto, que o governo deve enviar ao Congresso até 31/05/2027.",
+   "Nota fiscal: o destaque só é obrigatório a partir de 1º de março de 2027. O calendário técnico da NF-e ainda marca as tabelas para 02/02/2027."
+  ],
+  "impacto": "Serviços de saúde, medicamentos e materiais médicos não estão na lista. Para clínicas e médicos, o efeito é indireto: o veículo da empresa pode mudar de preço. Quem fabrica, importa ou vende bebidas, cigarros ou veículos precisa rever preços e o cadastro de produtos.",
+  "acao": "Perguntar aos clientes do comércio se vendem algum item da lista e confirmar com o fornecedor do sistema a atualização das tabelas. Para quem vai comprar veículo, comparar o preço antes e depois de março. Manter o IPI em janeiro e fevereiro. Para os demais, nada a fazer.",
+  "status": "regulamentado",
+  "fontes": [
+   {
+    "nome": "Lei 15.588/2026 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+   },
+   {
+    "nome": "Lei Complementar 214/2025 (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   {
+    "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+   },
+   {
+    "nome": "Fenacon: tabelas do Imposto Seletivo na NF-e (IT 2026.004)",
+    "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/"
+   }
+  ],
+  "atualizadoEm": "2026-12-26"
  }
 ]

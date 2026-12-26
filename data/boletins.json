@@ -1,11 +1,98 @@
 [
  {
+  "data": "2026-12-26",
+  "edicao": 53,
+  "resumo": "Para médicos: a Receita aceita o CNPJ técnico de autônomos até 28/02/2027, e medicina não entra na dispensa de nanoempreendedor. No geral: a nota de aluguel de salas e a do Simples ficam para 01/03/2027, a Fazenda nega novo adiamento, e o app registra a decisão do STF que tirou o ISS da base do PIS e da Cofins.",
+  "itens": [
+   {
+    "titulo": "Receita aceita o CNPJ técnico de médicos autônomos até 28/02/2027",
+    "alcance": "saúde",
+    "tema": "obrigacoes",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-23",
+    "oQueMudou": "O comunicado conjunto da Receita e do Comitê Gestor do IBS, de 23/12, esclarece o cadastro depois do adiamento: os impostos novos começam em 01/03/2027, e a pessoa física pode se regularizar até 28/02/2027, sem penalidade. O Decreto 13.075/2026 ainda cita 01/01/2027. O guia da Receita também esclarece que a dispensa de nanoempreendedor só vale para ocupações permitidas ao MEI, e medicina não está nessa lista.",
+    "impacto": "O médico que atende como pessoa física precisa do cadastro em qualquer faixa de renda. Ganhou dois meses, mas a prefeitura pode exigir antes: Belo Horizonte desativa em 01/01/2027 os CPFs que emitem nota.",
+    "acao": "Fazer o CNPJ técnico em janeiro, com conta gov.br prata ou ouro, e conferir o aviso da prefeitura de cada médico sobre a nota.",
+    "prazo": "2027-02-28",
+    "fontes": [
+     {
+      "nome": "Receita Federal e CGIBS: comunicado conjunto (23/12/2026)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+     },
+     {
+      "nome": "Receita Federal – CNPJ para pessoas físicas, guia de perguntas e respostas 1.2",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf"
+     },
+     {
+      "nome": "Prefeitura de Belo Horizonte – Avisos da NFS-e",
+      "url": "https://prefeitura.pbh.gov.br/fazenda/bhiss/avisos"
+     }
+    ]
+   },
+   {
+    "titulo": "Nota de aluguel de salas e nota do Simples ficam para 1º de março",
+    "alcance": "geral",
+    "tema": "nfse",
+    "status": "regulamentado",
+    "dataPublicacao": "2026-12-22",
+    "oQueMudou": "O Ato Conjunto RFB/CGIBS nº 27, de 22/12, fixou em 01/03/2027 a nota fiscal de locação de imóveis e de bens móveis, de taxas de condomínio e de bens imateriais. Para as empresas do Simples que pagam tudo no DAS, a obrigação de emitir os documentos com CBS e IBS também começa nessa data.",
+    "impacto": "Clínica ou médico que aluga ou subloca consultório ganha dois meses para emitir essa nota. A clínica do Simples que paga no DAS não precisa mudar a nota em janeiro.",
+    "acao": "Listar os clientes que alugam ou cedem salas e testar a nota no Emissor Nacional, que já aceita a operação.",
+    "prazo": "2027-03-01",
+    "fontes": [
+     {
+      "nome": "Ato Conjunto RFB/CGIBS nº 27/2026 (CGIBS)",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
+     },
+     {
+      "nome": "Receita Federal – Cronograma dos documentos fiscais",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+     }
+    ]
+   },
+   {
+    "titulo": "STF tira o ISS da base do PIS e da Cofins, sem definir desde quando",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-10-21",
+    "oQueMudou": "Em 21/10/2026, o plenário do STF decidiu que o ISS não é receita da empresa e, por isso, não entra na base do PIS e da Cofins (Tema 118). O tribunal ainda não disse se a decisão alcança o passado: esse ponto pode ser examinado em recurso. A decisão é de outubro e ainda não tinha saído neste app.",
+    "impacto": "Clínicas e outras empresas que pagam ISS sobre a receita e PIS e Cofins de 3,65% podem ter valor a recuperar e pagar menos em janeiro e fevereiro. Usar o crédito antes da definição tem risco.",
+    "acao": "Levantar o ISS que entrou na base nos últimos cinco anos e avaliar com o jurídico antes de compensar.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "STF – ISS não integra base de cálculo do PIS e da Cofins (21/10/2026)",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-decide-que-iss-nao-integra-base-de-calculo-do-pis-e-da-cofins/"
+     }
+    ]
+   },
+   {
+    "titulo": "Fazenda nega novo adiamento da reforma, diz Ceron ao deixar o cargo",
+    "alcance": "geral",
+    "tema": "consumo",
+    "status": "em discussão",
+    "dataPublicacao": "2026-12-26",
+    "oQueMudou": "Em entrevista à Folha, reproduzida pelo Diário do Comércio, o secretário-executivo da Fazenda, Rogério Ceron, disse que a Receita estava pronta para começar em janeiro e que os dois meses a mais foram um gesto aos setores econômicos. Ele negou novos adiamentos e citou perda de arrecadação de até R$ 11 bilhões. George Santoro assume a Secretaria-Executiva.",
+    "impacto": "Reforça 1º de março como data de trabalho. O que ainda pode mudar o calendário é o julgamento do acordo no plenário do STF, sem data.",
+    "acao": "Manter o planejamento com início em 1º de março e usar janeiro e fevereiro para testar notas e apuração.",
+    "prazo": "",
+    "fontes": [
+     {
+      "nome": "Diário do Comércio – Adiamento foi 'gesto' a setores, diz Ceron",
+      "url": "https://diariodocomercio.com.br/economia/adiamento-reforma-tributaria-gesto-setores-ceron/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "data": "2026-12-25",
   "edicao": 52,
   "resumo": "Dia de Natal, sem novidade nova para os clientes médicos: segue o acordo do STF que leva a cobrança de CBS e IBS a 1º/03/2027 (Dino levou o julgamento ao plenário presencial, sem data). No geral, a imprensa projeta o DAS-MEI pelo menos R$ 7,10 mais caro em 2027, ainda sem ato oficial.",
   "itens": [
    {
-    "titulo": "DAS-MEI sobe pelo menos R$ 7,10 em 2027: INSS vai a R$ 87,15 e CBS/IBS somam R$ 1 fixo, mas os tributos só aparecem na guia a partir de abril, segundo o Seu Dinheiro",
+    "titulo": "DAS-MEI sobe ao menos R$ 7,10 em 2027, com CBS e IBS na guia só a partir de abril",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -119,7 +206,7 @@
   "resumo": "Para os clientes médicos: o STF (Toffoli) aplicou o rito abreviado na ação que quer estender a redução de 60% a estética e terapias complementares, sem decisão; o PLP 45 das filantrópicas segue na Câmara. No geral: Receita reabre o Beta da CBS em 04/01/2027 com notas reais, abre canal de manifestações do programa de conformidade e o Emissor Nacional da NFS-e já aceita as novas operações; a cobrança segue em 1º/03/2027, e a OAB e o PRD pedem mais ao STF.",
   "itens": [
    {
-    "titulo": "Toffoli aplica rito abreviado na ação que pede a redução de 60% da saúde para estética e terapias complementares (ADI 8060), segundo o Migalhas",
+    "titulo": "Toffoli aplica rito abreviado a pedido de redução de 60% para estética e terapias",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -136,7 +223,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor do IBS publicam comunicado conjunto (23/12) com a transição após o adiamento: cobrança em 1º/03/2027, mas notas já trazem IBS e CBS de teste em janeiro",
+    "titulo": "Receita detalha a transição: cobrança em março, notas com teste em janeiro",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -157,7 +244,7 @@
     ]
    },
    {
-    "titulo": "OAB pede ao STF adiar as etapas de 2027 da reforma para 1º/01/2028, mesmo após o acordo que levou a cobrança a março, segundo a Gazeta do Povo",
+    "titulo": "OAB pede ao STF que as etapas de 2027 da reforma fiquem para 2028",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -178,7 +265,7 @@
     ]
    },
    {
-    "titulo": "PRD aciona o STF contra a definição de autoridade fiscal do IBS: agentes de estados e municípios poderiam ficar de fora da fiscalização, segundo a Gazeta do Povo",
+    "titulo": "PRD questiona no STF a definição de autoridade fiscal do IBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -195,7 +282,7 @@
     ]
    },
    {
-    "titulo": "Receita reabre o ambiente Beta da CBS em 04/01/2027, com documentos fiscais reais; fechamento previsto em meados de fevereiro, segundo o Contábeis",
+    "titulo": "Receita reabre o Beta da CBS em 04/01/2027 com documentos fiscais reais",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -216,7 +303,7 @@
     ]
    },
    {
-    "titulo": "Receita abre canal para manifestações técnicas sobre a aplicação da CBS no Programa de Conformidade (PNCT 2027)",
+    "titulo": "Receita abre canal para dúvidas técnicas sobre a CBS no PNCT 2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -237,7 +324,7 @@
     ]
    },
    {
-    "titulo": "Emissor Nacional da NFS-e já aceita as novas operações da reforma (códigos 99.02 a 99.05) em produção e em teste; emissão obrigatória só em 1º/03/2027",
+    "titulo": "Emissor Nacional da NFS-e já aceita as novas operações da reforma",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -351,7 +438,7 @@
   "resumo": "Para clientes médicos: sem fato específico da saúde hoje; o adiamento da CBS e do IBS para 01/03/2027 segue valendo, e o STF só deve rediscutir em fevereiro, segundo a imprensa. No geral: o Rio passou a incluir IBS e CBS na base do ISS, o relator do Simples contesta o custo de R$ 100 bi, o TCU definiu critérios de reequilíbrio de contratos e saíram as tabelas do Imposto Seletivo. Edição extra das 17h: saiu a Resolução CGSN nº 199 (ajuste da apuração de IBS e CBS no Simples) e a Justiça de Goiás e do Mato Grosso manteve IBS e CBS na base do ICMS em liminares.",
   "itens": [
    {
-    "titulo": "Resolução CGSN nº 199 (DOU 22/12): empresas do Simples terão de ajustar a apuração de IBS e CBS quando os dados dos documentos fiscais estiverem errados ou faltando",
+    "titulo": "Simples terá de corrigir IBS e CBS quando a nota vier com erro ou incompleta",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -372,7 +459,7 @@
     ]
    },
    {
-    "titulo": "Justiça de Goiás (15/12) e TJMT (23/12) negam liminares e mantêm IBS e CBS na base do ICMS em 2027; decisões valem só para as autoras",
+    "titulo": "Justiça de GO e MT nega liminares para tirar IBS e CBS da base do ICMS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -393,7 +480,7 @@
     ]
    },
    {
-    "titulo": "Prefeitura do Rio inclui IBS e CBS na base de cálculo do ISS a partir de 2027 (Resolução SMF nº 3.443/2026)",
+    "titulo": "Rio inclui IBS e CBS na base do ISS a partir de 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -414,7 +501,7 @@
     ]
    },
    {
-    "titulo": "Relator do novo Simples contesta a Fazenda: impacto do teto de R$ 7 milhões seria de R$ 20 a 30 bilhões, e não R$ 100 bilhões",
+    "titulo": "Relator do Simples estima impacto do teto maior em R$ 20 a 30 bilhões",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -435,7 +522,7 @@
     ]
    },
    {
-    "titulo": "Informe Técnico 2026.004 traz as tabelas do Imposto Seletivo para NF-e e NFC-e; homologação em 21/01/2027 e produção em 02/02/2027",
+    "titulo": "Portal da NF-e publica tabelas do Imposto Seletivo com produção em 02/02/2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -452,7 +539,7 @@
     ]
    },
    {
-    "titulo": "TCU aprova o Acórdão 3.290/2026 com critérios para reequilibrar contratos de serviços terceirizados na troca de PIS/Cofins por CBS",
+    "titulo": "TCU aprova critérios para reequilibrar contratos terceirizados com a CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -558,7 +645,7 @@
   "resumo": "Para os clientes médicos: o CNPJ técnico dos médicos autônomos tende a ir para 1º/03/2027 com o adiamento, segundo a imprensa contábil, sem ato da Receita ainda; a Abimo reclama de distorção na importação por entidades imunes (posição de entidade). No geral: Dino levou ao plenário físico do STF o acordo que adia a CBS e o IBS para 1º/03/2027, que segue valendo por ora; a Receita e o CGIBS publicaram cinco atos e a Fazenda deve recorrer da liminar da noventena.",
   "itens": [
    {
-    "titulo": "Fato novo: Dino pede destaque e leva ao plenário físico do STF o julgamento do acordo que adia a CBS e o IBS; 1º/03/2027 segue valendo por ora",
+    "titulo": "Dino leva ao plenário físico do STF o acordo que adia CBS e IBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -579,7 +666,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: com o adiamento para 1º/03/2027, o CNPJ técnico dos médicos autônomos também passa para março, segundo a imprensa contábil",
+    "titulo": "CNPJ de médicos autônomos também passa para março, segundo a imprensa contábil",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -600,7 +687,7 @@
     ]
    },
    {
-    "titulo": "Indústria de dispositivos médicos (Abimo) reclama de distorção: entidades imunes pagam menos ao importar do que ao comprar de fabricante nacional",
+    "titulo": "Abimo reclama que imunes pagam menos ao importar que ao comprar no Brasil",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -617,7 +704,7 @@
     ]
    },
    {
-    "titulo": "Desembargador do TJSP afasta IBS e CBS da base do ISS de uma consultoria em São Paulo; decisão vale só para a autora",
+    "titulo": "Liminar no TJSP tira IBS e CBS da base do ISS de uma consultoria",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -638,7 +725,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor aprovam nova documentação técnica da Plataforma Pública do Split Payment (Ato Técnico Conjunto nº 17)",
+    "titulo": "Receita e Comitê Gestor aprovam novos manuais da plataforma do split payment",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -655,7 +742,7 @@
     ]
    },
    {
-    "titulo": "Cerca de 37% dos que optaram pelo Simples híbrido já pediram para sair, segundo o InvestNews",
+    "titulo": "Cerca de 37% dos optantes do Simples híbrido pedem para sair, diz InvestNews",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -672,7 +759,7 @@
     ]
    },
    {
-    "titulo": "Receita e CGIBS publicam cinco atos conjuntos em edição extra do DOU (21/12): importação, incorporação imobiliária, laudo para carro de PcD e seguros",
+    "titulo": "Receita e CGIBS publicam cinco atos sobre importação, imóveis, PcD e seguros",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -689,7 +776,7 @@
     ]
    },
    {
-    "titulo": "Fazenda vai recorrer da liminar que aplicou a noventena à CBS, segundo o JOTA",
+    "titulo": "Fazenda vai recorrer da liminar que aplicou a noventena à CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -706,7 +793,7 @@
     ]
    },
    {
-    "titulo": "Fenacon e CFC são admitidos como amici curiae na ação do STF sobre a reforma do consumo (ADI 8053), segundo as próprias entidades",
+    "titulo": "Fenacon e CFC dizem ter sido admitidos na ação do STF sobre a reforma",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -812,7 +899,7 @@
   "resumo": "Para os clientes médicos: sem fato novo específico do setor além da LC 242 (PDPs do SUS); o PLP 45 das filantrópicas segue na Câmara, sem data. No geral: Toffoli homologou em 21/12 o acordo que adia a CBS, o IBS e o Imposto Seletivo para 1º/03/2027 (PIS/Cofins seguem em janeiro e fevereiro; falta o plenário do STF). O teto do Simples ficou para 2027.",
   "itens": [
    {
-    "titulo": "Fato novo: Toffoli homologa o acordo e adia para 1º/03/2027 a cobrança da CBS, do IBS e do Imposto Seletivo; decisão ainda vai ao plenário do STF",
+    "titulo": "Toffoli homologa acordo e adia CBS, IBS e Seletivo para março de 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -837,7 +924,7 @@
     ]
    },
    {
-    "titulo": "Adiamento para março: AGU estima custo de até R$ 11,3 bilhões em 2027 e corte de R$ 10,2 bilhões nos repasses a dois fundos de compensação, segundo a imprensa",
+    "titulo": "AGU estima custo de até R$ 11,3 bilhões em 2027 com o adiamento para março",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -858,7 +945,7 @@
     ]
    },
    {
-    "titulo": "Juíza federal de SP concede liminar a uma empresa e suspende a cobrança da CBS por 90 dias (noventena); vale só para a autora",
+    "titulo": "Liminar suspende por 90 dias a cobrança da CBS para uma empresa de SP",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -879,7 +966,7 @@
     ]
    },
    {
-    "titulo": "Lei Complementar 242/2026 é sancionada: empresas de PDPs do SUS podem excluir certas receitas da base do IRPJ e da CSLL, e há ajustes na LC 214",
+    "titulo": "Lula sanciona lei que alivia IRPJ e CSLL de empresas em parcerias do SUS",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em vigor",
@@ -900,7 +987,7 @@
     ]
    },
    {
-    "titulo": "Sete UFs (SP, MG, PR, AL, PE, RS e DF) defendem incluir IBS e CBS na base do ICMS em 2027, segundo o JOTA; sem ato oficial",
+    "titulo": "Seis estados e o DF defendem IBS e CBS na base do ICMS em 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -917,7 +1004,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Motta adia o teto do Simples (PLP 108/2021) para 2027; relator não foi reeleito e precisa ser trocado",
+    "titulo": "Motta adia para 2027 a votação do novo teto do Simples",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -938,7 +1025,7 @@
     ]
    },
    {
-    "titulo": "Receita publica cartilha sobre a CBS: não há tributo sobre Pix ou salários, e o split payment é opcional no início",
+    "titulo": "Receita publica cartilha: CBS não incide sobre Pix nem salários",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em vigor",
@@ -1032,7 +1119,7 @@
   "resumo": "Clientes médicos: sem fato novo específico à tarde; a notícia central é geral: o STF referendou por 7 a 3 (segundo o Migalhas) a manutenção da CBS e do IBS em 1º/01/2027. No geral, a Câmara tirou da pauta o PLP 108 (teto do Simples de R$ 7 milhões), sem data nova, e a Receita publicou os Atos Conjuntos 16 a 18. Resumo das 7h segue valendo (CBS de 10,5%, Pix, split payment).",
   "itens": [
    {
-    "titulo": "Fato novo: STF referenda por 7 a 3 a decisão de Toffoli e mantém CBS e IBS em janeiro de 2027; Fux, Mendonça e Nunes Marques queriam a noventena para a CBS",
+    "titulo": "STF mantém CBS e IBS em janeiro de 2027 por 7 votos a 3",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1053,7 +1140,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Motta tira da pauta o PLP 108 (teto do Simples de R$ 7 milhões), sem data nova; Durigan fala em custo de até R$ 100 bilhões por ano",
+    "titulo": "Motta tira da pauta o teto de R$ 7 milhões do Simples, sem nova data",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -1074,7 +1161,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor publicam os Atos Conjuntos nº 16, 17 e 18: retorno de exportações, drawback sem habilitação extra até 30/06/2027 e transferência de bens do Reporto",
+    "titulo": "Receita publica atos sobre retorno de exportações, drawback e Reporto",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -1095,7 +1182,7 @@
     ]
    },
    {
-    "titulo": "Durigan: benefícios aprovados pelo Senado (agro e filantrópicas) podem elevar a CBS em até 0,5 ponto, de 10,5% para cerca de 11%",
+    "titulo": "Durigan estima que benefícios do Senado podem elevar a CBS em até 0,5 ponto",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1116,7 +1203,7 @@
     ]
    },
    {
-    "titulo": "Simples: Durigan diz que subir o teto para R$ 7 milhões custaria até R$ 100 bilhões por ano; PLP 108/2021 foi pautado na Câmara, mas não votado",
+    "titulo": "Durigan estima custo de até R$ 100 bilhões com teto maior do Simples",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -1137,7 +1224,7 @@
     ]
    },
    {
-    "titulo": "Receita nega que o Pix será taxado em 2027 e explica o split payment: opcional no início e sem imposto novo",
+    "titulo": "Receita nega taxação do Pix e explica que split payment não cria imposto",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em vigor",
@@ -1231,7 +1318,7 @@
   "resumo": "Para os clientes médicos: o Senado aprovou na noite de 16/12 o PLP 45/2026, que garante créditos de IBS e CBS às filantrópicas (vai à Câmara), e o PLP 321/2026, com regra do IRPJ/CSLL para PDPs do SUS (vai à sanção). No geral: estudo privado projeta alta de 59% na carga do comércio e 43,2% nos serviços com a CBS de 10,5%; o STF começa hoje, às 11h, o referendo da decisão de Toffoli que manteve a CBS em janeiro. Atualização das 17h: Receita restringe a compensação cruzada da CBS (Parecer Cosit 23/2026) e o Senado aprova o diferimento de IBS/CBS no agro (PLP 342/2026), com mudanças para cooperativas.",
   "itens": [
    {
-    "titulo": "Fato novo: Senado aprova o PLP 45/2026 (54 a 12) e garante créditos de IBS e CBS às filantrópicas, em derrota para o governo; texto vai à Câmara",
+    "titulo": "Senado aprova créditos de IBS e CBS às filantrópicas e texto vai à Câmara",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -1256,7 +1343,7 @@
     ]
    },
    {
-    "titulo": "Senado aprova o PLP 321/2026 (61 a 8): empresas de PDPs do SUS poderão excluir receitas da base do IRPJ e da CSLL; texto vai à sanção",
+    "titulo": "Senado aprova alívio de IRPJ e CSLL a parcerias do SUS e texto vai à sanção",
     "alcance": "saúde",
     "tema": "renda",
     "status": "em discussão",
@@ -1277,7 +1364,7 @@
     ]
    },
    {
-    "titulo": "Estudo da Asis Tax Tech: CBS de 10,5% pode elevar em 59% a carga federal do comércio e em 43,2% a dos serviços",
+    "titulo": "Estudo estima alta de 59% na carga federal do comércio com CBS de 10,5%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1294,7 +1381,7 @@
     ]
    },
    {
-    "titulo": "Receita restringe a compensação cruzada da CBS: só créditos escriturais de PIS/Cofins quitam a CBS (Parecer Cosit nº 23/2026)",
+    "titulo": "Receita restringe o uso de créditos antigos de PIS/Cofins para pagar a CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -1311,7 +1398,7 @@
     ]
    },
    {
-    "titulo": "Senado aprova o PLP 342/2026 (48 a 8): produtor rural poderá diferir IBS e CBS; emendas mexem nas regras de cooperativas; texto vai à Câmara",
+    "titulo": "Senado aprova adiamento de IBS e CBS para produtor rural e texto vai à Câmara",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1421,7 +1508,7 @@
   "resumo": "Rodada das 17h. Para os clientes médicos: Receita decide, na Solução de Consulta Cosit nº 229/2026, que a reversão de provisões técnicas das operadoras entra na base de PIS/Cofins (segundo a imprensa). No geral: Toffoli nega liminar para adiar a CBS e o IBS e o plenário virtual do STF referenda a decisão em 17 e 18/12; Ato Conjunto nº 15 amplia o prazo de pagamento de janeiro a outubro de 2027; Lei 15.588/2026 sancionada com o Imposto Seletivo; ADI 10/2026 garante crédito de CBS sobre estoque ao Simples regular. Para os clientes médicos: a Receita abriu a página oficial do CNPJ técnico (obrigatório em 01/01/2027 para o médico autônomo que se enquadra) e hospitais filantrópicos ampliam a mobilização pelos créditos de IBS/CBS (PLP 45/2026), ainda sem votação no Senado. No geral: Câmara cancela a audiência sobre IBS/CBS na base do ICMS e aprova projeto com incentivos setoriais (vai ao Senado); DeRE tem aviso de ajuste temporário, Ato Conjunto nº 11 trata do valor de imóveis e a API do PGDAS-D começa em 01/02/2027.",
   "itens": [
    {
-    "titulo": "Receita decide que a reversão de provisões técnicas das operadoras de planos de saúde entra na base de PIS/Cofins (Solução de Consulta Cosit nº 229/2026)",
+    "titulo": "Receita inclui reversão de provisões de planos de saúde no PIS/Cofins",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -1442,7 +1529,7 @@
     ]
    },
    {
-    "titulo": "Toffoli nega liminar para adiar a CBS e o IBS em 2027 e submete a decisão ao plenário virtual do STF (17 e 18/12)",
+    "titulo": "Toffoli nega liminar para adiar CBS e IBS e leva decisão ao plenário virtual",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -1467,7 +1554,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor ampliam o prazo para pagar o saldo de CBS e IBS de janeiro a outubro de 2027 (Ato Conjunto nº 15)",
+    "titulo": "Receita e CGIBS dão mais prazo para quitar saldo de CBS e IBS em 2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -1484,7 +1571,7 @@
     ]
    },
    {
-    "titulo": "Alckmin sanciona sem vetos a Lei 15.588/2026 (ajuste fiscal), que incorpora o Imposto Seletivo da MP 1.399",
+    "titulo": "Alckmin sanciona ajuste fiscal com regras do Imposto Seletivo, sem vetos",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em vigor",
@@ -1509,7 +1596,7 @@
     ]
    },
    {
-    "titulo": "Receita diz que empresas do Simples no regime regular têm direito ao crédito presumido de CBS sobre o estoque (Ato Declaratório Interpretativo 10/2026)",
+    "titulo": "Receita garante crédito de CBS sobre estoque ao Simples no regime regular",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -1526,7 +1613,7 @@
     ]
    },
    {
-    "titulo": "Estados e municípios criticam a ampliação dos limites do Simples (substitutivo do PLP 108): Fazenda estima perda de R$ 50 bilhões por ano",
+    "titulo": "Estados e municípios criticam limites maiores para o Simples",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -1547,7 +1634,7 @@
     ]
    },
    {
-    "titulo": "Receita abre página oficial sobre o CNPJ técnico, com guia 'Preciso de CNPJ?', para médicos e outros autônomos",
+    "titulo": "Receita abre página sobre o CNPJ técnico para médicos e outros autônomos",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -1568,7 +1655,7 @@
     ]
    },
    {
-    "titulo": "Hospitais filantrópicos ampliam mobilização por créditos de IBS e CBS (PLP 45/2026); Senado ainda não confirmou votação",
+    "titulo": "Hospitais filantrópicos pressionam Senado por créditos de IBS e CBS",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -1593,7 +1680,7 @@
     ]
    },
    {
-    "titulo": "DeRE: ajuste temporário no retorno do fechamento mensal (aviso MS1271); entrega de novembro não muda",
+    "titulo": "DeRE deixa de trazer por ora os totais por regime no fechamento mensal",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -1610,7 +1697,7 @@
     ]
    },
    {
-    "titulo": "Ato Conjunto RFB/CGIBS nº 11/2026 define como estimar o valor de mercado de imóvel para o redutor de ajuste de IBS/CBS",
+    "titulo": "Receita define como estimar o valor do imóvel para o redutor de IBS e CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -1631,7 +1718,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Câmara cancela a audiência de 15/12 sobre tirar IBS e CBS da base do ICMS (PLP 16/25); sem nova data",
+    "titulo": "Câmara cancela audiência sobre tirar IBS e CBS da base do ICMS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1648,7 +1735,7 @@
     ]
    },
    {
-    "titulo": "Câmara aprova projeto com incentivos para reciclagem, cultura e aviação regional e uma regra para empresas de PDPs do SUS; texto vai ao Senado",
+    "titulo": "Câmara aprova incentivos para reciclagem, cultura e aviação e envia ao Senado",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1665,7 +1752,7 @@
     ]
    },
    {
-    "titulo": "Receita divulga documentação da nova API do PGDAS-D; API entra em produção em 01/02/2027",
+    "titulo": "Receita divulga a nova API do PGDAS-D, que entra em produção em 01/02/2027",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -1771,7 +1858,7 @@
   "resumo": "Para os clientes médicos, nada novo e específico hoje: valem a CBS de 10,5% (perto de 4,2% na saúde) e a redução de 60%. No geral: Receita e CGIBS consolidam num só ato (nº 12) as regras de 18 documentos fiscais; Fecomércios pedem entrada na ação do STF que quer adiar a CBS, ainda sem decisão; hoje a Câmara debate a base de cálculo do ICMS. Receita e CGIBS também definem a correção pelo IPCA de valores da CBS e do IBS (Ato nº 13). Hoje vencem a opção das cooperativas e a 1ª entrega da DeRE.",
   "itens": [
    {
-    "titulo": "Câmara faz hoje (15/12) audiência sobre excluir IBS e CBS da base de cálculo do ICMS na transição (PLP 16/25)",
+    "titulo": "Câmara marca audiência sobre tirar IBS e CBS da base do ICMS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1788,7 +1875,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor consolidam em um só ato as regras de 18 documentos fiscais eletrônicos de IBS e CBS (Ato Conjunto nº 12)",
+    "titulo": "Receita e Comitê Gestor unificam as regras de 18 documentos fiscais",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -1809,7 +1896,7 @@
     ]
    },
    {
-    "titulo": "Receita e CGIBS definem correção pelo IPCA de valores da CBS e do IBS (Ato Conjunto nº 13)",
+    "titulo": "Receita e CGIBS definem correção pelo IPCA de valores da CBS e do IBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -1830,7 +1917,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Fecomércios de MS, RN e RS pedem para entrar como amicus curiae na ação do STF que quer adiar a CBS (ADI 8053); sem decisão",
+    "titulo": "Fecomércios de MS, RN e RS pedem para entrar na ação que quer adiar a CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1851,7 +1938,7 @@
     ]
    },
    {
-    "titulo": "Ministro Mendonça (STF) prevê 'enxurrada de processos' com a reforma e cita a ADI 8053",
+    "titulo": "Mendonça prevê enxurrada de processos com a reforma",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -1961,7 +2048,7 @@
   "resumo": "Para os clientes médicos: a CBS de 2027 está fechada em 10,5% (Resolução do Senado nº 61/2026), perto de 4,2% na saúde pelas contas do escritório, e a ADI 8060 tenta estender o desconto de 60% à estética. No geral: EC 143 promulgada, nova regra para usar créditos de PIS/Cofins na CBS e Beta da CBS fechado desde hoje; cooperativas têm até 15/12 e a DeRE vence em 15/12. Na rodada das 17h: nova ação no STF (Confederação Nacional de Serviços) pede adiar a CBS para março, ainda sem decisão.",
   "itens": [
    {
-    "titulo": "Fato novo: CBS de 10,5% para 2027 vira a Resolução do Senado nº 61/2026, já publicada no Diário Oficial",
+    "titulo": "CBS de 10,5% para 2027 é publicada no Diário Oficial",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -1982,7 +2069,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Emenda Constitucional 143/2026 (ajuste fiscal) é promulgada em 11/12; corte de 30% no custeio poupa os mínimos de saúde e educação",
+    "titulo": "Emenda do ajuste fiscal é promulgada e poupa mínimos de saúde e educação",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em vigor",
@@ -2003,7 +2090,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Confederação Nacional de Serviços pede ao STF adiar a CBS para março, com base na noventena; Toffoli também é o relator",
+    "titulo": "Confederação Nacional de Serviços pede ao STF adiar a CBS para março",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2020,7 +2107,7 @@
     ]
    },
    {
-    "titulo": "Receita cria o Pedido de Utilização de Crédito (PUC) para usar saldo de PIS/Cofins no pagamento da CBS (IN RFB nº 2.355)",
+    "titulo": "Receita cria pedido para usar saldo de PIS/Cofins no pagamento da CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -2041,7 +2128,7 @@
     ]
    },
    {
-    "titulo": "Receita fecha o ambiente Beta da CBS a partir de 14/12 para preparar a produção; novas APIs de apuração já liberadas",
+    "titulo": "Receita tira o Beta da CBS do ar a partir de 14/12 para preparar a produção",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -2062,7 +2149,7 @@
     ]
    },
    {
-    "titulo": "Conselho de profissionais de beleza pede ao STF a redução de 60% dada aos serviços de saúde (ADI 8060); Toffoli pede informações",
+    "titulo": "Setor de beleza pede ao STF a redução de 60% dada à saúde",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -2079,7 +2166,7 @@
     ]
    },
    {
-    "titulo": "CNI: pesquisa mostra que 77% das indústrias querem adiar a CBS; 71% veem risco para a produção e as vendas",
+    "titulo": "Pesquisa da CNI mostra que 77% das indústrias querem adiar a CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2100,7 +2187,7 @@
     ]
    },
    {
-    "titulo": "Itaú BBA estima que a CBS soma 0,55 ponto ao IPCA de 2027, com serviços encarecendo e alimentos mais baratos",
+    "titulo": "Itaú BBA estima que a CBS soma 0,55 ponto ao IPCA de 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2117,7 +2204,7 @@
     ]
    },
    {
-    "titulo": "Governo federal terá de revisar mais de 218 mil contratos (R$ 538 bilhões por ano) por causa da reforma, segundo dados do MGI",
+    "titulo": "Governo terá de revisar mais de 218 mil contratos por causa da reforma",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2134,7 +2221,7 @@
     ]
    },
    {
-    "titulo": "Água mineral entra na regra geral e pagará 10,5% em 2027; Nikolas Ferreira anuncia projeto para zerar o imposto",
+    "titulo": "Água mineral pagará 10,5% em 2027 e deputado promete projeto para zerar",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2151,7 +2238,7 @@
     ]
    },
    {
-    "titulo": "Receita divulga comunicado do Cashback Desconto da CBS para energia, água, esgoto, gás e telecom, com limite de R$ 37 por documento fiscal",
+    "titulo": "Receita orienta cashback da CBS nas contas de luz, água, gás e telefone",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -2265,7 +2352,7 @@
   "resumo": "Para os clientes médicos: a Câmara aprovou em 2º turno a PEC do ajuste fiscal, com o corte de custeio poupando saúde e educação; a DeRE já aceita os códigos da versão 1.4.0 e a 1ª entrega mensal vence em 15/12. No geral: o pacote fiscal com o Imposto Seletivo vai à sanção e a Receita e a PGFN publicaram novidades sobre CBS/IBS.",
   "itens": [
    {
-    "titulo": "Fato novo: Câmara aprova a PEC do ajuste fiscal em 2º turno (362 a 121); promulgação marcada para hoje, e o corte de 30% no custeio não vale para saúde e educação",
+    "titulo": "Câmara aprova ajuste fiscal em 2º turno e texto segue para promulgação",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -2286,7 +2373,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Câmara conclui o pacote fiscal (PL 6.155/2026) na madrugada de 11/12, com as alíquotas do Imposto Seletivo; texto vai à sanção",
+    "titulo": "Câmara conclui pacote fiscal com alíquotas do Seletivo e envia à sanção",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2307,7 +2394,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Câmara aprova em 1º turno a PEC do ajuste fiscal (356 a 116); Senado manteve compensação de créditos de PIS/Cofins com a CBS",
+    "titulo": "Câmara aprova em 1º turno a PEC do ajuste fiscal por 356 a 116",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2328,7 +2415,7 @@
     ]
    },
    {
-    "titulo": "PGFN conclui que IBS e CBS não entram na base de cálculo do IPI (Parecer SEI nº 3.207/2026)",
+    "titulo": "PGFN conclui que IBS e CBS não entram na base do IPI",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -2349,7 +2436,7 @@
     ]
    },
    {
-    "titulo": "DeRE: ambientes de produção já aceitam os códigos de tributação da versão 1.4.0 desde 10/12",
+    "titulo": "DeRE já aceita em produção os códigos de tributação da versão 1.4.0",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -2475,7 +2562,7 @@
   "resumo": "Para os clientes médicos: com a CBS de 10,5% aprovada pelo Senado, a redução de 60% da saúde levaria a cerca de 4,2% (conta nossa); laboratórios alertam para custo de insumos na transição e o Ministério da Saúde defende o Imposto Seletivo. No geral: o Plenário do Senado fixou a CBS em 10,5%, a Câmara aprovou o pacote fiscal e a Receita disse ao STF que adiar custaria R$ 65,5 bilhões. Atualização das 17h: o Senado aprovou a PEC do ajuste fiscal (corte de 30% no custeio não vale para saúde e educação; vai à Câmara) e as incorporadoras pediram mais 90 dias para a CBS.",
   "itens": [
    {
-    "titulo": "Fato novo: Plenário do Senado aprova a CBS de 10,5% para 2027 (PRS 76/2026); com a redução de 60%, a saúde ficaria perto de 4,2%",
+    "titulo": "Senado aprova CBS de 10,5% em 2027 e saúde ficaria perto de 4,2%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -2496,7 +2583,7 @@
     ]
    },
    {
-    "titulo": "Receita diz ao STF que adiar a reforma por um ano custaria R$ 65,5 bilhões (90 dias: R$ 24,1 bilhões); CNS abre nova ação",
+    "titulo": "Receita estima que um ano de adiamento custaria R$ 65,5 bilhões",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2521,7 +2608,7 @@
     ]
    },
    {
-    "titulo": "Câmara aprova o pacote fiscal por 361 a 122, com o conteúdo do Imposto Seletivo; texto vai ao Senado",
+    "titulo": "Câmara aprova pacote fiscal com o Imposto Seletivo e envia ao Senado",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2542,7 +2629,7 @@
     ]
    },
    {
-    "titulo": "Laboratórios alertam que a reforma pode encarecer exames na transição, por insumos importados e regras de crédito",
+    "titulo": "Laboratórios alertam que a reforma pode encarecer exames na transição",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -2563,7 +2650,7 @@
     ]
    },
    {
-    "titulo": "Ministério da Saúde defende o Imposto Seletivo como instrumento de prevenção de doenças crônicas",
+    "titulo": "Saúde defende o Imposto Seletivo para prevenir doenças crônicas",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -2580,7 +2667,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Senado aprova a PEC do ajuste fiscal em dois turnos (68 a 7 e 66 a 8); corte de 30% no custeio não vale para saúde e educação; texto vai à Câmara",
+    "titulo": "Senado aprova PEC do ajuste que poupa saúde e educação do corte no custeio",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -2706,7 +2793,7 @@
   "resumo": "Para os clientes médicos: a Receita reabriu o diálogo com a OCB sobre o decreto que impede cooperativas de saúde de deduzir repasses a médicos, e a opção das cooperativas vai até 15/12. No geral: a CAE do Senado aprovou a CBS de 10,5% para 2027 (o TCU calculou 11,3%) e o texto vai ao Plenário, a Receita prorrogou as consultas de IR mínimo/dividendos (13/12) e da ZFM (14/12), o pacote fiscal com o Imposto Seletivo pode ser votado na Câmara e a Fiesp pede adiar a reforma para 2028.",
   "itens": [
    {
-    "titulo": "Fato novo: CAE do Senado aprova CBS de 10,5% para 2027, abaixo dos 11,3% do TCU; texto vai ao Plenário com urgência",
+    "titulo": "CAE aprova CBS de 10,5% para 2027 e leva o texto ao Plenário",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2727,7 +2814,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Durigan diz que governo chega a 'entendimentos comuns' com o relator da CBS; CAE analisa hoje (9/12), às 12h, a alíquota, com Braga em cerca de 10% contra 11,3% do governo",
+    "titulo": "Durigan vê entendimento com relator antes da votação da CBS na CAE",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2752,7 +2839,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Receita reabre diálogo com a OCB sobre o Decreto 13.194; cooperativas médicas ainda não podem deduzir repasses a médicos e o prazo de opção vai até 15/12",
+    "titulo": "Receita reabre diálogo com cooperativas sobre o Decreto 13.194",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -2777,7 +2864,7 @@
     ]
    },
    {
-    "titulo": "Receita prorroga as consultas públicas: IR mínimo, lucros e dividendos vai até 13/12 e produtos da Zona Franca (IPI) até 14/12",
+    "titulo": "Receita estende consultas sobre IR mínimo e produtos da Zona Franca",
     "alcance": "geral",
     "tema": "renda",
     "status": "regulamentado",
@@ -2798,7 +2885,7 @@
     ]
    },
    {
-    "titulo": "Pacote fiscal na Câmara: votação pode ser hoje (9/12) e o Imposto Seletivo deve entrar no texto; PEC corta 30% das emendas",
+    "titulo": "Pacote fiscal com o Imposto Seletivo pode ir a voto na Câmara",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2823,7 +2910,7 @@
     ]
    },
    {
-    "titulo": "Fiesp pede formalmente adiar o início efetivo da reforma de janeiro de 2027 para janeiro de 2028; governo diz que não cogita adiar",
+    "titulo": "Fiesp pede adiar o início da reforma de 2027 para 2028",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2957,7 +3044,7 @@
   "resumo": "Para clientes médicos: DeRE já recebe eventos mensais, com entrega de novembro em 15/12 (operadoras e cooperativas), e a Fhemig já pede CNPJ de médicos autônomos nos plantões. No geral: a CAE adiou para quarta (9/12), às 12h, o relatório sobre a alíquota da CBS (TCU: 11,3%; IBPT: no máximo 9,53%); a Fazenda diz que mantém o calendário de 2027 e aliviará exigências; Receita defere 376.551 opções pelo Simples e a NFS-e Nacional ganha novo modelo.",
   "itens": [
    {
-    "titulo": "Fato novo: CAE adia para quarta (9/12), às 12h, o relatório do Senado sobre a alíquota da CBS; Braga quer mais conversa com a Fazenda",
+    "titulo": "CAE adia para quarta o relatório sobre a alíquota da CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -2978,7 +3065,7 @@
     ]
    },
    {
-    "titulo": "Fazenda diz que manterá o calendário de 2027 e aliviará exigências por via administrativa; alguns documentos fiscais ficam para março",
+    "titulo": "Fazenda mantém 2027 e promete aliviar exigências por via administrativa",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -2995,7 +3082,7 @@
     ]
    },
    {
-    "titulo": "Estudo do IBPT com a PriceTax sugere que o Senado fixe a CBS em no máximo 9,53%; a votação na CAE foi adiada para 9/12",
+    "titulo": "IBPT estima que a CBS de 2027 não precisa passar de 9,53%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -3016,7 +3103,7 @@
     ]
    },
    {
-    "titulo": "DeRE: ambiente Beta já recebe os eventos mensais desde 4/12; a 1ª entrega (competência novembro/2026) vence em 15/12",
+    "titulo": "DeRE passa a receber eventos mensais e 1ª entrega vence em 15/12",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -3033,7 +3120,7 @@
     ]
    },
    {
-    "titulo": "Receita defere 376.551 opções pelo Simples Nacional para 2027; cancelamento vai até 20/12",
+    "titulo": "Receita aceita 376.551 opções pelo Simples para 2027",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -3054,7 +3141,7 @@
     ]
    },
    {
-    "titulo": "NFS-e Nacional ganha novo modelo com campos de IBS e CBS (Simples e locações); sem os dados, a nota é desconformidade",
+    "titulo": "NFS-e Nacional ganha modelo com campos de IBS e CBS",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -3075,7 +3162,7 @@
     ]
    },
    {
-    "titulo": "Fhemig já exige CNPJ de médicos autônomos nos credenciamentos de plantão de dezembro, por causa da reforma",
+    "titulo": "Fhemig já exige CNPJ de médicos autônomos para plantões",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -3092,7 +3179,7 @@
     ]
    },
    {
-    "titulo": "Entidades da saúde se mobilizam: Abramed lança cartilha sobre a reforma na medicina diagnóstica; APM e SindHosp debatem o impacto para médicos",
+    "titulo": "Entidades da saúde lançam cartilha e debatem o impacto da reforma",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -3234,7 +3321,7 @@
   "resumo": "Para os clientes médicos, nada específico do setor hoje; o mais próximo é a corrida pela alíquota da CBS, com votação na CAE do Senado marcada para terça (8/12). No geral: a Receita promete cerca de 30 atos conjuntos com o CGIBS já nesta semana, a Fiesp promete recorrer para adiar a reforma, Appy sugere até nove meses de testes e o Simples ganhou regra que impede voltar ao DAS após ressarcimento.",
   "itens": [
    {
-    "titulo": "Prazo de 5 dias no STF vence por volta de hoje e a Fiesp promete recorrer para adiar a reforma em um ano",
+    "titulo": "Fiesp promete recorrer para adiar a reforma em um ano",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -3255,7 +3342,7 @@
     ]
    },
    {
-    "titulo": "Simples: decreto veda a volta ao DAS de quem recebeu ressarcimento de IBS/CBS; cancelar a opção pelo regime regular vai até 20/12",
+    "titulo": "Simples veda a volta ao DAS de quem recebeu ressarcimento de IBS ou CBS",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -3276,7 +3363,7 @@
     ]
    },
    {
-    "titulo": "Receita publica Nota Técnica que amplia a flexibilidade da NF-e e da NFC-e na implantação da reforma",
+    "titulo": "Receita flexibiliza regras da NF-e e da NFC-e no início da reforma",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -3293,7 +3380,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor do IBS devem publicar cerca de 30 atos conjuntos da reforma já nesta semana, segundo integrantes da Receita",
+    "titulo": "Receita promete cerca de 30 atos conjuntos da reforma a partir desta semana",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -3314,7 +3401,7 @@
     ]
    },
    {
-    "titulo": "Appy defende ampliar em até nove meses o período de testes da reforma, sem cobrar o novo imposto nesse prazo",
+    "titulo": "Appy propõe até nove meses de testes sem cobrar o novo imposto",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -3456,7 +3543,7 @@
   "resumo": "Para clientes médicos: a OCB detalha que o Decreto 13.194 impede as cooperativas de saúde de deduzir os repasses a médicos da base (o governo diz que não há aumento de carga; prazo de opção até 15/12), e Lula descarta mexer nos pisos de saúde e educação na nova PEC. No geral: a CAE do Senado votará a alíquota da CBS na terça (8/12) e a Receita libera o módulo de receitas anteriores do PGDAS-D (conferência até 20/12). Sem decisão do STF até agora.",
   "itens": [
    {
-    "titulo": "Fato novo: CAE do Senado põe a alíquota de referência da CBS em votação na terça (8/12), às 10h; relator ainda não apresentou parecer",
+    "titulo": "CAE pauta a alíquota da CBS para terça ainda sem parecer do relator",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -3473,7 +3560,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: OCB detalha que o Decreto 13.194 impede cooperativas de saúde de deduzir da base os repasses a médicos; governo diz que não há aumento de carga",
+    "titulo": "OCB aponta que decreto barra deduzir repasses a médicos cooperados",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -3494,7 +3581,7 @@
     ]
    },
    {
-    "titulo": "Lula descarta mexer nos pisos de saúde e educação na nova PEC de ajuste fiscal",
+    "titulo": "Lula descarta mexer nos pisos de saúde e educação em nova PEC",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -3519,7 +3606,7 @@
     ]
    },
    {
-    "titulo": "PGDAS-D: Receita libera o módulo de Receitas Brutas Anteriores; empresas do Simples têm até 20/12 para conferir os dados de dez/2025 a nov/2026",
+    "titulo": "Simples deve conferir receitas anteriores no PGDAS-D até 20/12",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -3661,7 +3748,7 @@
   "resumo": "Para clientes médicos: o prazo das cooperativas para optar pelo regime específico de IBS/CBS termina em 15/12 e a OCB critica o novo decreto (nas cooperativas médicas, a base de cálculo). No geral: o Decreto 13.194 revisou o regulamento da CBS em 2/12; Toffoli deu 5 dias a governo e Congresso sobre o adiamento e a CNI pediu adiar para junho de 2027. Edição reforçada às 17h.",
   "itens": [
    {
-    "titulo": "Prazo das cooperativas para optar pelo regime específico de IBS/CBS termina em 15/12/2026, por decisão judicial",
+    "titulo": "Cooperativas têm até 15/12 para optar pelo regime específico de IBS e CBS",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "regulamentado",
@@ -3678,7 +3765,7 @@
     ]
    },
    {
-    "titulo": "Decreto 13.194 (2/12) revisa 81 artigos do regulamento da CBS; Resolução CGIBS nº 23 ajusta o IBS",
+    "titulo": "Governo publica decreto que revisa 81 artigos do regulamento da CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -3703,7 +3790,7 @@
     ]
    },
    {
-    "titulo": "OCB diz que o Decreto 13.194 pode inviabilizar cooperativas; nas cooperativas médicas o ponto é a base de cálculo",
+    "titulo": "OCB alerta que o Decreto 13.194 pode inviabilizar cooperativas",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -3724,7 +3811,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Toffoli dá 5 dias a governo e Congresso sobre o pedido de adiamento da reforma (ADI 8053), sem decidir a liminar",
+    "titulo": "Toffoli dá 5 dias a governo e Congresso sobre o pedido de adiamento",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -3745,7 +3832,7 @@
     ]
    },
    {
-    "titulo": "CNI pede a Lula adiar a reforma para junho de 2027 ou, ao menos, seis meses de fiscalização só orientativa, sem multas",
+    "titulo": "CNI pede a Lula adiar a reforma ou fiscalizar sem multas por seis meses",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -3766,7 +3853,7 @@
     ]
    },
    {
-    "titulo": "TCU homologa por unanimidade a metodologia da CBS de 2028 e do redutor de compras públicas (aprovação já ocorrida em 2/12)",
+    "titulo": "TCU aprova método para calcular a CBS de 2028",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -3791,7 +3878,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: comissão mista da MP 1.399 (Imposto Seletivo) é instalada com Eliziane Gama na presidência; relator prevê votar na próxima semana",
+    "titulo": "Comissão do Imposto Seletivo é instalada e relator prevê voto na outra semana",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -3925,7 +4012,7 @@
   "resumo": "Para clientes médicos: a Receita e o CGIBS regulamentaram o programa de conformidade de 2027 (sem multa por interpretação razoável de boa-fé) e aprovaram a DeRE 1.4.0 para operadoras. No geral: comissão mista do Imposto Seletivo instalada, TCU pauta o cálculo da CBS de 2028 e a Receita vê baixa adesão à CBS nas notas; Braga mira votar a CBS até 9/12.",
   "itens": [
    {
-    "titulo": "DeRE: Receita e CGIBS aprovam a versão 1.4.0 da documentação técnica (Ato Técnico Conjunto nº 13, de 30/11)",
+    "titulo": "Receita e CGIBS aprovam a versão 1.4.0 dos manuais da DeRE",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -3942,7 +4029,7 @@
     ]
    },
    {
-    "titulo": "Programa de conformidade de 2027: Ato Conjunto RFB/CGIBS nº 9 protege contribuinte de boa-fé contra multa por divergência de interpretação",
+    "titulo": "Ato protege de multa quem interpretar a CBS de boa-fé em 2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -3967,7 +4054,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: comissão mista da MP 1.399 (Imposto Seletivo) é instalada; Reginaldo Lopes é o relator e deve manter o texto",
+    "titulo": "Reginaldo Lopes relata o Imposto Seletivo e deve manter o texto",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -3988,7 +4075,7 @@
     ]
    },
    {
-    "titulo": "Receita mede a adesão à CBS: cerca de 600 milhões de documentos emitidos sem destaque da CBS; 45% das notas de mercadorias já trazem o tributo",
+    "titulo": "Receita conta cerca de 600 milhões de documentos sem destaque da CBS",
     "alcance": "geral",
     "tema": "nfse",
     "status": "em discussão",
@@ -4009,7 +4096,7 @@
     ]
    },
    {
-    "titulo": "TCU pauta para 2/12 a metodologia da alíquota de referência da CBS de 2028 e do redutor de compras públicas",
+    "titulo": "TCU pauta o método da alíquota da CBS de 2028",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4026,7 +4113,7 @@
     ]
    },
    {
-    "titulo": "Receita libera o aplicativo de inscrição no CNPJ da pessoa física com atividade econômica (PFAE): médico autônomo já pode se preparar para 2027",
+    "titulo": "Receita libera app de CNPJ para médicos e outros autônomos",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -4047,7 +4134,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Braga prevê recalcular a CBS com foco no hiato de conformidade (15,9% do TCU) e votar até 9/12; IFI vê cenários de 11,03% a 11,42%",
+    "titulo": "Braga prevê recalcular a CBS e votar o tema até 9/12",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4072,7 +4159,7 @@
     ]
    },
    {
-    "titulo": "Pressão por adiamento da CBS cresce: Abras pede cobrança em 2028 e setor digital quer 180 dias; ação no STF segue sem decisão",
+    "titulo": "Supermercados e setor digital pedem mais prazo para a cobrança da CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4097,7 +4184,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: comissão mista da MP 1.399 (Imposto Seletivo) tem instalação marcada para 2/12, com relator ainda indefinido e 179 emendas",
+    "titulo": "Comissão do Imposto Seletivo tem instalação marcada e 179 emendas",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4114,7 +4201,7 @@
     ]
    },
    {
-    "titulo": "Receita abre consulta pública sobre os produtos da Zona Franca de Manaus que seguem com IPI em 2027; contribuições até 9/12",
+    "titulo": "Receita abre consulta sobre produtos da Zona Franca que seguem com IPI",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4232,7 +4319,7 @@
   "resumo": "Para clientes médicos: a IFI, órgão do Senado, estima que serviços e dispositivos de saúde pesam 0,44 ponto na CBS de 11,3% (ainda sem ato oficial). No geral: a Câmara cancelou a audiência de 2/12 com a Receita; o Senado segue com meta de votar a alíquota até 9/12 e prazo de 15/12.",
   "itens": [
    {
-    "titulo": "Fato novo: IFI (Senado) estima que serviços e dispositivos de saúde pesam 0,44 ponto percentual na CBS de 11,3%",
+    "titulo": "IFI estima que saúde pesa 0,44 ponto na alíquota da CBS",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -4257,7 +4344,7 @@
     ]
    },
    {
-    "titulo": "DeRE: Produção Restrita passa a receber os eventos transacionais (testes das operadoras)",
+    "titulo": "DeRE passa a receber eventos transacionais no ambiente de testes",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -4274,7 +4361,7 @@
     ]
    },
    {
-    "titulo": "Braga quer fixar a CBS com 'freio de arrumação': Receita, Fazenda e TCU informariam o hiato de conformidade a cada trimestre",
+    "titulo": "Braga propõe freio na CBS com revisão trimestral da sonegação",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4295,7 +4382,7 @@
     ]
    },
    {
-    "titulo": "Receita cria a natureza jurídica 413-8 no CNPJ para pessoas físicas contribuintes de CBS e IBS",
+    "titulo": "Receita cria natureza jurídica no CNPJ para pessoas físicas na CBS e IBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -4316,7 +4403,7 @@
     ]
    },
    {
-    "titulo": "Comissão de Finanças da Câmara ouve a Receita sobre a regulamentação da reforma na quarta (2/12), às 10h",
+    "titulo": "Comissão da Câmara marca audiência com a Receita sobre a reforma",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4333,7 +4420,7 @@
     ]
    },
    {
-    "titulo": "Comissão mista da MP do Imposto Seletivo (MP 1.399): instalação marcada para 1º/12 pode ter ficado para 2/12",
+    "titulo": "Instalação da comissão do Imposto Seletivo pode ter passado para 2/12",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4354,7 +4441,7 @@
     ]
    },
    {
-    "titulo": "STJ: ministros propõem usar o valor da causa para dividir disputas de CBS e IBS entre Justiça estadual e federal",
+    "titulo": "Ministros do STJ propõem dividir ações de CBS e IBS pelo valor da causa",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -4371,7 +4458,7 @@
     ]
    },
    {
-    "titulo": "Split payment: Serpro diz que cerca de 20 empresas testam o sistema; implantação depende de ato conjunto",
+    "titulo": "Serpro testa o split payment com cerca de 20 empresas",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -4392,7 +4479,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Comissão de Finanças da Câmara cancela a audiência com a Receita marcada para 2/12",
+    "titulo": "Câmara cancela audiência com a Receita sobre a reforma",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -4510,7 +4597,7 @@
   "resumo": "Sem fato novo específico para clientes médicos hoje. No geral: a Receita abriu consulta pública (até 9/12) sobre o IR mínimo e a tributação de lucros e dividendos, que interessa a médicos sócios; o CGIBS calcula CBS de 12,3% sem a premissa de queda da sonegação (TCU: 11,3%); e a Receita descarta adiar a reforma e promete não punir erro de boa-fé, enquanto Appy fala em adiar por nove meses.",
   "itens": [
    {
-    "titulo": "Receita abre consulta pública sobre a regulamentação do IR mínimo das altas rendas e da tributação de lucros e dividendos; contribuições vão até 9/12",
+    "titulo": "Receita abre consulta sobre IR mínimo, lucros e dividendos até 9/12",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -4531,7 +4618,7 @@
     ]
    },
    {
-    "titulo": "CGIBS calcula que a CBS chegaria a cerca de 12,3% sem a premissa de queda da sonegação, contra 11,3% do TCU",
+    "titulo": "CGIBS calcula CBS de 12,3% se a sonegação não cair",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4552,7 +4639,7 @@
     ]
    },
    {
-    "titulo": "Appy diz que o ideal seria adiar a cobrança por nove meses; Receita descarta adiar e promete não punir erro de boa-fé",
+    "titulo": "Appy defende adiar cobrança por nove meses, mas Receita descarta",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -4573,7 +4660,7 @@
     ]
    },
    {
-    "titulo": "Serpro vai investir R$ 3 bilhões em dois data centers (Brasília e São Paulo) até 2028 para processar os dados da reforma tributária",
+    "titulo": "Serpro vai investir R$ 3 bilhões em data centers para a reforma",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -4691,7 +4778,7 @@
   "resumo": "Sem fato novo específico para clientes médicos hoje; pendentes seguem o PLP 45/2026 (filantrópicas de saúde) e a lista de medicamentos com alíquota zero. No geral: Toffoli é relator da ação no STF que pede adiar a CBS, a OAB também vai ao STF, e Trabuco será o próximo ministro da Fazenda. Na rodada da tarde: Receita e Comitê Gestor esclarecem que nem todo condomínio precisa emitir documento fiscal de IBS/CBS.",
   "itens": [
    {
-    "titulo": "Fato novo: Toffoli é sorteado relator da ação das confederações no STF que pede adiar a CBS; OAB aprova atuar no Supremo por 12 meses de adiamento",
+    "titulo": "Toffoli vai relatar pedido para adiar a CBS e OAB decide atuar no STF",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4716,7 +4803,7 @@
     ]
    },
    {
-    "titulo": "Trabuco aceita convite de Lula e será ministro da Fazenda a partir de 2027; Durigan fica até a transição",
+    "titulo": "Trabuco aceita ser ministro da Fazenda a partir de 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4737,7 +4824,7 @@
     ]
    },
    {
-    "titulo": "STJ instala o Observatório da Reforma Tributária sobre o Consumo para acompanhar a litigiosidade de IBS, CBS e Imposto Seletivo",
+    "titulo": "STJ cria observatório para acompanhar disputas sobre IBS e CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em vigor",
@@ -4758,7 +4845,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor esclarecem: nem todo condomínio precisa emitir documento fiscal de IBS/CBS",
+    "titulo": "Receita esclarece que nem todo condomínio precisa emitir nota de IBS e CBS",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -4876,7 +4963,7 @@
   "resumo": "Hoje à tarde: confederações do agro, comércio e transporte foram ao STF pedir adiamento da CBS e do IBS de 2027, e a IFI, órgão do Senado, calculou que sem as exceções da lei a CBS seria de 7,0% (10,78% com ajuste do ICMS), contra 11,3% do TCU. O relator Braga quer medir a sonegação a cada trimestre. A NFS-e Release 2 vai à produção em 7/12; a Fazenda não cogita adiar a reforma.",
   "itens": [
    {
-    "titulo": "CNA, CNC e CNT pedem ao STF o adiamento da CBS e do IBS de janeiro de 2027",
+    "titulo": "Confederações pedem ao STF adiar a cobrança da CBS e do IBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4893,7 +4980,7 @@
     ]
    },
    {
-    "titulo": "Imposto Seletivo: comissão mista da MP 1.399 deve ser instalada em 1º/12, com Reginaldo Lopes como relator",
+    "titulo": "Comissão do Imposto Seletivo deve ser instalada em 1º/12",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4914,7 +5001,7 @@
     ]
    },
    {
-    "titulo": "NFS-e Nacional: Release 2 da NT 009 já está no ambiente de testes; Releases 1 e 2 vão à produção em 7/12",
+    "titulo": "NFS-e testa nova versão da NT 009 antes da produção em 7/12",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -4935,7 +5022,7 @@
     ]
    },
    {
-    "titulo": "IFI (órgão do Senado): sem as exceções da lei, a CBS seria de 7,0%; com o ajuste do ICMS na base, 10,78%",
+    "titulo": "IFI calcula que CBS seria de 7,0% sem as exceções da lei",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4956,7 +5043,7 @@
     ]
    },
    {
-    "titulo": "Relator Braga defende medir o hiato de conformidade a cada trimestre e fala em concluir o texto da alíquota da CBS até 9/12",
+    "titulo": "Braga defende medir a sonegação a cada trimestre e fechar CBS até 9/12",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -4977,7 +5064,7 @@
     ]
    },
    {
-    "titulo": "Frentes parlamentares se reuniram com a Fazenda e defenderam CBS abaixo de 11,3%; próximo passo é levar estudos a Braga",
+    "titulo": "Frentes parlamentares defendem na Fazenda CBS abaixo de 11,3%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5087,7 +5174,7 @@
   "resumo": "Para clientes médicos: o ajuste fiscal virou a Lei Complementar 239/2026, sem vetos; o efeito no piso da saúde segue contestado (CNS fala em perda de R$ 5 a 10 bi por ano; governo nega). A Sefaz-SP negou crédito de ICMS em equipamentos médicos alugados. No geral: liminar suspendeu o prazo de opção das cooperativas do Sistema OCB; a lei eleva a presunção do Lucro Presumido acima de R$ 5 milhões em 2027; frentes parlamentares encontram Durigan na quinta (26/11) sobre a alíquota da CBS.",
   "itens": [
    {
-    "titulo": "Fato novo: ajuste fiscal vira a Lei Complementar 239/2026, sancionada sem vetos; efeito no piso da saúde segue contestado",
+    "titulo": "Lei do ajuste fiscal é sancionada e efeito no piso da saúde é contestado",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em vigor",
@@ -5108,7 +5195,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Justiça do DF suspendeu o prazo de opção das cooperativas do Sistema OCB pelo regime específico de IBS/CBS (alíquota zero em 2027)",
+    "titulo": "Liminar suspende prazo de opção para cooperativas da OCB",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5129,7 +5216,7 @@
     ]
    },
    {
-    "titulo": "Frentes parlamentares se reúnem com Durigan na quinta (26/11), às 9h, sobre a alíquota da CBS; deputados querem comissão para fiscalizar a reforma",
+    "titulo": "Frentes parlamentares levam a Durigan os impasses sobre a alíquota da CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5150,7 +5237,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: LC 239/2026 sancionada eleva de 10% para 20% o acréscimo na presunção do Lucro Presumido sobre a receita acima de R$ 5 milhões",
+    "titulo": "Lei dobra o acréscimo do Lucro Presumido sobre receita acima de R$ 5 milhões",
     "alcance": "geral",
     "tema": "renda",
     "status": "em vigor",
@@ -5171,7 +5258,7 @@
     ]
    },
    {
-    "titulo": "Ajuste fiscal (LC 239/2026) permite restringir créditos de empresas na compensação e dobra o corte linear de benefícios para até 20%",
+    "titulo": "Ajuste fiscal permite restringir créditos e eleva corte de benefícios",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em vigor",
@@ -5196,7 +5283,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: frentes parlamentares levam ao Senado estudos com CBS de 8,6% a 10,5%; Braga pede simulações com 12,5%, 11% e 10%",
+    "titulo": "Frentes parlamentares levam ao Senado estudos com CBS de 8,6% a 10,5%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5217,7 +5304,7 @@
     ]
    },
    {
-    "titulo": "SP: Sefaz nega crédito de ICMS na compra de equipamentos médicos usados só para locação (Resposta à Consulta 33.936/2026)",
+    "titulo": "Sefaz-SP nega crédito de ICMS a equipamento médico usado só para locação",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em vigor",
@@ -5319,7 +5406,7 @@
   "resumo": "Para clientes médicos: a Câmara aprovou o ajuste fiscal (PLP 299/2026), que vai à sanção e pode reduzir o piso da saúde em 2027; a CMED fará audiência em 01/12 sobre preços de medicamentos com a reforma. Em geral: a Resolução CGSN nº 196 traz as novas regras do Simples para 2027, a audiência da Câmara mostrou o TCU dizendo que não escolheu os 11,3% da CBS, e Durigan prevê definir a alíquota em duas semanas.",
   "itens": [
    {
-    "titulo": "Fato novo: audiência na Câmara sobre a CBS de 11,3%: setores contestam e o TCU diz que não escolheu o percentual",
+    "titulo": "Setores contestam a CBS de 11,3% e TCU diz que não escolheu o percentual",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5340,7 +5427,7 @@
     ]
    },
    {
-    "titulo": "Simples Nacional: Resolução CGSN nº 196/2026 traz novas tabelas com IBS e CBS e regras de transição para 2027",
+    "titulo": "Resolução do Simples traz novas tabelas com IBS e CBS para 2027",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -5365,7 +5452,7 @@
     ]
    },
    {
-    "titulo": "CMED fará audiência pública em 01/12 sobre os preços de medicamentos com a CBS e o IBS",
+    "titulo": "CMED fará audiência sobre preços de medicamentos com CBS e IBS",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em vigor",
@@ -5382,7 +5469,7 @@
     ]
    },
    {
-    "titulo": "Receita e Comitê Gestor dizem que a apuração assistida de IBS e CBS estará pronta em janeiro e que erros de boa-fé poderão ser corrigidos",
+    "titulo": "Fisco diz que apuração assistida de IBS e CBS estará pronta em janeiro",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -5399,7 +5486,7 @@
     ]
    },
    {
-    "titulo": "Câmara aprova o ajuste fiscal (PLP 299/2026) por 353 a 128, sem mudanças; texto vai à sanção e o piso da saúde pode cair",
+    "titulo": "Câmara aprova ajuste fiscal sem mudanças e texto vai à sanção",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -5428,7 +5515,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Durigan prevê resolver a alíquota da CBS em duas semanas e recomenda ao Senado manter o método do TCU (11,3%)",
+    "titulo": "Durigan quer o método do TCU e prevê definir a CBS em duas semanas",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5453,7 +5540,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Fazenda corrige informação e diz que não há norma prevista para compensar créditos de IPI com a CBS; segue prevista a IN para créditos judiciais de PIS/Cofins",
+    "titulo": "Fazenda corrige: não há norma prevista para compensar IPI com a CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5474,7 +5561,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: autores pedem à Câmara a retirada dos PLs 5.854 e 5.889/2026 sobre IR de lucros e dividendos; retenção de 10% acima de R$ 50 mil segue valendo",
+    "titulo": "Autores pedem à Câmara a retirada de projetos sobre IR de dividendos",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -5568,7 +5655,7 @@
   "resumo": "Sem fato novo específico para clientes médicos; o projeto das filantrópicas de saúde (PLP 45/2026) segue parado na CAE. No geral: a Câmara tenta votar hoje, às 18h, o ajuste fiscal (PLP 299/2026), que vai à sanção se não for alterado; o ministro Durigan admite pequeno impacto na inflação em 2027; e a Receita prepara regras para usar créditos judiciais de PIS/Cofins e de IPI contra a CBS. Às 17h: a Receita publicou a Portaria RFB 763/2026, que abre o piloto da CBS a todas as empresas com CNPJ.",
   "itens": [
    {
-    "titulo": "Câmara vota hoje (23/11), às 18h, o ajuste fiscal (PLP 299/2026); se não houver mudanças, o texto vai à sanção",
+    "titulo": "Câmara pauta o ajuste fiscal, que vai à sanção se não mudar",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -5589,7 +5676,7 @@
     ]
    },
    {
-    "titulo": "Receita prepara norma para usar créditos judiciais de PIS/Cofins (a partir de 2027) e créditos de IPI na compensação da CBS",
+    "titulo": "Receita prepara norma para compensar créditos de PIS/Cofins e IPI com a CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -5610,7 +5697,7 @@
     ]
    },
    {
-    "titulo": "Durigan diz ao Senado que a reforma pode ter \"pequeno impacto\" na inflação em 2027 e que o efeito diminui quando as empresas se ajustarem",
+    "titulo": "Durigan prevê possível \"pequeno impacto\" da reforma na inflação em 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5631,7 +5718,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Portaria RFB 763/2026 formaliza o piloto da CBS aberto a todas as empresas com CNPJ",
+    "titulo": "Receita formaliza piloto da CBS aberto a qualquer empresa com CNPJ",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -5729,7 +5816,7 @@
   "resumo": "Na saúde: o ajuste fiscal (PLP 299) vai à Câmara na segunda (23/11), e o Conselho Nacional de Saúde pede veto ao corte do piso da saúde. No geral: a Receita abriu o piloto da CBS a todas as empresas, o crédito de estoque da CBS deve ser escriturado até 30/06/2027, a Receita vai avisar contadores de clientes com erro no destaque da CBS e a OAB pediu adiar a reforma, o que o governo rejeita.",
   "itens": [
    {
-    "titulo": "PLP 299/2026 (ajuste fiscal): Câmara deve começar a votar na segunda (23/11) e o Conselho Nacional de Saúde pede veto ao corte do piso da saúde",
+    "titulo": "Conselho de Saúde pede veto ao corte no piso e Câmara deve votar na segunda",
     "alcance": "saúde",
     "tema": "renda",
     "status": "em discussão",
@@ -5746,7 +5833,7 @@
     ]
    },
    {
-    "titulo": "Receita vai avisar, por meio do CFC, os contadores de clientes com dificuldade de destacar a CBS nas notas; canal de dúvidas rtc.cfc.org.br",
+    "titulo": "Receita vai avisar contadores sobre clientes que não destacam a CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em vigor",
@@ -5771,7 +5858,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: OAB diz na CAE que o cálculo da CBS é uma \"caixa preta\" e pede adiar etapas de 2027 para 2028; Durigan rejeita o adiamento",
+    "titulo": "OAB chama cálculo da CBS de \"caixa preta\" e pede adiar etapas para 2028",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5792,7 +5879,7 @@
     ]
    },
    {
-    "titulo": "Receita amplia o acesso ao piloto da CBS: empresas de todo o país podem testar os sistemas, sem convite",
+    "titulo": "Receita libera piloto da CBS para empresas de todo o país sem convite",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em vigor",
@@ -5813,7 +5900,7 @@
     ]
    },
    {
-    "titulo": "EFD-Contribuições: o crédito presumido de CBS sobre o estoque de abertura deve ser escriturado (F150) até 30/06/2027",
+    "titulo": "Crédito de CBS sobre estoque deve ser escriturado até 30/06/2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -5915,7 +6002,7 @@
   "resumo": "Sem fato novo específico da saúde hoje; as notícias do setor (filantrópicas, PLP 45) seguem como estavam. No geral: a CAE pediu ao TCU os estudos da CBS de 11,3% e o Senado concluiu o ajuste fiscal (PLP 299), que vai à Câmara; a Receita atualizou os números das opções do Simples. Atualização das 17h: o líder do PT retirou o projeto que poderia tributar lucros e dividendos a partir de R$ 5 mil por mês, sem mudança nas regras vigentes.",
   "itens": [
    {
-    "titulo": "CAE aprova pedido ao TCU pelos estudos da CBS de 11,3%; Braga pede simulações com 12,5%, 11% e 10%",
+    "titulo": "CAE pede ao TCU os estudos que embasaram a CBS de 11,3%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -5936,7 +6023,7 @@
     ]
    },
    {
-    "titulo": "Senado conclui o ajuste fiscal (PLP 299/2026) por 69 a 2 e envia o texto à Câmara",
+    "titulo": "Senado conclui o ajuste fiscal por 69 a 2 e envia o texto à Câmara",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -5961,7 +6048,7 @@
     ]
    },
    {
-    "titulo": "Simples: Receita atualiza números das opções de 2027 (657.355 pelo Simples; 1,09 milhão pelo regime regular de IBS/CBS)",
+    "titulo": "Receita atualiza as opções pelo Simples para 2027 com 657.355 pedidos",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -5978,7 +6065,7 @@
     ]
    },
    {
-    "titulo": "Créditos de PIS/Cofins: Receita vai regular a compensação com a CBS; créditos devem estar na EFD-Contribuições até 31/12/2026",
+    "titulo": "Créditos de PIS/Cofins fora da EFD até 31/12/2026 não poderão pagar a CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -5999,7 +6086,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: exclusão de IBS e CBS da base do ISS ganha força; Prefeitura de SP defende incluí-los em 2027",
+    "titulo": "Prefeitura de SP defende IBS e CBS no ISS e empresas buscam liminares",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6020,7 +6107,7 @@
     ]
    },
    {
-    "titulo": "Dividendos: líder do PT retira projeto que poderia tributar lucros a partir de R$ 5 mil por mês, em até 25%",
+    "titulo": "Líder do PT retira projeto que poderia tributar lucros e dividendos",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -6114,7 +6201,7 @@
   "resumo": "Para clientes médicos: a votação dos destaques do PLP 299, que mexe no piso da Saúde (estimativa de perda de R$ 6,8 bilhões em 2027, contestada pelo governo), foi remarcada para hoje e o resultado ainda não saiu. No geral: Receita promete Regulamento 2.0 e regras de conformidade até a próxima semana; relator Braga pede os critérios do TCU na CAE; a base do governo protocolou projetos para taxar dividendos, fortunas e LCI/LCA.",
   "itens": [
    {
-    "titulo": "Fato novo: Senado confirma que os destaques do PLP 299/2026 (ajuste fiscal) foram remarcados para hoje, 18/11, a pedido do relator Braga; resultado ainda não confirmado",
+    "titulo": "Senado pauta os destaques do ajuste fiscal, ainda sem resultado",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6135,7 +6222,7 @@
     ]
    },
    {
-    "titulo": "Pacote fiscal (PLP 299): novo cálculo do piso da Saúde pode reduzir o piso de 2027 em R$ 6,8 a R$ 9 bilhões, segundo estimativas; governo contesta",
+    "titulo": "Estimativas apontam que ajuste pode reduzir o piso da Saúde em 2027",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6156,7 +6243,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: na CAE, relator Braga pede os critérios sigilosos do TCU; Renan defende manter o cronograma; segunda audiência (FGV e OAB) é hoje, 18/11",
+    "titulo": "Braga pede na CAE os critérios sigilosos do TCU sobre a CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6177,7 +6264,7 @@
     ]
    },
    {
-    "titulo": "PLP 299/2026 (ajuste fiscal): resultado dos destaques de 17/11 não confirmado; uma fonte diz que a votação foi adiada",
+    "titulo": "Destaques do ajuste fiscal seguem sem resultado confirmado no Senado",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6198,7 +6285,7 @@
     ]
    },
    {
-    "titulo": "Receita libera a documentação técnica da API do RAD (recolhimento pelo adquirente da CBS); a API em produção ainda não tem data",
+    "titulo": "Receita libera documentação da API do RAD, ainda sem data para uso",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -6215,7 +6302,7 @@
     ]
    },
    {
-    "titulo": "Receita diz que o piloto da apuração assistida abre a todas as empresas ainda esta semana e que as regras de conformidade (sem punição por erro de boa-fé) saem em até uma semana",
+    "titulo": "Receita prevê abrir piloto da apuração a todas as empresas nesta semana",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6236,7 +6323,7 @@
     ]
    },
    {
-    "titulo": "Base do governo protocola pacote para taxar grandes fortunas, dividendos (15%, sem o limite de R$ 50 mil) e LCI/LCA; sem patrocínio formal do governo",
+    "titulo": "Base do governo propõe taxar grandes fortunas, dividendos e LCI/LCA",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -6257,7 +6344,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Receita diz que o Regulamento 2.0 e as regras de conformidade saem até a próxima semana e descarta adiar a reforma",
+    "titulo": "Receita promete Regulamento 2.0 em breve e descarta adiar a reforma",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6351,7 +6438,7 @@
   "resumo": "Para clientes médicos: nenhum fato novo específico; seguem pendentes o PLP 45/2026 (filantrópicas de saúde) na CAE e a alíquota da CBS. No geral, na CAE Durigan disse que a CBS só cai com revisão de benefícios, a partir de 2028, e sem resolução do Senado até 15/12 vale o 11,3% do TCU; o Senado votava hoje os destaques do ajuste fiscal (PLP 299), resultado ainda não confirmado; a Fenacon pediu revisão do aumento do lucro presumido e a Receita confirmou o perdão automático das dívidas do MEI.",
   "itens": [
    {
-    "titulo": "Fato novo: na CAE, Durigan diz que a CBS só cai com revisão de benefícios, a partir de 2028; sem resolução do Senado até 15/12 vale o 11,3% do TCU",
+    "titulo": "Durigan diz que CBS só cai com revisão de benefícios a partir de 2028",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6372,7 +6459,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Fenacon pede revisão do PLP 299/2026, que eleva em 20% a base do lucro presumido acima de R$ 5 milhões; Senado vota os destaques hoje (17/11)",
+    "titulo": "Fenacon pede ao Congresso revisar três pontos do ajuste fiscal",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6393,7 +6480,7 @@
     ]
    },
    {
-    "titulo": "Receita confirma: perdão das dívidas previdenciárias do MEI será automático, sem pedido",
+    "titulo": "Receita confirma perdão automático de dívidas de INSS do MEI",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -6495,7 +6582,7 @@
   "resumo": "Para clientes médicos: o PLP 45/2026, que mantém créditos de IBS/CBS das filantrópicas de saúde, segue para a CAE com pedido de urgência (ainda sem ato oficial). No geral, o PT protocolou projeto de 15% de IR sobre dividendos, o regulamento versão 2 de IBS/CBS deve sair nesta semana, e amanhã (17/11) a CAE ouve Durigan, a Receita e o TCU sobre a CBS de 11,3%. Atualização da tarde: a audiência da Câmara de 18/11 foi cancelada, a Receita diz que o ajuste fiscal não restringe créditos da CBS e Tarcísio e Tereza Cristina falam em reduzir a alíquota (tudo geral, sem ato oficial).",
   "itens": [
    {
-    "titulo": "Regulamento do IBS: CGIBS aprovou os ajustes da versão 2 em 10/11; a Receita espera publicar a versão 2 do regulamento da CBS nesta semana",
+    "titulo": "CGIBS aprova ajustes no regulamento do IBS e Receita espera versão 2 da CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6516,7 +6603,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: Receita diz que o ajuste fiscal (PLP 299) não restringe os créditos da CBS",
+    "titulo": "Receita diz que o ajuste fiscal não restringe os créditos da CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6537,7 +6624,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: PLP 45/2026 das filantrópicas de saúde segue para a CAE com pedido de urgência para ir ao Plenário",
+    "titulo": "Créditos para filantrópicas seguem para a CAE com pedido de urgência",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -6558,7 +6645,7 @@
     ]
    },
    {
-    "titulo": "Tarcísio defende que o Senado reduza a CBS de 11,3%; Tereza Cristina diz que a alíquota pode mudar, mas não vê adiamento",
+    "titulo": "Tarcísio pede que o Senado reduza a alíquota da CBS de 11,3%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6579,7 +6666,7 @@
     ]
    },
    {
-    "titulo": "Simples Nacional: processamento final das opções para 2027 poderá ser consultado a partir de 20/11",
+    "titulo": "Resultado das opções pelo Simples para 2027 sai a partir de 20/11",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -6600,7 +6687,7 @@
     ]
    },
    {
-    "titulo": "Imposto Seletivo: comissão mista da MP 1.399 foi designada em 09/11 e ainda não foi instalada; MP precisa virar lei até 31/12 para valer em 2027",
+    "titulo": "Comissão do Imposto Seletivo é designada, mas ainda não foi instalada",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6621,7 +6708,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: PT protocola PL 5.854/2026 com retenção de 15% de IR sobre lucros e dividendos, sem o limite de R$ 50 mil por mês",
+    "titulo": "PT propõe reter 15% de IR sobre lucros e dividendos sem o piso de R$ 50 mil",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -6642,7 +6729,7 @@
     ]
    },
    {
-    "titulo": "Cashback da reforma: Receita prevê devolução de CBS a cerca de 70 milhões de pessoas do CadÚnico a partir de janeiro de 2027",
+    "titulo": "Receita prevê cashback da CBS a cerca de 70 milhões de pessoas em 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6663,7 +6750,7 @@
     ]
    },
    {
-    "titulo": "CGIBS e Receita dispensam CNPJ de produtor rural e transportador autônomo em 2027 e 2028; nanoempreendedor segue dispensado",
+    "titulo": "Produtor rural e transportador autônomo ficam dispensados de CNPJ em 2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -6684,7 +6771,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: audiência da Câmara com a Receita sobre a reforma, marcada para 18/11, foi cancelada",
+    "titulo": "Câmara cancela audiência com a Receita sobre a reforma marcada para 18/11",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6701,7 +6788,7 @@
     ]
    },
    {
-    "titulo": "Receita publica no GitHub o código-fonte aberto da Calculadora de Tributos da reforma",
+    "titulo": "Receita publica o código aberto da Calculadora de Tributos da reforma",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -6718,7 +6805,7 @@
     ]
    },
    {
-    "titulo": "CFC, Fenacon e Receita instalam sala de situação com reuniões semanais para a transição de 2027",
+    "titulo": "CFC, Fenacon e Receita criam sala de situação para a transição de 2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6739,7 +6826,7 @@
     ]
    },
    {
-    "titulo": "PLP 300/2026 propõe diferimento opcional de IBS e CBS na venda de produtos agropecuários in natura",
+    "titulo": "Projeto propõe adiar IBS e CBS na venda de produtos agro in natura",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6845,7 +6932,7 @@
   "resumo": "Para os clientes da saúde, correção importante: o Ato Conjunto RFB/CGIBS nº 7 adia a 1ª entrega mensal da DeRE (operadoras) de 15/11 para 15/12/2026, segundo o CGIBS, a Fazenda do RS e o Contábeis; a etapa seguinte vai para 15/02/2027. No geral, a CAE do Senado ouve Durigan, Barreirinhas e o TCU sobre a CBS na terça (17/11), a Receita atualizou o PGDAS-D, prevê abrir o piloto a todos até o fim de novembro e recebeu nove propostas de CFC e Fenacon. O ajuste fiscal (PLP 299/2026) segue com destaques em 17/11.",
   "itens": [
    {
-    "titulo": "Fato novo: DeRE adiada em um mês — a 1ª entrega mensal passa de 15/11 para 15/12/2026 (competência de novembro) e a etapa seguinte vai para 15/02/2027",
+    "titulo": "CGIBS adia a primeira entrega mensal da DeRE para 15/12",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -6874,7 +6961,7 @@
     ]
    },
    {
-    "titulo": "Senado: CAE ouve o ministro Durigan, o secretário da Receita e o presidente do TCU sobre a alíquota da CBS na terça (17/11), às 10h",
+    "titulo": "CAE ouve Durigan, Receita e TCU sobre a alíquota da CBS na terça",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -6891,7 +6978,7 @@
     ]
    },
    {
-    "titulo": "Receita atualiza o PGDAS-D para a reforma: folha de 12 meses obrigatória, competência obrigatória e Defis dentro do programa a partir de 2027",
+    "titulo": "PGDAS-D passa a exigir folha de 12 meses e competência na reforma",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -6908,7 +6995,7 @@
     ]
    },
    {
-    "titulo": "Receita prevê abrir o ambiente piloto da reforma a todos os contribuintes até o fim de novembro",
+    "titulo": "Receita prevê abrir o piloto a todos os contribuintes até o fim de novembro",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6925,7 +7012,7 @@
     ]
    },
    {
-    "titulo": "CFC e Fenacon entregam à Receita nove propostas para a transição de 2027, entre elas não rejeitar notas nem multar erros de IBS/CBS",
+    "titulo": "CFC e Fenacon pedem à Receita transição sem rejeição de notas nem multas",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -6946,7 +7033,7 @@
     ]
    },
    {
-    "titulo": "Ato Conjunto RFB/CGIBS nº 7 muda o cronograma dos documentos fiscais: NF-e do Simples, BP-e e NFS-e de plataformas vão para 01/03/2027",
+    "titulo": "Ato adia NF-e do Simples, BP-e e NFS-e de plataformas para março",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -6971,7 +7058,7 @@
     ]
    },
    {
-    "titulo": "Senado aprova o texto-base do ajuste fiscal (PLP 299/2026) por 45 a 31; quatro destaques ficam para 17/11",
+    "titulo": "Senado aprova texto-base do ajuste fiscal por 45 a 31",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -7085,7 +7172,7 @@
   "resumo": "Para clientes médicos: a CAS do Senado aprovou projeto que mantém créditos de CBS/IBS para entidades filantrópicas de saúde (ainda vai à CAE). No geral, o TCU pede prioridade às normas críticas e ao plano do split payment, e o Sescon-SP vai à Justiça contra IBS/CBS na base do ISS paulistano. Rodada das 17h: Comitê Gestor do IBS anuncia prorrogação da DeRE (novo prazo a confirmar; atinge operadoras); Senado analisa o PLP 299/2026 do ajuste fiscal, que mexe no lucro presumido acima de R$ 5 milhões; MP do Imposto Seletivo recebe 179 emendas.",
   "itens": [
    {
-    "titulo": "CAS do Senado aprova projeto que mantém créditos de CBS/IBS para entidades filantrópicas de saúde; texto segue para a CAE",
+    "titulo": "CAS aprova manter créditos de CBS e IBS para filantrópicas",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -7106,7 +7193,7 @@
     ]
    },
    {
-    "titulo": "TCU pede à Receita e à Fazenda que priorizem as normas críticas da CBS e um plano com marcos e contingência para o split payment",
+    "titulo": "TCU cobra da Receita normas críticas da CBS e plano para o split payment",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -7127,7 +7214,7 @@
     ]
    },
    {
-    "titulo": "Sescon-SP vai à Justiça contra a inclusão de IBS e CBS na base do ISS da capital paulista",
+    "titulo": "Sescon-SP vai à Justiça contra IBS e CBS na base do ISS em São Paulo",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7148,7 +7235,7 @@
     ]
    },
    {
-    "titulo": "DeRE: Comitê Gestor do IBS anuncia que prorrogou a declaração; novo prazo ainda não confirmado",
+    "titulo": "Comitê Gestor anuncia prorrogação da DeRE sem novo prazo confirmado",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -7169,7 +7256,7 @@
     ]
    },
    {
-    "titulo": "PLP 299/2026 (ajuste fiscal): Senado analisa elevar em 20% a base do lucro presumido acima de R$ 5 milhões e limitar créditos a 80%",
+    "titulo": "Senado analisa subir a base do lucro presumido e limitar créditos a 80%",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -7194,7 +7281,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: MP do Imposto Seletivo recebeu cerca de 179 emendas, mais da metade para reduzir a tributação",
+    "titulo": "MP do Imposto Seletivo recebe 179 emendas, a maioria para reduzir tributos",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7296,7 +7383,7 @@
   "resumo": "Para clientes médicos: segundo a imprensa, a Receita concluiu que o home care entre empresas tem retenção de IRPJ, CSLL, PIS e Cofins. No geral, a Receita confirmou a CBS em janeiro de 2027, sem multa para quem agir de boa-fé, e vai propor pagamento definitivo 30 dias depois (opcional); a NF-e do Simples vai a março. Também disse que a CBS cairia a 8,5% sem as isenções. O Senado ouve Durigan e o TCU em 17/11 e a FGV e a OAB em 18/11.",
   "itens": [
    {
-    "titulo": "Home care entre empresas: Receita diz que serviços médicos têm retenção de IRPJ, CSLL, PIS e Cofins",
+    "titulo": "Receita diz que home care entre empresas tem retenção de IRPJ, CSLL e PIS",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -7313,7 +7400,7 @@
     ]
    },
    {
-    "titulo": "Receita anuncia adiar para março de 2027 a NF-e e NFC-e do Simples; NFS-e de serviços segue obrigatória",
+    "titulo": "Receita anuncia adiar NF-e e NFC-e do Simples para março de 2027",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -7334,7 +7421,7 @@
     ]
    },
    {
-    "titulo": "Governo vai propor ao Congresso adiar em 30 dias, de forma opcional, o pagamento definitivo da CBS em 2027",
+    "titulo": "Governo vai propor adiamento opcional de 30 dias no pagamento da CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -7359,7 +7446,7 @@
     ]
    },
    {
-    "titulo": "Receita confirma CBS em janeiro de 2027 e promete não multar quem agir de boa-fé; programa de conformidade sai em breve",
+    "titulo": "Receita confirma CBS em janeiro e promete não multar quem agir de boa-fé",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -7384,7 +7471,7 @@
     ]
    },
    {
-    "titulo": "Receita: sem as isenções a CBS média seria de 8,5%; reduzir os 11,3% exigiria revisar benefícios",
+    "titulo": "Receita estima CBS de 8,5% em média se não houvesse isenções",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7405,7 +7492,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: carta de 74 entidades pede prorrogar os testes da reforma até o fim de 2027; Appy defende o mesmo",
+    "titulo": "Carta de 74 entidades pede estender os testes da reforma até o fim de 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7426,7 +7513,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: TCU entregou ao Senado o acórdão da CBS de 11,3%; Durigan e o presidente do TCU devem ir à CAE em 17/11 (e não em 11/11)",
+    "titulo": "TCU entrega ao Senado o acórdão que recomenda CBS de 11,3%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7447,7 +7534,7 @@
     ]
    },
    {
-    "titulo": "Deputados admitem rever isenções da reforma se a alíquota do IVA passar de 26,5%; descartam adiar o início em 2027",
+    "titulo": "Deputados admitem rever isenções se o IVA passar de 26,5%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7545,7 +7632,7 @@
   "resumo": "Para clientes médicos: ambiente Beta da DeRE (operadoras) será atualizado em 11/11, antes da primeira entrega mensal em 15/11; seguem a MV sobre sistemas de hospitais e as decisões judiciais sobre dividendos. No geral: CNI e o senador Izalci pressionam por CBS abaixo de 11,3%, TJSP suspende dez decisões sobre IBS/CBS na base do ICMS, bancos projetam split payment em 98% do B2B em outubro de 2027 e a Receita liberou APIs da CBS.",
   "itens": [
    {
-    "titulo": "DeRE: ambiente Beta será atualizado em 11/11, às 7h; primeira entrega mensal vence em 15/11",
+    "titulo": "DeRE atualiza ambiente Beta em 11/11 e primeira entrega vence em 15/11",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -7566,7 +7653,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: TJSP suspende dez decisões que tiravam IBS e CBS da base do ICMS",
+    "titulo": "Presidente do TJSP suspende dez decisões que tiravam IBS e CBS do ICMS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7587,7 +7674,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: CNI pede revisão da CBS de 11,3% e propõe outro período de cálculo; Izalci apresenta projeto para reduzir a alíquota se a arrecadação passar do teto",
+    "titulo": "CNI pede revisão da CBS de 11,3% e Izalci propõe gatilho para reduzi-la",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7612,7 +7699,7 @@
     ]
    },
    {
-    "titulo": "Split payment: bancos (Fin) estimam cobrir 98% das operações entre empresas em outubro de 2027; Receita fala em uso facultativo em 2027",
+    "titulo": "Bancos estimam split payment em 98% das operações entre empresas em 2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -7633,7 +7720,7 @@
     ]
    },
    {
-    "titulo": "Dividendos: decisões judiciais afastam ou limitam a retenção de 10% do IR acima de R$ 50 mil; STF ainda não decidiu",
+    "titulo": "Decisões judiciais limitam a retenção de 10% de IR sobre dividendos",
     "alcance": "geral",
     "tema": "renda",
     "status": "em discussão",
@@ -7675,7 +7762,7 @@
     ]
    },
    {
-    "titulo": "Estudo da Roit: CBS de 11,3% daria à União R$ 147 bilhões a mais em 2027 que o previsto no orçamento",
+    "titulo": "Estudo estima que CBS de 11,3% daria R$ 147 bilhões a mais à União",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7696,7 +7783,7 @@
     ]
    },
    {
-    "titulo": "MV alerta que atraso na adequação de sistemas pode pressionar o caixa de hospitais e clínicas",
+    "titulo": "MV alerta que atraso em sistemas pode apertar o caixa de hospitais e clínicas",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -7713,7 +7800,7 @@
     ]
    },
    {
-    "titulo": "Concessionárias estimam pedágios 5% mais caros em 2027 com a CBS; reajuste depende de cada contrato",
+    "titulo": "Concessionárias estimam pedágios 5% mais caros em 2027 com a CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7811,7 +7898,7 @@
   "resumo": "Para a saúde: a lista de medicamentos com alíquota zero está em fase final de análise no Ministério da Saúde (ainda sem ato oficial) e seis entidades da cadeia farmacêutica pedem adiar a CBS. No geral: Petrobras pede transição sem multas, 1.491 entidades da CACB pedem começar em 2028, o governo mantém janeiro de 2027, o TCU entrega amanhã (10/11) o estudo da CBS ao Senado e os novos tetos do Simples podem ser votados em novembro.",
   "itens": [
    {
-    "titulo": "Lista de medicamentos com alíquota zero: análise do Ministério da Saúde está em fase final e indústria pede regra para produtos sem registro",
+    "titulo": "Saúde finaliza análise da lista de medicamentos com alíquota zero",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -7828,7 +7915,7 @@
     ]
    },
    {
-    "titulo": "Seis entidades da cadeia farmacêutica pedem adiamento de um ano da CBS por risco de desabastecimento de medicamentos",
+    "titulo": "Farmacêuticas pedem adiar a CBS por um ano por risco de faltar remédio",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -7849,7 +7936,7 @@
     ]
    },
    {
-    "titulo": "Petrobras pede ao governo período de transição sem multas na reforma; Fazenda ainda não respondeu",
+    "titulo": "Petrobras pede ao governo transição sem multas na reforma",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -7870,7 +7957,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: manifesto da CACB com 1.491 entidades pede começar a reforma em 2028; Abrasca decide posição em 11/11",
+    "titulo": "Manifesto de 1.491 entidades pede começar a reforma em 2028",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7891,7 +7978,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: PEC de Any Ortiz para adiar a CBS e o Imposto Seletivo para 2028 ainda coleta assinaturas; Fenabrave também pede adiamento",
+    "titulo": "PEC para adiar CBS e Imposto Seletivo para 2028 ainda coleta assinaturas",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7912,7 +7999,7 @@
     ]
    },
    {
-    "titulo": "Fato novo: relator do PLP 108 diz ter compromisso de Hugo Motta para votar os novos tetos do Simples em novembro",
+    "titulo": "Relator do Simples diz ter compromisso de Motta para votar em novembro",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -7929,7 +8016,7 @@
     ]
    },
    {
-    "titulo": "Imposto Seletivo: MP 1.399 recebeu 99 emendas, comissão mista ainda não foi instalada e há 4 ações no STF",
+    "titulo": "Imposto Seletivo soma 99 emendas e ainda aguarda comissão mista",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -7950,7 +8037,7 @@
     ]
    },
    {
-    "titulo": "NF-e e NFC-e: nova versão da Nota Técnica 2026.008 tira IBS, CBS e IS do campo vProd",
+    "titulo": "NT da NF-e tira IBS, CBS e IS do valor do produto",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -8040,7 +8127,7 @@
   "resumo": "Sem fato novo específico para clientes médicos hoje. No geral, a pressão por adiar a reforma segue (Appy aparece entre os que pedem mais prazo, segundo a imprensa) e a MP 1.399/2026 do Imposto Seletivo começa a tramitar no Congresso. Semana que vem: TCU entrega os estudos da CBS ao Senado (10/11) e a CAE começa a debater a alíquota. Na rodada da tarde, a Receita publicou a NT 13/2026 da EFD-Contribuições, com as regras de escrituração dos créditos de CBS e dos saldos de PIS/Cofins em 2027.",
   "itens": [
    {
-    "titulo": "Appy aparece entre os que defendem mais prazo; governo mantém janeiro de 2027 e qualquer adiamento exige PEC",
+    "titulo": "Appy admite discutir mais testes e governo mantém janeiro de 2027",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -8057,7 +8144,7 @@
     ]
    },
    {
-    "titulo": "Imposto Seletivo: MP 1.399/2026 tem validade de 60 dias, prorrogáveis por mais 60, e precisa ser votada pelas duas Casas",
+    "titulo": "MP do Imposto Seletivo vale 60 dias e precisa passar pelas duas Casas",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8078,7 +8165,7 @@
     ]
    },
    {
-    "titulo": "EFD-Contribuições: Nota Técnica 13/2026 define como escriturar créditos da CBS e saldos de PIS/Cofins em 2027",
+    "titulo": "Receita publica nota sobre créditos da CBS e saldos de PIS/Cofins na EFD",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -8172,7 +8259,7 @@
   "resumo": "Sem fato novo específico para clínicas e médicos hoje. No geral, o governo publicou a MP do Imposto Seletivo (cobrança a partir de 02/02/2027), OAB e CNI pediram adiar a reforma para 2028 e uma PEC foi protocolada (a Fazenda é contra), e a CAE do Senado marcou audiência sobre a CBS de 11,3%. Atualização da tarde: governo enviou PEC para manter o IPI em janeiro de 2027 e Durigan reafirmou o início em janeiro, com possível flexibilização de prazos e multas (sem ato oficial).",
   "itens": [
    {
-    "titulo": "Imposto Seletivo: governo publica MP com as alíquotas de 2027; cobrança começa em 02/02/2027",
+    "titulo": "Governo publica MP do Imposto Seletivo com cobrança a partir de 02/02/2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -8197,7 +8284,7 @@
     ]
    },
    {
-    "titulo": "OAB e CNI pedem adiar a reforma para 2028 e deputada protocola PEC; Fazenda mantém posição contrária",
+    "titulo": "OAB e CNI pedem adiar a reforma para 2028 e Fazenda rejeita",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8222,7 +8309,7 @@
     ]
    },
    {
-    "titulo": "CAE do Senado aprova audiência pública sobre o cálculo da CBS; prazo do Senado pode ir a 22/12",
+    "titulo": "CAE aprova audiência pública sobre o cálculo da CBS",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8243,7 +8330,7 @@
     ]
    },
    {
-    "titulo": "Câmara: parlamentares defendem votar em 2026 a atualização dos tetos do Simples (PLP 108/2021)",
+    "titulo": "Parlamentares defendem atualizar os tetos do Simples ainda em 2026",
     "alcance": "geral",
     "tema": "simples",
     "status": "em discussão",
@@ -8264,7 +8351,7 @@
     ]
    },
    {
-    "titulo": "Governo envia PEC para manter o IPI em janeiro de 2027, até o Imposto Seletivo começar a valer em 02/02/2027",
+    "titulo": "Governo envia PEC para manter o IPI até o Imposto Seletivo valer",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8285,7 +8372,7 @@
     ]
    },
    {
-    "titulo": "Durigan reafirma início em janeiro de 2027 e diz que prazos e multas podem ser flexibilizados para quem agir de boa-fé",
+    "titulo": "Durigan mantém janeiro de 2027 e admite flexibilizar multas para boa-fé",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -8379,7 +8466,7 @@
   "resumo": "Para clientes médicos, a novidade é a Operação Fármacos II da Receita (créditos de PIS/Cofins do setor farmacêutico, regularização até 20/01/2027). No geral, Durigan disse que a média da CBS fica perto de 8,5% e que só a revisão de exceções baixa a alíquota, a bancada do agro rejeita mudanças e a MP do Imposto Seletivo foi adiada para 04/11, ainda sem publicação confirmada. Rodada das 17h: a CNC estima alta de até 54,3% na carga de parte dos serviços com a CBS de 11,3% (número da própria CNC), e o Conjur informa que o split payment não começa em janeiro de 2027, mas ApA-e e RAD sim.",
   "itens": [
    {
-    "titulo": "Fato novo: Durigan diz que média da CBS fica perto de 8,5% e que só revisão das exceções reduz a alíquota; Fazenda não prevê corte imediato",
+    "titulo": "Durigan diz que CBS média fica perto de 8,5% e descarta corte imediato",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8404,7 +8491,7 @@
     ]
    },
    {
-    "titulo": "Imposto Seletivo: MP com as alíquotas foi adiada de terça (03/11) para quarta (04/11); ainda sem publicação confirmada",
+    "titulo": "MP do Imposto Seletivo é adiada para quarta e segue sem publicação",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8425,7 +8512,7 @@
     ]
    },
    {
-    "titulo": "Operação Fármacos II: Receita aponta R$ 1,8 bilhão em créditos presumidos de PIS/Cofins incompatíveis e pede regularização até 20/01/2027",
+    "titulo": "Receita vê R$ 1,8 bilhão em créditos incompatíveis no setor farmacêutico",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -8442,7 +8529,7 @@
     ]
    },
    {
-    "titulo": "Bancada do agro (FPA) rejeita mudanças na reforma e promete reagir a alterações no Senado",
+    "titulo": "Bancada do agro rejeita mudanças na reforma e promete reagir no Senado",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8463,7 +8550,7 @@
     ]
    },
    {
-    "titulo": "Justiça de SP afasta IBS e CBS da base do ICMS em decisões individuais; tese ainda não está pacificada",
+    "titulo": "Juiz de Santos afasta IBS e CBS da base do ICMS para uma empresa",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8484,7 +8571,7 @@
     ]
    },
    {
-    "titulo": "CNC estima que CBS de 11,3% pode elevar a carga de segmentos de serviços em até 54,3%",
+    "titulo": "CNC estima que CBS de 11,3% eleva carga de parte dos serviços em até 54,3%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8505,7 +8592,7 @@
     ]
    },
    {
-    "titulo": "Split payment não começa em janeiro de 2027; ApA-e e RAD funcionarão desde o início",
+    "titulo": "Split payment não começa em janeiro de 2027, mas apuração assistida sim",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "em discussão",
@@ -8599,7 +8686,7 @@
   "resumo": "Sem fato novo específico para clínicas e médicos hoje. No geral, o relator da CBS no Senado, Eduardo Braga, discordou dos 11,3% do TCU e esperava entre 8% e 9% (TCU envia os estudos em 10/11; CAE debate a partir de 11/11), e entidades pediram em carta aberta adiar a reforma para 2028, o que a Fazenda descarta. A MP do Imposto Seletivo era esperada para hoje, mas a imprensa ainda não confirma a publicação.",
   "itens": [
    {
-    "titulo": "Fato novo: relator Eduardo Braga discorda da CBS de 11,3% e esperava entre 8% e 9%; TCU entregará os estudos ao Senado em 10/11",
+    "titulo": "Braga discorda da CBS de 11,3% e diz que esperava entre 8% e 9%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8624,7 +8711,7 @@
     ]
    },
    {
-    "titulo": "Entidades de comércio e serviços pedem em carta aberta adiar a cobrança de IBS e CBS de 2027 para 2028; Fazenda descarta",
+    "titulo": "Comércio e serviços pedem adiar IBS e CBS para 2028 e Fazenda descarta",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8649,7 +8736,7 @@
     ]
    },
    {
-    "titulo": "Imposto Seletivo: MP com as alíquotas deve sair nesta terça (3) e cobrança só começaria em fevereiro de 2027",
+    "titulo": "MP do Imposto Seletivo é esperada, com cobrança só em fevereiro de 2027",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8743,7 +8830,7 @@
   "resumo": "Segunda-feira sem ato oficial novo. Para o geral, a Folha calcula que a CBS de 11,3% eleva a carga federal sobre o consumo (10,3% manteria a arrecadação), o que alimenta o debate no Senado, onde Eduardo Braga relata a alíquota a partir de 11/11. A prorrogação para cooperativas até 30/11 segue em discussão, sem ato publicado, e a MP do Imposto Seletivo ainda não saiu. Nova rodada: a Frente Parlamentar do Empreendedorismo e a oposição anunciam pressão no Senado contra a CBS de 11,3%, sem ato oficial.",
   "itens": [
    {
-    "titulo": "Fato novo: cálculo da Folha diz que CBS de 11,3% eleva a carga federal sobre o consumo; sem a regra do STF de 2021 bastaria 10,3%",
+    "titulo": "Folha calcula que CBS de 11,3% eleva a carga federal sobre o consumo",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8764,7 +8851,7 @@
     ]
    },
    {
-    "titulo": "Frente Parlamentar do Empreendedorismo e oposição querem derrubar ou reduzir a CBS de 11,3% no Senado",
+    "titulo": "Frente do Empreendedorismo quer que o Senado rejeite a CBS de 11,3%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8846,7 +8933,7 @@
   "resumo": "Edição de recuperação (19 a 31/10): para clientes médicos, hoje é o último dia da opção das cooperativas pelo regime específico (prorrogação até 30/11 ainda em discussão) e a APM alerta que a CBS de 11,3% pode elevar demais a carga da saúde. No geral, Eduardo Braga relata a alíquota da CBS no Senado (decisão até 15/12), a soma de CBS e IBS projetado chega a 30%, acima do teto de 26,5%, e mais de 1 milhão de empresas optaram pelo regime regular de IBS/CBS.",
   "itens": [
    {
-    "titulo": "Cooperativas: hoje (31/10) é o último dia para optar pelo regime específico de IBS/CBS em 2027",
+    "titulo": "Opção das cooperativas pelo regime específico acaba em 31/10",
     "alcance": "saúde",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -8867,7 +8954,7 @@
     ]
    },
    {
-    "titulo": "APM alerta que a CBS de 11,3% pode elevar demais a carga da saúde e pede revisão ao Senado",
+    "titulo": "APM alerta que CBS de 11,3% pode pesar demais na saúde e pede revisão",
     "alcance": "saúde",
     "tema": "consumo",
     "status": "em discussão",
@@ -8884,7 +8971,7 @@
     ]
    },
    {
-    "titulo": "STF abre consulta sobre julgamento conjunto de ações de IBS e CBS; contribuições até 16/11",
+    "titulo": "STF consulta sobre julgar ações de IBS e CBS em um único processo",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8905,7 +8992,7 @@
     ]
    },
    {
-    "titulo": "Eduardo Braga será relator da alíquota da CBS no Senado; CAE debate a partir de 11/11 e convidará Durigan",
+    "titulo": "Eduardo Braga vai relatar a alíquota da CBS no Senado",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8926,7 +9013,7 @@
     ]
    },
    {
-    "titulo": "Soma da CBS (11,3%) com o IBS projetado (18,7%) chega a 30% e passa do teto de 26,5% da reforma",
+    "titulo": "CBS calculada e IBS projetado somam 30% e passam do teto de 26,5%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -8951,7 +9038,7 @@
     ]
    },
    {
-    "titulo": "Simples Nacional: prazos de 30/10 encerrados; cancelamento das opções abre em 03/11",
+    "titulo": "Simples encerra prazos de 30/10 e abre cancelamento das opções em 03/11",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -8968,7 +9055,7 @@
     ]
    },
    {
-    "titulo": "Mais de 1 milhão de contribuintes optaram pelo regime regular de IBS/CBS; prazo não foi prorrogado",
+    "titulo": "Mais de 1 milhão optam pelo regime regular de IBS e CBS",
     "alcance": "geral",
     "tema": "simples",
     "status": "regulamentado",
@@ -8985,7 +9072,7 @@
     ]
    },
    {
-    "titulo": "NFS-e Nacional: leiaute da NT 009 ainda em produção restrita; falta do grupo IBS/CBS não gera rejeição",
+    "titulo": "NFS-e testa leiaute da NT 009 e falta de IBS e CBS não rejeita a nota",
     "alcance": "geral",
     "tema": "nfse",
     "status": "regulamentado",
@@ -9002,7 +9089,7 @@
     ]
    },
    {
-    "titulo": "Imposto Seletivo: governo diz que enviará MP com as alíquotas; ainda sem publicação",
+    "titulo": "Governo diz que deve enviar a MP do Imposto Seletivo nesta semana",
     "alcance": "geral",
     "tema": "consumo",
     "status": "em discussão",
@@ -9027,7 +9114,7 @@
     ]
    },
    {
-    "titulo": "Nanoempreendedores e MEIs: novas regras dispensam CNPJ e nota fiscal para os nanoempreendedores",
+    "titulo": "Nanoempreendedores ficam dispensados de CNPJ e nota fiscal",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -9048,7 +9135,7 @@
     ]
    },
    {
-    "titulo": "Documentação técnica de NF-e, CT-e e outros documentos fiscais para IBS/CBS é aprovada em novo ato",
+    "titulo": "Receita e CGIBS aprovam documentação de NF-e e CT-e para IBS e CBS",
     "alcance": "geral",
     "tema": "obrigacoes",
     "status": "regulamentado",
@@ -9069,7 +9156,7 @@
     ]
    },
    {
-    "titulo": "Receita e CGIBS criam 25 grupos de trabalho; União empresta R$ 950 milhões ao Comitê Gestor",
+    "titulo": "Receita e CGIBS criam 25 grupos de trabalho conjuntos",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -9151,7 +9238,7 @@
   "resumo": "Para clientes médicos: o número de 11,3% da CBS em 2027 é a base da redução de 60% da saúde, ainda sujeita ao Senado. No geral, o TCU aprovou o cálculo da alíquota de referência da CBS (11,3468%) e o Senado decide até 15/12/2026.",
   "itens": [
    {
-    "titulo": "TCU calcula alíquota de referência da CBS de 2027 em 11,3468% (11,3%)",
+    "titulo": "TCU calcula a alíquota de referência da CBS de 2027 em 11,3%",
     "alcance": "geral",
     "tema": "consumo",
     "status": "regulamentado",
@@ -9736,7 +9823,7 @@
   "resumo": "Desde 01/10/2026 a NFS-e de serviços médicos no regime regular precisa trazer IBS/CBS, e a NFS-e ganhou novo leiaute e o evento de manifestação do tomador.\nO prazo de opção pelo Simples 2027 encerrou em 15/10, mas a escolha de recolher IBS/CBS fora do DAS vai até 30/10/2026; cooperativas têm até 31/10.\nPróximos marcos: Emissor Nacional obrigatório no Simples (01/11), alíquota de referência da CBS de 2027 (TCU até 30/10, Senado até 15/12) e retenção de 10% sobre dividendos já em vigor.",
   "itens": [
    {
-    "titulo": "NFS-e com IBS/CBS passa a ser obrigatória para serviços médicos do regime regular",
+    "titulo": "NFS-e com IBS e CBS é obrigatória para serviços médicos do regime regular",
     "tema": "nfse",
     "status": "regulamentado",
     "dataPublicacao": "2026-07-31",
@@ -9756,7 +9843,7 @@
     ]
    },
    {
-    "titulo": "Novo leiaute da NFS-e (NT 009 v1.01) e manifestação do tomador (NT 010)",
+    "titulo": "NFS-e ganha novo leiaute e permite manifestação do tomador",
     "tema": "nfse",
     "status": "regulamentado",
     "dataPublicacao": "2026-10-01",
@@ -9776,7 +9863,7 @@
     ]
    },
    {
-    "titulo": "Opção do Simples pelo regime regular de IBS/CBS vai até 30/10/2026",
+    "titulo": "Simples pode optar pelo regime regular de IBS e CBS até 30/10/2026",
     "tema": "simples",
     "status": "regulamentado",
     "dataPublicacao": "2026-10-16",
@@ -9796,7 +9883,7 @@
     ]
    },
    {
-    "titulo": "86% dos documentos fiscais de empresas obrigadas já trazem a CBS",
+    "titulo": "CBS já aparece em 86% dos documentos fiscais de empresas obrigadas",
     "tema": "obrigacoes",
     "status": "em vigor",
     "dataPublicacao": "2026-10-09",
@@ -9816,7 +9903,7 @@
     ]
    },
    {
-    "titulo": "Split payment: testes com prestadores de pagamento começaram em 15/10/2026",
+    "titulo": "Prestadores de pagamento começam a testar o split payment",
     "tema": "consumo",
     "status": "regulamentado",
     "dataPublicacao": "2026-09-30",
@@ -9836,7 +9923,7 @@
     ]
    },
    {
-    "titulo": "Alíquota de referência da CBS 2027: TCU até 30/10 e Senado até 15/12",
+    "titulo": "TCU tem até 30/10 e Senado até 15/12 para definir a alíquota da CBS",
     "tema": "consumo",
     "status": "em discussão",
     "dataPublicacao": "2026-04-30",
@@ -9860,7 +9947,7 @@
     ]
    },
    {
-    "titulo": "Cooperativas: opção pelo regime específico de IBS/CBS para 2027 até 31/10/2026",
+    "titulo": "Cooperativas podem optar pelo regime específico até 31/10/2026",
     "tema": "consumo",
     "status": "regulamentado",
     "dataPublicacao": "2026-09-18",
@@ -9876,7 +9963,7 @@
     ]
    },
    {
-    "titulo": "Simples: Emissor Nacional da NFS-e obrigatório para ME e EPP a partir de 01/11/2026",
+    "titulo": "ME e EPP do Simples terão de usar o Emissor Nacional da NFS-e em novembro",
     "tema": "nfse",
     "status": "regulamentado",
     "dataPublicacao": "2026-08-14",
@@ -9896,7 +9983,7 @@
     ]
    },
    {
-    "titulo": "Simples deixa de aceitar regime de caixa a partir de 2027",
+    "titulo": "Simples acaba com o regime de caixa a partir de 2027",
     "tema": "simples",
     "status": "regulamentado",
     "dataPublicacao": "2026-08-14",
@@ -9916,7 +10003,7 @@
     ]
    },
    {
-    "titulo": "IRRF de 10% sobre dividendos: orientação de recolhimento (DARF 1841)",
+    "titulo": "Receita orienta como recolher o IR de 10% sobre dividendos",
     "tema": "renda",
     "status": "em vigor",
     "dataPublicacao": "2026-08-06",

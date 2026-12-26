@@ -3,12 +3,11 @@ name: Radar de notícias
 # A rotina do Claude roda numa nuvem que não abre sites; este robô baixa as manchetes para ela.
 on:
   schedule:
-    - cron: "15 9 * * *" # 06h15 em São Paulo, antes da rotina das 7h
-    - cron: "15 19 * * 1-5" # 16h15, antes da rodada das 17h
+    - cron: "17 */2 * * *" # a cada 2 horas: o GitHub atrasa agendamentos em horas, então um por dia não basta
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ["tools/radar.py", "tools/test_radar.py", ".github/workflows/radar.yml"]
+    branches: [main, pedir-radar] # a rotina do Claude envia .radar-pedido à branch pedir-radar para ter manchetes na hora
+    paths: ["tools/radar.py", "tools/test_radar.py", ".github/workflows/radar.yml", ".radar-pedido"]
 
 permissions:
   contents: write

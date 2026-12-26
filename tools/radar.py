@@ -1,11 +1,12 @@
 """Baixa o radar de notícias da reforma para a rotina diária (a nuvem do Claude não acessa sites).
 
 Uso: python tools/radar.py PASTA_DE_SAIDA
-Gera noticias.json (Google Notícias), paginas/*.md (páginas de notícias oficiais) e status.json.
+Gera noticias.json (Google Notícias), manchetes.json (as que o app mostra), paginas/*.md (páginas oficiais) e status.json.
 """
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -20,13 +21,26 @@ JANELAS = (1, 2, 7)  # o Google devolve no máximo 100 notícias por busca: jane
 CONSULTAS = {
     "reforma": '"reforma tributária"',
     "ibs_cbs": '(IBS OR CBS OR "Imposto Seletivo" OR "alíquota de referência" OR "Comitê Gestor")',
-    "saude": 'reforma tributária (saúde OR médicos OR clínicas OR hospitais OR "planos de saúde" OR cooperativas OR laboratórios)',
+    "saude": '"reforma tributária" (médicos OR clínicas OR hospitais OR "planos de saúde" OR "serviços de saúde" OR filantrópicas)',
     "simples_nfse": '("Simples Nacional" OR "NFS-e" OR "split payment" OR DeRE) (IBS OR CBS OR reforma)',
     "renda": '("tributação de dividendos" OR "IR mínimo" OR "imposto mínimo" OR "Lei 15.270" OR "reforma da renda" OR "isenção do IR")',
 }
 MESES = ["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho",
          "agosto", "setembro", "outubro", "novembro", "dezembro"]
 DATA = re.compile(r"\b\d{2}/\d{2}/\d{4}\b")
+
+# O app mostra manchetes sem revisão humana: só entram veículos conhecidos e títulos que falem da reforma
+VEICULOS = re.compile(
+    r"ag[êe]ncia (brasil|senado|c[âa]mara|sebrae)|^senado|c[âa]mara dos deputados|receita federal|minist[ée]rio|gov\.br|\bcfc\b|"
+    r"conselho federal|fenacon|\bcnm\b|\bg1\b|globo|^valor|estad[ãa]o|folha de s|\buol\b|cnn brasil|infomoney|exame|poder360|jota|"
+    r"conjur|consultor jur|migalhas|cont[áa]beis|contadores\.cnt|gazeta do povo|sbt news|seu dinheiro|cartacapital|band ?news|"
+    r"times brasil|correio braziliense|dcomercio|di[áa]rio do com[ée]rcio|congresso em foco|nd mais|medicina s/a|"
+    r"associa[çc][ãa]o paulista de medicina|\bcfm\b|\boab\b", re.I)
+ASSUNTO = re.compile(
+    r"reforma tribut|\bibs\b|\bcbs\b|imposto seletivo|simples nacional|nfs-?e|split payment|\bdere\b|dividendos|imposto m[ií]nimo|"
+    r"\bir m[ií]nimo|lucro presumido|cnpj t[ée]cnico|novos tributos", re.I)
+SAUDE = re.compile(
+    r"sa[úu]de|m[ée]dic|cl[íi]nic|hospita|laborat[óo]rio|operadora|farm[áa]c|medicament|filantr|santas? casas?|odonto|enferm", re.I)
 
 
 def baixar(url):
@@ -37,6 +51,7 @@ def baixar(url):
 
 def google_noticias(consulta, dias):
     q = urllib.parse.quote(f"{consulta} when:{dias}d")
+    time.sleep(2)  # buscas em rajada fazem o Google responder 429
     return ler_rss(baixar(f"https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-419"))
 
 
@@ -56,6 +71,16 @@ def ler_rss(xml):
                       "site": fonte.get("url", "") if fonte is not None else "",
                       "link_google": it.findtext("link") or ""})
     return itens
+
+
+def manchetes(lista, limite=40):
+    """As mais novas para o app; as de saúde entram mesmo além do limite, porque são poucas por semana."""
+    boas = [{"quando": n["quando"], "veiculo": n["veiculo"], "titulo": n["titulo"], "link": n["link_google"],
+             "saude": bool(SAUDE.search(n["titulo"]))}
+            for n in lista
+            if VEICULOS.search(n["veiculo"]) and ASSUNTO.search(n["titulo"])
+            and not re.match(r"opini[ãa]o\b", n["titulo"], re.I) and n["link_google"].startswith("https://")]
+    return boas[:limite] + [m for m in boas[limite:] if m["saude"]]
 
 
 class Texto(HTMLParser):
@@ -145,6 +170,8 @@ def main(saida):
                     noticias[chave]["radares"].append(nome)
     lista = sorted(noticias.values(), key=lambda n: n["quando"], reverse=True)
     (saida / "noticias.json").write_text(json.dumps(lista, ensure_ascii=False, indent=1), encoding="utf-8")
+    (saida / "manchetes.json").write_text(json.dumps(
+        {"geradoEm": status["gerado_em"], "itens": manchetes(lista)}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     for nome, (url, manchete) in paginas(agora).items():
         try:

@@ -1,11 +1,11 @@
 {
- "name": "Reforma em Saúde",
+ "name": "Reforma Tributária | Orteconte Contabilidade",
  "short_name": "Reforma Saúde",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#eef3f4",
- "theme_color": "#1f5f8b",
+ "background_color": "#F5F7FA",
+ "theme_color": "#17557F",
  "lang": "pt-BR",
  "icons": [
   {

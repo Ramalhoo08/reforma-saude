@@ -1,5 +1,5 @@
 """Teste sem internet do radar. Uso: python tools/test_radar.py"""
-from radar import extrair, ler_rss
+from radar import extrair, ler_rss, manchetes
 
 HTML = """<html><head><title>x</title><script>var a = "29/10/2026";</script></head><body>
 <nav><a href="/servicos/consultar-dividas-e-pendencias">Consultar dívidas e pendências do contribuinte</a></nav>
@@ -24,4 +24,20 @@ RSS = """<rss><channel><item><title>TCU calcula CBS em 11,3% - Agência Brasil</
 assert n["titulo"] == "TCU calcula CBS em 11,3%", n
 assert n["veiculo"] == "Agência Brasil" and n["site"] == "https://agenciabrasil.ebc.com.br", n
 assert n["quando"] == "2026-10-28 18:30", n  # convertido para o horário de São Paulo
+
+
+def noticia(veiculo, titulo, link="https://news.google.com/x"):
+    return {"quando": "2026-12-26 09:00", "veiculo": veiculo, "titulo": titulo, "link_google": link}
+
+
+boas = manchetes([
+    noticia("Agência Brasil", "Toffoli homologa acordo que adia a CBS"),
+    noticia("Blog do Fulano", "Reforma tributária vai acabar com tudo"),       # veículo desconhecido
+    noticia("G1", "Justiça manda restabelecer energia"),                       # não é sobre a reforma
+    noticia("Estadão", "Opinião | O risco de adiar a reforma tributária"),     # opinião
+    noticia("Migalhas", "Reforma Tributária e Saúde", "javascript:alert(1)"),  # link inválido
+    noticia("Migalhas", "Clínicas e a CBS em 2027"),
+], limite=1)
+assert [m["titulo"] for m in boas] == ["Toffoli homologa acordo que adia a CBS", "Clínicas e a CBS em 2027"], boas
+assert [m["saude"] for m in boas] == [False, True], boas
 print("OK: radar")
