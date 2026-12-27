@@ -20,12 +20,16 @@ final class Toques: XCTestCase {
     } while Date() < fim
     print("FALTA \(passo)"); foto("falta_\(passo)"); arvore("falta_\(passo)", a); return false
   }
+  func parecido(_ r: String) -> Bool {
+    let e = safari.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH[c] %@ OR identifier CONTAINS[c] %@", r, r)).firstMatch; guard e.exists else { return false }
+    print("TOCA parecido: \(e.label) [\(e.identifier)] \(e.frame)"); e.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap(); return true
+  }
   func abreNoSafari(_ caminho: String) { XCUIDevice.shared.system.open(URL(string: "http://localhost:8000/\(caminho)")!); _ = safari.wait(for: .runningForeground, timeout: 40); sleep(6) }
   func instala(_ v: String) {
     abreNoSafari(v + "/"); for _ in 0..<40 { if vermelho(0.5, 0.125) < 120 { break }; sleep(1) }; sleep(3); foto("\(v)_0_safari")
     for vez in 1...4 {
-      toca(safari, ["MoreMenuButton", "PageMenuButton", "Page Menu", "More"], "\(v)_menu"); sleep(1)
-      if toca(safari, ["Share", "ShareButton", "Share…", "Share..."], "\(v)_compartilhar\(vez)", 6) { break } else if vez == 4 { return }
+      toca(safari, ["MoreMenuButton", "More", "PageFormatMenuButton", "Page Menu"], "\(v)_menu"); sleep(2); foto("\(v)_menu\(vez)"); if vez == 1 { arvore("\(v)_menu", safari) }
+      if toca(safari, ["Share", "ShareButton", "Share…", "Share..."], "\(v)_compartilhar\(vez)", 6) || parecido("Share") { break } else if vez == 4 { return }
       if let x = acha(safari, ["Close", "Done", "Cancel"]) { x.tap() } else { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.08)).tap() }; sleep(2)
     }
     sleep(3)
@@ -65,7 +69,8 @@ final class Toques: XCTestCase {
     XCUIDevice.shared.appearance = .light
     grupo.forEach(instala)
     abreNoSafari("troca")
-    for v in grupo where abre(v) {
+    for g in grupo {
+      let v = abre(g) ? g : "d" + g.suffix(1); if v != g && !abre(v) { continue }
       foto("\(v)_a_repouso")
       deFora("\(v)_b_puxando") { arrasta(0.35, 0.68, 600, 3.5) }
       foto("\(v)_c_atualizando"); sleep(4); foto("\(v)_d_aviso"); sleep(3)

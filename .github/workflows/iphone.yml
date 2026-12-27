@@ -8,9 +8,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { r: f, maquina: macos-15, xcode: Xcode_26.3, v: "26-2", aparelho: iPhone 16e, grupo: "va,vc" }
-          - { r: g, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "va,vc" }
-          - { r: h, maquina: macos-15, xcode: Xcode_26.3, v: "26-2", aparelho: iPhone 16e, grupo: "vg" }
+          - { r: k, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "va,vc" }
+          - { r: l, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vg,va" }
+          - { r: m, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vc,vg" }
     runs-on: ${{ matrix.maquina }}
     timeout-minutes: 32
     env: { DEVELOPER_DIR: "/Applications/${{ matrix.xcode }}.app/Contents/Developer" }
@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p /tmp/resultado; xcodebuild -version | tee /tmp/resultado/xcode.txt; xcrun simctl list devices available > /tmp/resultado/aparelhos.txt
           UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k,v in d.items() if k.endswith('iOS-${{ matrix.v }}') for x in v if x['name']=='${{ matrix.aparelho }}'][0])")
-          echo "UDID=$UDID" >> $GITHUB_ENV; defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false; xcrun simctl boot $UDID; python3 iphone/monta.py; ls /tmp/site
+          echo "UDID=$UDID" >> $GITHUB_ENV; python3 iphone/icones.py $UDID; defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false; xcrun simctl boot $UDID; python3 iphone/monta.py; ls /tmp/site
           brew install -q xcodegen > /dev/null 2>&1; cd iphone && xcodegen generate -q
           xcodebuild build-for-testing -project Toques.xcodeproj -scheme Toques -destination "id=$UDID" -derivedDataPath /tmp/dd > /tmp/resultado/build.txt 2>&1 || { tail -40 /tmp/resultado/build.txt; exit 1; }
           xcrun simctl bootstatus $UDID -b | tail -1
