@@ -79,8 +79,9 @@ final class Toques: XCTestCase {
       aba(1); sleep(3); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: g == "vg" ? 0.42 : 0.447)).tap(); sleep(3); foto("\(v)_g_teclado")  // o campo de busca
       for _ in 0..<3 { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.817)).tap() }; sleep(2); foto("\(v)_i_pagina_curta")  // "zzz": nada encontrado, a página acaba atrás do teclado
       XCUIDevice.shared.press(.home); sleep(2); XCUIDevice.shared.appearance = .dark; sleep(2)
-      if abre(v) { foto("\(v)_h_escuro") }
+      if abre(v) { foto("\(v)_h_escuro"); arrasta(0.5, 0.12, 600, 0.3); sleep(2); foto("\(v)_j_fim") }
       XCUIDevice.shared.appearance = .light
     }
+    for v in grupo { abreNoSafari(v + "/"); sleep(10); foto("\(v)_k_safari") }
   }
 }

@@ -225,8 +225,8 @@ textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-
   .mais.cheio:hover { background: var(--titulo) }
   .atualiza:hover { background: rgb(255 255 255 / .22) }
 }
-/* O texto some aos poucos atrás da barra. Em tela baixa não: ali a faixa azul chega até o fim */
-@media (max-width: 979px) and (min-height: 640px) { .topo::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: calc(var(--barra) + 40px); background: linear-gradient(transparent, var(--zebra) 80%); pointer-events: none } }
+/* O texto some aos poucos atrás da barra. Em tela baixa não: ali a faixa azul chega até o fim. A sobra de 50vh cobre o azul do body que o teclado translúcido mostraria depois do fim da página */
+@media (max-width: 979px) and (min-height: 640px) { .topo::after { content: ""; position: fixed; left: 0; right: 0; bottom: -50vh; height: calc(var(--barra) + 40px + 50vh); background: linear-gradient(transparent, var(--zebra) calc((var(--barra) + 40px) * .8)); pointer-events: none } }
 @media (min-width: 700px) { .numeros { grid-template-columns: repeat(4, 1fr) } }
 @media (min-width: 980px) {
   body { padding-bottom: 40px }
