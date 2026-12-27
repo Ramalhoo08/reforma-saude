@@ -16,7 +16,12 @@ Site estático publicado pelo GitHub Pages (branch `main`, raiz) em https://rama
 - `logo-orteconte.png` é o símbolo oficial: não redesenhe nem deforme; mínimo de 32 px de altura; branco apenas sobre a faixa azul.
 - Só tema claro. Títulos em Poppins (a letra das circulares da casa) e texto na letra do sistema.
 - Texto pequeno nunca em `#6B7B8C` nem `#598BC8` (contraste insuficiente).
-- O ícone (estetoscópio sobre documento) foi aprovado em 19/10/2026: não troque sem pedido.
+- O ícone (porcentagem com a cruz da saúde no lugar do primeiro círculo) foi redesenhado a pedido em 27/12/2026: não troque sem novo pedido. O desenho é `icon.svg`; ao mudar, gere de novo os três PNG (sem transparência) e aumente o `?v=` em `index.html` e `manifest.webmanifest`.
+
+## Telas enxutas (pedido de 27/12/2026)
+- À vista ficam só etiqueta, data e título; o resto abre ao tocar (`dobra()`). Toda seção diz em uma linha o que é (`secao()`).
+- Etiqueta colorida é notícia analisada pela Orteconte. Sem etiqueta, veio direto da fonte.
+- Os grupos do guia (`ASSUNTOS`) e os textos do cartão de siglas e etiquetas (`SITUACOES` e `SIGLAS`) ficam no começo do script de `index.html`.
 
 ## Movimento e vidro (pedido de 27/12/2026: como no iPhone)
 - O que o dedo move usa `mola()`; as demais transições usam a curva `--curva`. Toda animação pode ser interrompida e respeita "Reduzir movimento".

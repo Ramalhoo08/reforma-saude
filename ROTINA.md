@@ -93,7 +93,7 @@ Faça isto em **toda** revisão, com ou sem novidade:
 4. `painel.prazos`: apague os vencidos, corrija os que mudaram, inclua os novos (próximos 6 meses). Um registro por data e assunto. `alcance`: "saúde" (só médicos), "geral" (não interessa a médicos) ou "todos". `situacao`: "previsto" quando a data vem só da imprensa ou depende de decisão.
 5. `painel.perfis`: se um fato muda a vida de um perfil (Simples, Lucro Presumido, autônomo, cooperativa, hospital), reescreva `hoje`, `muda` e `fazer`.
 6. **Quando uma data, alíquota ou regra muda, procure o valor antigo em tudo e corrija:** `grep -n "valor antigo" data/painel.json data/dossie.json`.
-7. Guia: reescreva todo tema tocado pelas novidades e o tema indicado em "REVISAR NESTA RODADA". O `resumo` diz como está hoje; os `pontos` (3 a 6) dizem as regras que valem. Nada de "em 03/11 fulano disse". Só mude `atualizadoEm` depois de conferir o tema na pesquisa.
+7. Guia: reescreva todo tema tocado pelas novidades e o tema indicado em "REVISAR NESTA RODADA". O `resumo` diz como está hoje; os `pontos` (3 a 6) dizem as regras que valem. Nada de "em 03/11 fulano disse". Só mude `atualizadoEm` depois de conferir o tema na pesquisa. Tema novo aparece em "Outros temas" até o `id` dele entrar em `ASSUNTOS`, no `index.html`.
 
 Formatos: siga os objetos que já estão nos arquivos. Os limites de tamanho estão em `tools/validar.py`. Edite o JSON com um script Python (`json.load` / `json.dump` com `ensure_ascii=False, indent=1`), nunca à mão.
 

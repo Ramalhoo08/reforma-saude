@@ -10,8 +10,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Reforma Saúde">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="apple-touch-icon" href="icon-180.png?v=2">
-<link rel="icon" href="icon-180.png?v=2">
+<link rel="apple-touch-icon" href="icon-180.png?v=3">
+<link rel="icon" href="icon-180.png?v=3">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,20 +80,19 @@ main::before { content: ""; position: absolute; left: 0; right: 0; bottom: calc(
 .faixa.inicio h2 { font-size: clamp(1.5rem, 6.2vw, 2rem); line-height: 1.22; margin: 10px 0 8px; max-width: 24ch }
 .faixa.inicio p { color: var(--branco); max-width: 68ch }
 .carimbo { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .875rem; color: var(--sobre-azul) }
-.carimbo a { color: var(--branco); padding: 12px 0; margin: -12px 0 }
 .contagem { display: inline-block; margin-top: 14px; padding: 7px 14px; border-radius: 999px; background: var(--branco); color: var(--titulo); font: 600 .875rem/1.4 var(--f-titulo) }
-.mini { margin-top: 4px }
-.mini summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; font-size: .875rem; color: var(--branco); text-decoration: underline; list-style: none }
-.mini summary::-webkit-details-marker { display: none }
-.faixa .fontes a { color: var(--branco) }
+.mini { margin-top: 6px }
+.mini > summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; font: 600 .9375rem/1.4 var(--f-titulo); list-style: none }
+.mini > summary::-webkit-details-marker { display: none }
+.mini > div { display: grid; gap: 8px; max-width: 68ch; padding-bottom: 8px }
+.faixa .mini a, .faixa .seta { color: var(--branco) }
 
 /* Números do dia, sobre a faixa (como o quadro de dados das circulares) */
 .numeros { display: grid; grid-template-columns: repeat(2, 1fr); margin-top: -52px; background: var(--borda); gap: 1px; border: 1px solid var(--borda); border-radius: 16px; overflow: hidden; box-shadow: 0 6px 18px -8px rgb(23 85 127 / .35) }
-.numeros a { background: var(--branco); padding: 14px 14px 12px; text-decoration: none; color: var(--texto); display: grid; align-content: start; gap: 2px }
-.numeros a:active { background: var(--suave) }
+.numeros > div { background: var(--branco); padding: 14px 14px 12px; display: grid; align-content: start; gap: 2px }
 .numeros strong { font: 700 1.625rem/1.15 var(--f-titulo); color: var(--titulo); font-variant-numeric: tabular-nums }
-.numeros span { font-size: .875rem; line-height: 1.35; font-weight: 600 }
-.numeros small { font-size: .8125rem; line-height: 1.4; color: var(--texto-2) }
+.numeros > div > span { font-size: .875rem; line-height: 1.35 }
+.numeros > .card { grid-column: 1 / -1; border: 0; border-radius: 0 }
 
 /* Seções */
 main:focus-visible { outline: none }
@@ -102,40 +101,52 @@ main:focus-visible { outline: none }
 .cab h2 { font-size: 1.1875rem; font-weight: 600; color: var(--titulo) }
 .cab a { font: 600 .875rem/1.2 var(--f-titulo); min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap; text-decoration: none }
 .lista { display: grid; gap: 10px }
+/* Lista agrupada: um cartão só, uma linha por assunto e um fio entre elas */
+.grupo { background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; overflow: clip }
+.grupo .card, .grupo .escolha { border: 0; border-radius: 0 }
+.grupo .card + .card, .grupo .escolha + .escolha, .resto > .dentro { border-top: 1px solid var(--borda) }
+.grupo summary { border-radius: 0 }
+.grupo :focus-visible { outline-offset: -3px }
 .duas { display: grid }
 .dia { font: 600 .875rem/1.3 var(--f-titulo); color: var(--teal); margin-top: 14px }
 .dia:first-child { margin-top: 2px }
 
 /* Cartões que abrem */
 .card { background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; min-width: 0 }
-.card > summary { list-style: none; cursor: pointer; padding: 14px 14px 14px 16px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; border-radius: 14px }
-.card > summary::-webkit-details-marker { display: none }
+.card > summary, .dobra > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px }
+.card > summary { padding: 13px 14px 13px 16px; border-radius: 14px }
+.card > summary > div, .dobra > summary > div { flex: 1; min-width: 0; display: grid; gap: 5px; justify-items: start }
+.card > summary::-webkit-details-marker, .dobra > summary::-webkit-details-marker { display: none }
 .card > summary:active { background: var(--suave) }
-.card h3 { font-size: 1rem; font-weight: 600; color: var(--titulo) }
-.card .seta { grid-column: 2; grid-row: 1 / span 3; align-self: center; color: var(--primaria) }
-.card[open]:not(.fecha) > summary .seta { transform: rotate(180deg) }
-.card .topo-card { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: .8125rem; color: var(--texto-2) }
-.previa { font-size: .9375rem; line-height: 1.45; color: var(--texto-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
-.card[open]:not(.fecha) .previa.some { display: none }
-.card[open]:not(.fecha) .previa { display: block }
+.card h3 { font-size: .9375rem; line-height: 1.4; font-weight: 600; color: var(--titulo) }
+.card h3, .prazo h4 { text-wrap: pretty }
+.robo h3 { font-weight: 500; color: var(--texto) } /* título direto da fonte, sem análise */
+.seta { color: var(--primaria) }
+details[open]:not(.fecha) > summary > .seta { transform: rotate(180deg) }
+.topo-card { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: .8125rem; color: var(--texto-2) }
 .mexe { overflow: hidden }
 .dentro { padding: 2px 16px 16px; display: grid; gap: 14px }
 .dentro h4 { font-size: .8125rem; font-weight: 600; color: var(--teal); margin-bottom: 2px }
+/* Dobra dentro de um cartão: o detalhe do detalhe */
+.dobra { border-top: 1px solid var(--borda) }
+.dobra + .dobra { margin-top: -14px }
+.dobra > summary { min-height: 48px }
+.dobra > .dentro { padding: 0 0 14px }
+.dentro .dobra h4 { margin: 0 }
+.resto > .dentro { padding: 0; display: block }
 .fazer { background: var(--suave); border-radius: 10px; padding: 12px 14px }
 .pontos { display: grid; gap: 8px }
 .pontos li { position: relative; padding-left: 18px }
 .pontos li::before { content: ""; position: absolute; left: 2px; top: .58em; width: 7px; height: 7px; border-radius: 50%; background: var(--primaria) }
+.legenda { display: grid; gap: 10px }
 .etq { font: 600 .75rem/1 var(--f-titulo); padding: 5px 8px; border-radius: 6px; white-space: nowrap }
 .etq.vigor { background: var(--ok-fundo); color: var(--ok) }
 .etq.regra { background: var(--suave); color: var(--titulo) }
-.etq.neutra { background: var(--rotulo); color: var(--texto-2) }
 .etq.aberto { background: var(--ambar-fundo); color: var(--ambar-texto); box-shadow: inset 0 0 0 1px var(--ambar-borda) }
 .fontes { display: grid; font-size: .875rem }
 .fontes a { display: flex; gap: 6px; align-items: center; min-height: 44px; overflow-wrap: anywhere; line-height: 1.4 }
 .fontes svg { width: 16px; height: 16px }
-.perfil > summary { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 12px }
-.perfil .icone { width: 44px; height: 44px; border-radius: 12px; background: var(--suave); color: var(--primaria); display: grid; place-items: center }
-.perfil .seta { grid-column: 3; grid-row: 1 }
+.icone { width: 40px; height: 40px; flex: none; border-radius: 12px; background: var(--suave); color: var(--primaria); display: grid; place-items: center }
 .atalhos { display: flex; flex-wrap: wrap; gap: 8px }
 .atalhos a { min-height: 44px; display: inline-flex; align-items: center; padding: 6px 14px; border: 1px solid var(--primaria); border-radius: 999px; font: 500 .875rem/1.3 var(--f-titulo); text-decoration: none }
 
@@ -146,6 +157,7 @@ main:focus-visible { outline: none }
 .seg a[aria-current] { color: var(--titulo); font-weight: 600 }
 .parte { display: grid; gap: 12px; min-width: 0 }
 .busca { width: 100%; min-height: 48px; font: 400 1rem/1.4 var(--f-corpo); color: var(--texto); padding: 10px 14px; border: 1px solid #8696A7; border-radius: 12px; background: var(--branco) }
+.busca::placeholder { color: var(--texto-2); opacity: 1 }
 .busca:focus { outline: 3px solid var(--primaria); outline-offset: 0; border-color: var(--primaria) }
 .mais { min-height: 48px; border: 1px solid var(--primaria); border-radius: 12px; background: var(--branco); color: var(--primaria); font: 600 .9375rem/1 var(--f-titulo); cursor: pointer }
 .mais:active { background: var(--suave) }
@@ -160,26 +172,29 @@ a.mais { display: grid; place-content: center; text-decoration: none }
 .escolha input { width: 24px; height: 24px; margin: 0; accent-color: var(--primaria) }
 .escolha b { display: block; font: 600 .9375rem/1.35 var(--f-titulo); color: var(--titulo) }
 .escolha small { display: block; font-size: .8125rem; color: var(--texto-2); margin-top: 4px }
-.escolha .previa { margin-top: 3px; font-size: .875rem }
 .campo { display: grid; gap: 4px }
 .campo > span { font: 600 .8125rem/1.4 var(--f-titulo); color: var(--teal) }
 input[type="date"].busca { -webkit-appearance: none; appearance: none; min-width: 0 }
 textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-height: 72px }
 
 /* Prazos */
-.prazo { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; padding: 12px 14px 12px 12px }
+.prazo { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; padding: 12px 14px 0 12px }
 .prazo time { background: var(--suave); color: var(--titulo); border-radius: 10px; min-height: 58px; align-self: start; display: grid; place-content: center; justify-items: center; font-family: var(--f-titulo) }
 .prazo time b { font-size: 1.375rem; line-height: 1.05; font-weight: 700 }
 .prazo time span { font-size: .75rem; line-height: 1.2; font-weight: 500 }
-.prazo strong { display: block; font: 600 .9375rem/1.35 var(--f-titulo); color: var(--titulo) }
-.prazo p { font-size: .9375rem; line-height: 1.45; color: var(--texto-2); margin-top: 3px }
-.prazo .topo-card { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; font-size: .8125rem; margin-top: 6px; color: var(--texto-2) }
-.prazo a { padding: 12px 4px; margin: -12px -4px }
+.prazo .obs { margin-bottom: 8px }
+.prazo .dobra + .dobra { margin: 0 }
+.prazo .dobra > summary { padding: 11px 0 }
+.prazo summary h4 { font: 600 .9375rem/1.4 var(--f-titulo); color: var(--titulo) }
 .prazo.perto time { background: var(--primaria); color: var(--branco) }
+.card.mes { background: none; border: 0 }
+.mes > summary { background: var(--branco); border: 1px solid var(--borda) }
+.mes > summary > div { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between }
+.mes > .dentro { padding: 10px 0 0 }
 
 .obs { font-size: .875rem; line-height: 1.5; color: var(--texto-2) }
 .vazio { background: var(--branco); border: 1px dashed var(--marcador); border-radius: 14px; padding: 20px 16px; color: var(--texto-2) }
-.rodape { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--borda); display: grid; gap: 6px }
+.rodape { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--borda); display: grid; gap: 10px }
 
 /* Puxar para atualizar (gota de vidro no vão azul) e avisos */
 .puxa { position: absolute; left: 50%; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; display: grid; place-items: center; color: var(--branco); background: rgb(255 255 255 / .16); box-shadow: inset 0 1px 1px rgb(255 255 255 / .6), inset 0 0 0 .5px rgb(255 255 255 / .4), 0 8px 20px -8px rgb(30 42 54 / .6); opacity: 0; z-index: 1; pointer-events: none }
@@ -187,16 +202,14 @@ textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-
 .puxa svg { stroke-dasharray: 1 }
 .gira svg { animation: gira .8s linear infinite }
 @keyframes gira { to { transform: rotate(360deg) } }
-@keyframes surge { from { opacity: 0 } }
 .aviso { position: fixed; left: 16px; right: 16px; bottom: calc(var(--barra) + 76px); width: fit-content; max-width: min(420px, calc(100% - 32px)); margin: 0 auto; z-index: 30; background: rgb(30 42 54 / .8); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); box-shadow: inset 0 1px 1px rgb(255 255 255 / .28), 0 12px 32px -8px rgb(30 42 54 / .5); color: var(--branco); border-radius: 24px; padding: 12px 20px; font-size: .9375rem; text-align: center; text-wrap: balance; opacity: 0; pointer-events: none }
 .aviso.ve { opacity: 1 }
 .esq { height: 92px; border-radius: 14px; background: var(--rotulo) }
 @media (prefers-reduced-motion: no-preference) {
-  .card .seta, .seg::before { transition: transform .4s var(--curva) }
+  .seta, .seg::before { transition: transform .4s var(--curva) }
   .nav a svg, .mais, .atalhos a, .atualiza { transition: transform .25s var(--curva) }
   .mais:active, .atalhos a:active, .atualiza:active { transform: scale(.96) }
   .puxa { transition: background-color .2s, color .2s }
-  .fecha .previa.some { animation: surge .2s .1s backwards }
   .aviso { transform: translateY(14px) scale(.9); transition: opacity .25s, transform .4s var(--curva) }
   .aviso.ve { transform: none }
 }
@@ -206,7 +219,7 @@ textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-
   .aviso { background: var(--texto); -webkit-backdrop-filter: none; backdrop-filter: none }
 }
 @media (hover: hover) and (pointer: fine) {
-  .card > summary:hover, .numeros a:hover, .nav a:hover, .mais:hover, .escolha:hover { background: var(--suave) }
+  .card > summary:hover, .nav a:hover, .mais:hover, .escolha:hover { background: var(--suave) }
   .mais.cheio:hover { background: var(--titulo) }
   .atualiza:hover { background: rgb(255 255 255 / .22) }
 }
@@ -229,7 +242,6 @@ textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-
   .duas { grid-template-columns: 1fr 1fr; gap: 24px }
   .faixa { border-radius: 0 }
   .faixa:not(.inicio) .miolo > * { max-width: 760px; margin-left: auto; margin-right: auto }
-  .tres { grid-template-columns: repeat(3, 1fr) }
   .aviso { bottom: 24px }
 }
 </style>
@@ -257,6 +269,7 @@ textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-
   <div class="miolo secao lista" aria-hidden="true"><div class="esq"></div><div class="esq"></div><div class="esq"></div></div>
 </main>
 <footer class="miolo"><div class="rodape obs">
+  <div id="legenda"></div>
   <p id="verificado"></p>
   <p>Conteúdo informativo da Orteconte Contabilidade. Não substitui a análise do seu caso. O que está “em discussão” ainda não é regra.</p>
 </div></footer>
@@ -270,14 +283,21 @@ const $ = id => document.getElementById(id);
 const str = v => (typeof v === "string" ? v : ""), arr = v => (Array.isArray(v) ? v : []), obj = v => (v && typeof v === "object" ? v : {});
 const tela = $("tela");
 const dados = { painel: {}, guia: [], noticias: [], robo: null, edicao: 0 };
-const PASSO = 20;
+const PASSO = 12;
 let busca = "", limite = PASSO;
 
 const SUBS = { inicio: [], medicos: ["novidades", "casos", "guia"], geral: ["novidades", "guia"], prazos: ["todos", "medicos", "geral"], circular: [] };
 const ABAS = Object.keys(SUBS); // mesma ordem da barra
 const NOMES = { casos: "Seu caso", novidades: "Novidades", guia: "Guia", todos: "Todos", medicos: "Médicos", geral: "Geral" };
 const TEMAS = { consumo: "Consumo", renda: "Renda", obrigacoes: "Obrigações", simples: "Simples", nfse: "Notas fiscais" };
-const TIPOS = { oficial: ["Fonte oficial", "vigor"], entidade: ["Entidade", "regra"], imprensa: ["Imprensa", "neutra"] };
+const TIPOS = { oficial: "Fonte oficial", entidade: "Entidade", imprensa: "Imprensa" };
+// Assuntos do guia, na ordem da tela; tema novo que não estiver aqui aparece em "Outros temas"
+const ASSUNTOS = [["Quanto se paga", "reducao-60-saude iss-sociedades-medicas dividendos-ir-minimo"], ["Contratos e compras", "convenios-operadoras compras-saude"], ["Quem atende", "medico-autonomo cooperativas-medicas filantropicas"],
+  ["Quando e quanto", "calendario aliquota-cbs-2027 imposto-seletivo"], ["Regime da empresa", "simples-nacional lucro-presumido"], ["Notas, créditos e multas", "notas-fiscais creditos-split-payment conformidade"]];
+const SITUACOES = { "em vigor": "a regra já está valendo", regulamentado: "há ato ou comunicado oficial; o texto diz quando começa", "em discussão": "ainda não é regra e pode mudar" };
+const SIGLAS = { CBS: "imposto federal novo, no lugar de PIS e Cofins", IBS: "imposto novo de estados e municípios, no lugar de ICMS e ISS, aos poucos, até 2033", "Imposto Seletivo": "tributo federal extra sobre produtos nocivos à saúde ou ao meio ambiente",
+  DAS: "guia única do Simples Nacional", NBS: "código que identifica o serviço na nota", "CNPJ técnico": "cadastro do autônomo, que não cria empresa", DeRE: "declaração mensal de planos de saúde, bancos e seguradoras",
+  "Split payment": "imposto separado na hora do pagamento", Glosa: "valor que a auditoria do plano cortou e não pagou", CGIBS: "Comitê Gestor do IBS" };
 const ICONES = {
   seta: '<path d="M6 9.500l6 6 6-6"/>', fora: '<path d="M7 17L17 7M9 7h8v8"/>',
   "clinica-simples": '<path d="M5 21V8l7-5 7 5v13zM12 9v5M9.500 11.500h5M9.500 21v-3.500h5V21"/>',
@@ -305,7 +325,7 @@ const emDia = iso => new Date(iso + "T00:00:00Z");
 const ehData = v => /^\d{4}-\d{2}-\d{2}$/.test(str(v));
 const fmt = o => { const f = new Intl.DateTimeFormat("pt-BR", { timeZone: "UTC", ...o }); return iso => (ehData(iso) ? f.format(emDia(iso)).replace(/(^| )1 de /, "$11º de ") : str(iso)) };
 const dataCurta = fmt({ day: "2-digit", month: "2-digit", year: "numeric" }), dataLonga = fmt({ day: "numeric", month: "long" });
-const comSemana = fmt({ weekday: "long", day: "numeric", month: "long" }), mesAno = fmt({ month: "long", year: "numeric" }), mesCurto = fmt({ month: "short" });
+const comSemana = fmt({ weekday: "long", day: "numeric", month: "long" }), semana = fmt({ weekday: "long" }), mesAno = fmt({ month: "long", year: "numeric" }), mesCurto = fmt({ month: "short" });
 const maiuscula = t => t.charAt(0).toUpperCase() + t.slice(1);
 const diasAte = iso => Math.round((emDia(iso) - emDia(hojeSP())) / 864e5);
 const quando = iso => { const d = diasAte(iso); return d === 0 ? "Hoje" : d === -1 ? "Ontem" : maiuscula(comSemana(iso)) };
@@ -324,59 +344,63 @@ function fontes(lista, titulo = "") {
 const bloco = (titulo, texto, cls) => (str(texto) ? el("div", { class: cls || null }, el("h4", { text: titulo }), el("p", { text: texto })) : null);
 const pontos = lista => { const l = arr(lista).filter(str); return l.length ? el("ul", { class: "pontos" }, l.map(p => el("li", { text: p }))) : null };
 const seta = () => icone("seta", "seta");
+const nota = texto => el("p", { class: "obs", text: texto });
+const agrupa = (lista, chave) => lista.reduce((m, i) => m.set(chave(i), [...(m.get(chave(i)) || []), i]), new Map());
+// Dobra: só o título à vista, o resto ao tocar. "card" é um cartão ou uma linha da lista; "dobra" fica dentro dele
+const dobra = (classe, topo, titulo, ...conteudo) => el("details", { class: classe }, el("summary", {}, el("div", {}, topo, el(classe === "dobra" ? "h4" : "h3", { text: titulo })), seta()), el("div", { class: "dentro" }, conteudo));
+const significado = status => (SITUACOES[status] ? nota(`${maiuscula(status)}: ${SITUACOES[status]}.`) : null);
 const vazio = texto => el("p", { class: "vazio", text: texto });
 
 const linkTema = t => el("a", { href: `#${t.publico === "médicos" ? "medicos" : "geral"}/guia/${t.id}`, text: t.titulo });
 const temaDe = n => dados.guia.find(t => t.id === n.guia);
-// Notícia revisada (data/boletins.json) ou trazida pelo robô (n.robo), que só tem título, trecho e fonte
+// Notícia analisada pela Orteconte (data/boletins.json), com etiqueta, ou trazida pelo robô (n.robo), que só tem título, trecho e fonte
 function cartaoNoticia(n, comData) {
-  const [tipo, cls] = TIPOS[n.tipo] || TIPOS.imprensa, tema = temaDe(n);
-  return el("details", { class: "card" },
-    el("summary", {},
-      el("div", { class: "topo-card" }, n.robo ? [el("span", { class: "etq " + cls, text: tipo }), el("span", { text: n.veiculo })] : [etiqueta(n.status), el("span", { text: TEMAS[n.tema] || "" })],
-        el("time", { datetime: n.dia, text: comData ? dataLonga(n.dia) : n.hora })),
-      el("h3", { text: str(n.titulo) }), el("p", { class: "previa some", text: n.robo ? n.resumo : str(n.impacto) }), seta()),
-    el("div", { class: "dentro" },
-      n.robo ? bloco(n.tipo === "oficial" ? "O que diz o órgão" : "Trecho da notícia", n.resumo) : [
-        bloco("O que mudou", n.oQueMudou),
-        bloco(n.saude ? "Impacto para o médico" : "Na prática", n.impacto),
-        bloco("O que fazer", n.acao, "fazer"),
-        ehData(n.prazo) && el("p", {}, el("span", { class: "etq aberto", text: "Prazo: " + dataCurta(n.prazo) }))],
-      fontes(n.fontes, n.robo ? "Ler a notícia completa" : ""),
-      tema && el("div", {}, el("h4", { text: "Entenda o tema no guia" }), el("div", { class: "atalhos" }, linkTema(tema))),
-      botaoCircular(n)));
+  const tema = temaDe(n), linha = [n.robo ? n.tipo !== "imprensa" && TIPOS[n.tipo] : TEMAS[n.tema], n.veiculo, comData ? dataCurta(n.dia).slice(0, 5) : n.hora].filter(Boolean).join(" · ");
+  return dobra("card" + (n.robo ? " robo" : ""), el("div", { class: "topo-card" }, !n.robo && etiqueta(n.status), el("span", { text: linha })), str(n.titulo),
+    n.robo ? [nota("Notícia direto da fonte, sem análise da Orteconte."), bloco(n.tipo === "oficial" ? "O que diz o órgão" : "Trecho da notícia", n.resumo)] : [
+      significado(n.status),
+      bloco("O que mudou", n.oQueMudou),
+      bloco(n.saude ? "Impacto para o médico" : "Na prática", n.impacto),
+      bloco("O que fazer", n.acao, "fazer"),
+      ehData(n.prazo) && el("p", {}, el("span", { class: "etq aberto", text: "Prazo: " + dataCurta(n.prazo) }))],
+    fontes(n.fontes, n.robo ? "Ler a notícia completa" : ""),
+    tema && el("div", {}, el("h4", { text: "Entenda o tema no guia" }), el("div", { class: "atalhos" }, linkTema(tema))),
+    botaoCircular(n));
 }
 function cartaoTema(t, aberto) {
   const novas = dados.noticias.filter(n => n.guia === t.id), depois = novas.filter(n => n.dia > str(t.atualizadoEm)).length;
-  return el("details", { class: "card", id: "tema-" + str(t.id), open: aberto ? "" : null },
-    el("summary", {}, el("div", { class: "topo-card" }, etiqueta(t.status), depois > 0 && el("span", { text: depois > 1 ? `${depois} notícias depois da revisão` : "1 notícia depois da revisão" })), el("h3", { text: str(t.titulo) }), el("p", { class: "previa", text: str(t.resumo) }), seta()),
-    el("div", { class: "dentro" }, pontos(t.pontos), bloco(t.publico === "médicos" ? "Impacto para o médico" : "Na prática", t.impacto), bloco("O que fazer", t.acao, "fazer"), fontes(t.fontes),
-      fontes(novas.slice(0, 5).map(n => ({ url: n.fontes[0].url, nome: `${n.titulo} (${n.veiculo}, ${dataCurta(n.dia).slice(0, 5)})` })), "Notícias deste tema"),
-      ehData(t.atualizadoEm) && el("p", { class: "obs", text: "Revisado em " + dataCurta(t.atualizadoEm) })));
+  const d = dobra("card", el("div", { class: "topo-card" }, etiqueta(t.status), depois > 0 && el("span", { text: depois > 1 ? `${depois} notícias depois da revisão` : "1 notícia depois da revisão" })), str(t.titulo),
+    significado(t.status), el("p", { text: str(t.resumo) }), bloco(t.publico === "médicos" ? "Impacto para o médico" : "Na prática", t.impacto), bloco("O que fazer", t.acao, "fazer"),
+    dobra("dobra", null, "Regras em detalhe", pontos(t.pontos)),
+    novas.length > 0 && dobra("dobra", null, "Notícias deste tema", fontes(novas.slice(0, 5).map(n => ({ url: n.fontes[0].url, nome: `${n.titulo} (${n.veiculo}, ${dataCurta(n.dia).slice(0, 5)})` })), null)),
+    dobra("dobra", null, "Fontes", fontes(t.fontes, null)),
+    ehData(t.atualizadoEm) && nota("Revisado em " + dataCurta(t.atualizadoEm)));
+  d.id = "tema-" + str(t.id); d.open = aberto;
+  return d;
 }
 function cartaoPerfil(p) {
   const temas = arr(p.temas).map(id => dados.guia.find(t => t.id === id)).filter(Boolean);
-  return el("details", { class: "card perfil" },
-    el("summary", {}, icone(p.id, "icone"), el("h3", { text: str(p.nome) }), seta()),
-    el("div", { class: "dentro" },
-      bloco("Hoje", p.hoje), bloco("O que muda", p.muda),
-      arr(p.fazer).length ? el("div", { class: "fazer" }, el("h4", { text: "O que fazer" }), pontos(p.fazer)) : null,
-      temas.length ? el("div", {}, el("h4", { text: "Saiba mais no guia" }), el("div", { class: "atalhos" }, temas.map(linkTema))) : null,
-      ehData(p.atualizadoEm) && el("p", { class: "obs", text: "Revisado em " + dataCurta(p.atualizadoEm) })));
-}
-function cartaoPrazo(p) {
-  const d = diasAte(p.data);
-  return el("li", { class: "prazo" + (d <= 7 ? " perto" : "") },
-    el("time", { datetime: p.data }, el("b", { text: String(+p.data.slice(8)) }), el("span", { text: mesCurto(p.data).replace(".", "") })),
-    el("div", {}, el("strong", { text: str(p.evento) }), str(p.detalhe) && el("p", { text: p.detalhe }),
-      el("div", { class: "topo-card" }, el("span", { text: maiuscula(falta(p.data)) }), p.alcance === "saúde" && el("span", { class: "etq regra", text: "Médicos" }),
-        p.situacao === "previsto" && el("span", { class: "etq aberto", text: "Previsto" }),
-        /^https:\/\//i.test(str(obj(p.fonte).url)) && el("a", { href: p.fonte.url, target: "_blank", rel: "noopener noreferrer", text: "Fonte" }))));
+  const d = dobra("card", null, str(p.nome), bloco("Hoje", p.hoje), bloco("O que muda", p.muda),
+    arr(p.fazer).length ? el("div", { class: "fazer" }, el("h4", { text: "O que fazer" }), pontos(p.fazer)) : null,
+    temas.length ? el("div", {}, el("h4", { text: "Saiba mais no guia" }), el("div", { class: "atalhos" }, temas.map(linkTema))) : null,
+    ehData(p.atualizadoEm) && nota("Revisado em " + dataCurta(p.atualizadoEm)));
+  d.firstChild.prepend(icone(p.id, "icone"));
+  return d;
 }
 const prazosFuturos = quem => arr(dados.painel.prazos).filter(p => ehData(obj(p).data) && diasAte(p.data) >= 0 && (!quem || p.alcance === quem || p.alcance === "todos")).sort((a, b) => a.data.localeCompare(b.data));
+// Cada data aparece uma vez, com os assuntos dela
+function listaPrazos(prazos) {
+  return el("ul", { class: "lista" }, [...agrupa(prazos, p => p.data)].map(([data, ps]) => el("li", { class: "prazo" + (diasAte(data) <= 7 ? " perto" : "") },
+    el("time", { datetime: data }, el("b", { text: String(+data.slice(8)) }), el("span", { text: mesCurto(data).replace(".", "") })),
+    el("div", {}, nota(`${maiuscula(semana(data))}, ${falta(data)}`), ps.map(p => {
+      const etiquetas = [p.alcance === "saúde" && el("span", { class: "etq regra", text: "Médicos" }), p.situacao === "previsto" && el("span", { class: "etq aberto", text: "Previsto" })].filter(Boolean);
+      return dobra("dobra", etiquetas.length > 0 && el("div", { class: "topo-card" }, etiquetas), str(p.evento), str(p.detalhe) && el("p", { text: p.detalhe }), fontes([p.fonte]));
+    })))));
+}
 
-function secao(titulo, link, ...filhos) {
-  return el("section", { class: "secao" }, el("div", { class: "cab" }, el("h2", { text: titulo }), link && el("a", { href: link, text: "Ver tudo" })), filhos);
+// Toda seção diz em uma linha o que é
+function secao(titulo, explica, link, ...filhos) {
+  return el("section", { class: "secao" }, el("div", { class: "cab" }, el("div", {}, el("h2", { text: titulo }), nota(explica)), link && el("a", { href: link, text: "Ver tudo" })), filhos);
 }
 function capa(titulo, texto) { return el("div", { class: "faixa" }, el("div", { class: "miolo" }, el("h2", { text: titulo }), el("p", { text: texto }))) }
 // Área com alternância no alto: ao trocar de opção, só a #parte muda
@@ -385,63 +409,76 @@ const area = (aba, ...conteudo) => el("div", { class: "miolo" }, el("div", { cla
   el("div", { class: "parte", id: "parte" }, conteudo)));
 
 // Quando o robô leu as fontes pela última vez
-function leitura() {
+function leitura(mais = "") {
   const r = dados.robo;
   if (!r) return el("p", { class: "obs", text: "As notícias mais novas não carregaram. Puxe a tela para tentar de novo." });
   const parado = Date.now() - new Date(str(r.geradoEm).replace(" ", "T") + ":00-03:00") > 26 * 36e5;
   const total = arr(r.fontes).length, falhou = arr(r.falharam).length;
-  return el("p", { class: "obs" }, parado && el("span", { class: "etq aberto", text: "Sem leitura nova" }), ` Notícias lidas ${carimbo(r.geradoEm)} em ${falhou ? total - falhou + " de " : ""}${total} fontes.`);
+  return el("p", { class: "obs" }, parado && el("span", { class: "etq aberto", text: "Sem leitura nova" }), ` Notícias lidas ${carimbo(r.geradoEm)} em ${falhou ? total - falhou + " de " : ""}${total} fontes.${mais}`);
 }
 function quaisFontes() {
   const r = obj(dados.robo), falhou = arr(r.falharam).filter(str);
-  return arr(r.fontes).length ? el("details", { class: "card" }, el("summary", {}, el("h3", { text: "Quais fontes são lidas" }), seta()),
-    el("div", { class: "dentro" }, el("p", { text: arr(r.fontes).filter(str).join(", ") + "." }), falhou.length ? el("p", { class: "obs", text: `Não responderam na última leitura: ${falhou.join(", ")}.` }) : null)) : null;
+  return arr(r.fontes).length ? dobra("card", null, "Quais fontes são lidas", el("p", { text: arr(r.fontes).filter(str).join(", ") + "." }), falhou.length > 0 && nota(`Não responderam na última leitura: ${falhou.join(", ")}.`)) : null;
 }
 
 function telaInicio() {
-  const p = dados.painel, s = obj(p.situacao), md = dados.noticias.filter(n => n.saude), gr = dados.noticias.filter(n => !n.saude);
+  const p = dados.painel, s = obj(p.situacao), dias = ehData(s.data) ? diasAte(s.data) : 0, numeros = arr(p.numeros).filter(n => str(obj(n).valor));
   const depois = dados.noticias.filter(n => n.robo && `${n.dia} ${n.hora.replace("h", ":")}` > str(p.verificadoEm)).length;
+  const novas = saude => el("div", { class: "grupo" }, dados.noticias.filter(n => n.saude === saude).slice(0, 3).map(n => cartaoNoticia(n, true)));
+  const datas = [...agrupa(prazosFuturos(), p => p.data).values()];
   return [
     el("div", { class: "faixa inicio" }, el("div", { class: "miolo" },
-      el("div", { class: "carimbo" }, el("span", { text: `Situação verificada ${carimbo(p.verificadoEm)}` }), etiqueta(s.status),
-        depois > 0 && el("a", { href: "#geral/novidades", text: depois > 1 ? `${depois} notícias depois disso` : "1 notícia depois disso" })),
-      el("h2", { text: str(s.titulo) }), el("p", { text: str(s.texto) }),
-      ehData(s.data) && diasAte(s.data) > 0 && el("span", { class: "contagem", text: `Faltam ${diasAte(s.data)} dias para ${dataLonga(s.data)}` }),
-      el("details", { class: "mini" }, el("summary", { text: "Ver as fontes" }), fontes(s.fontes, null)))),
+      el("div", { class: "carimbo" }, etiqueta(s.status), el("span", { text: `Revisado ${carimbo(p.verificadoEm)}` })),
+      el("h2", { text: str(s.titulo) }),
+      dias > 0 && el("span", { class: "contagem", text: `${dias > 1 ? `Faltam ${dias} dias` : "Falta 1 dia"} para ${dataLonga(s.data)}` }),
+      el("details", { class: "mini" }, el("summary", {}, "Entenda a situação", seta()), el("div", {}, el("p", { text: str(s.texto) }),
+        depois > 0 && el("p", {}, el("a", { href: "#geral/novidades", text: depois > 1 ? `${depois} notícias saíram depois desta revisão` : "1 notícia saiu depois desta revisão" })), fontes(s.fontes, null))))),
     el("div", { class: "miolo" },
-      el("div", { class: "numeros" }, arr(p.numeros).filter(n => /^https:\/\//i.test(str(obj(n.fonte).url))).map(n => el("a", { href: n.fonte.url, target: "_blank", rel: "noopener noreferrer" }, el("strong", { text: str(n.valor) }), el("span", { text: str(n.rotulo) }), el("small", { text: str(n.nota) })))),
+      numeros.length > 0 && el("div", { class: "numeros" }, numeros.map(n => el("div", {}, el("strong", { text: n.valor }), el("span", { text: str(n.rotulo) }))),
+        dobra("card", null, "O que significam estes números", numeros.map(n => el("div", {}, el("h4", { text: `${n.valor}: ${str(n.rotulo)}` }), el("p", { text: str(n.nota) }), fontes([n.fonte], null))))),
       el("div", { class: "duas" },
-        secao("Para médicos", "#medicos/novidades", el("div", { class: "lista" }, md.slice(0, 3).map(n => cartaoNoticia(n, true)))),
-        secao("Reforma em geral", "#geral/novidades", el("div", { class: "lista" }, gr.slice(0, 3).map(n => cartaoNoticia(n, true))))),
+        secao("Para médicos", "As 3 mais novas para clínicas e consultórios", "#medicos/novidades", novas(true)),
+        secao("Reforma em geral", "As 3 mais novas para todas as empresas", "#geral/novidades", novas(false))),
       el("div", { class: "secao" }, leitura()),
-      secao("Próximos prazos", "#prazos", el("ul", { class: "lista tres" }, prazosFuturos().slice(0, 3).map(cartaoPrazo))))
+      secao("Próximos prazos", "Toque em um prazo para ver o detalhe", "#prazos", listaPrazos(datas.slice(0, arr(datas[0]).length > 2 ? 1 : 2).flat())))
   ];
 }
 function listaNoticias(saude) {
-  const q = busca.trim().toLowerCase();
-  const achados = dados.noticias.filter(n => n.saude === saude && (!q || n.indice.includes(q))), grupos = [];
-  for (const n of achados.slice(0, limite)) { if (!grupos.length || grupos[grupos.length - 1].dia !== n.dia) grupos.push({ dia: n.dia, itens: [] }); grupos[grupos.length - 1].itens.push(n) }
-  if (!achados.length) return [vazio(q ? "Nada encontrado com esse termo. Tente uma palavra mais curta." : "Ainda não há novidades nesta área.")];
-  return [...grupos.flatMap(g => [el("h3", { class: "dia", text: quando(g.dia) }), ...g.itens.map(n => cartaoNoticia(n, false))]),
-    achados.length > limite && el("button", { class: "mais", type: "button", id: "mais", text: "Mostrar mais antigas" })].filter(Boolean);
+  const q = busca.trim().toLowerCase(), partes = [], dias = agrupa(dados.noticias.filter(n => n.saude === saude && (!q || n.indice.includes(q))), n => n.dia); let linhas = 0;
+  if (!dias.size) return [vazio(q ? "Nada encontrado com esse termo. Tente uma palavra mais curta." : "Ainda não há novidades nesta área.")];
+  for (const [dia, ns] of dias) {
+    if (linhas >= limite) { partes.push(el("button", { class: "mais", type: "button", id: "mais", text: "Mostrar mais antigas" })); break }
+    // Dia cheio: à vista ficam as analisadas, as de órgãos e entidades e as 3 mais novas da imprensa. Na busca, tudo
+    const sobra = q ? [] : ns.filter(n => n.tipo === "imprensa").slice(3), resto = sobra.length > 3 ? sobra : [], ficam = ns.filter(n => !resto.includes(n));
+    linhas += ficam.length;
+    partes.push(el("h3", { class: "dia", text: quando(dia) }), el("div", { class: "grupo" }, ficam.map(n => cartaoNoticia(n)),
+      resto.length > 0 && dobra("card resto", el("div", { class: "topo-card", text: `Mais ${resto.length} da imprensa` }), `Outras notícias de ${dataLonga(dia)}`, resto.map(n => cartaoNoticia(n)))));
+  }
+  return partes;
 }
 function novidades(saude) {
   const campo = el("input", { class: "busca", id: "busca", type: "search", enterkeyhint: "search", placeholder: saude ? "Buscar: convênio, CNPJ, glosa" : "Buscar: Simples, NFS-e, split", "aria-label": "Buscar nas novidades" });
   campo.value = busca;
-  return [leitura(), campo, el("div", { class: "lista", id: "lista", "data-saude": saude ? "1" : "" }, listaNoticias(saude)), quaisFontes()];
+  return [leitura(" As que têm etiqueta já foram analisadas pela Orteconte."), campo, el("div", { class: "lista", id: "lista", "data-saude": saude ? "1" : "" }, listaNoticias(saude)), quaisFontes()];
 }
-const guia = (publico, id) => dados.guia.filter(t => t.publico === publico).map(t => cartaoTema(t, t.id === id));
+function guia(publico, id) {
+  const temas = dados.guia.filter(t => t.publico === publico), outros = temas.filter(t => !ASSUNTOS.some(([, ids]) => ids.split(" ").includes(t.id)));
+  return [nota("Como cada regra está hoje, por assunto. Toque em um tema para abrir."),
+    ...[...ASSUNTOS.map(([nome, ids]) => [nome, ids.split(" ").map(i => temas.find(t => t.id === i)).filter(Boolean)]), ["Outros temas", outros]].filter(([, ts]) => ts.length)
+      .flatMap(([nome, ts]) => [el("h3", { class: "dia", text: nome }), el("div", { class: "grupo" }, ts.map(t => cartaoTema(t, t.id === id)))])];
+}
 function telaMedicos(sub, id) {
   return [capa("Para médicos", "Clínicas, consultórios, autônomos, cooperativas e hospitais"), area("medicos",
-    sub === "casos" ? [el("p", { class: "obs", text: "Toque no seu perfil para ver como fica hoje, o que muda e o que fazer." }), arr(dados.painel.perfis).map(cartaoPerfil)] : sub === "guia" ? guia("médicos", id) : novidades(true))];
+    sub === "casos" ? [nota("Toque no seu perfil para ver como fica hoje, o que muda e o que fazer."), el("div", { class: "grupo" }, arr(dados.painel.perfis).map(cartaoPerfil))] : sub === "guia" ? guia("médicos", id) : novidades(true))];
 }
 function telaGeral(sub, id) {
   return [capa("Reforma em geral", "O que vale para todas as empresas"), area("geral", sub === "guia" ? guia("geral", id) : novidades(false))];
 }
 function telaPrazos(sub) {
-  const lista = prazosFuturos(sub === "medicos" ? "saúde" : sub === "geral" ? "geral" : ""), meses = [...new Set(lista.map(p => p.data.slice(0, 7)))];
-  return [capa("Prazos", "Datas que valem a partir de hoje"), area("prazos",
-    meses.length ? meses.flatMap(m => [el("h3", { class: "dia", text: maiuscula(mesAno(m + "-01")) }), el("ul", { class: "lista" }, lista.filter(p => p.data.startsWith(m)).map(cartaoPrazo))]) : vazio("Nenhum prazo registrado para os próximos meses."))];
+  const meses = [...agrupa(prazosFuturos(sub === "medicos" ? "saúde" : sub === "geral" ? "geral" : ""), p => p.data.slice(0, 7))];
+  return [capa("Prazos", "Datas que valem a partir de hoje"), area("prazos", nota("Toque em um prazo para ver o detalhe e a fonte. Os meses mais distantes ficam fechados."),
+    meses.length ? meses.map(([m, ps], i) => { const nome = maiuscula(mesAno(m + "-01"));
+      return i < 2 ? [el("h3", { class: "dia", text: nome }), listaPrazos(ps)] : dobra("card mes", el("div", { class: "topo-card", text: ps.length > 1 ? `${ps.length} prazos` : "1 prazo" }), nome, listaPrazos(ps)) }) : vazio("Nenhum prazo registrado para os próximos meses."))];
 }
 
 // Circular MED: o rascunho fica só neste aparelho (localStorage) e guarda cópia dos textos, para não depender da notícia continuar na lista
@@ -469,14 +506,14 @@ function botaoCircular(n) {
   return b;
 }
 function escolhas() {
-  const recentes = dados.noticias.filter(n => diasAte(n.dia) >= -7), qtd = limite / 4; // 5 de cada grupo por vez
+  const recentes = dados.noticias.filter(n => diasAte(n.dia) >= -7), qtd = limite / 2; // de cada grupo por vez
   const linha = n => {
     const c = el("input", { type: "checkbox", checked: naCircular(n.id) ? "" : null });
     c.addEventListener("change", () => { marcaCircular(n, c.checked); $("revisao").replaceChildren(...revisao()) });
-    return el("label", { class: "escolha" }, c, el("span", {}, el("b", { text: str(n.titulo) }), el("span", { class: "previa", text: str(n.robo ? n.resumo : n.impacto) }),
-      el("small", { text: [quando(n.dia), n.robo ? n.veiculo : "Revisada", circular.usadas[n.id] && `já saiu na nº ${circular.usadas[n.id]}`].filter(Boolean).join(" · ") })));
+    return el("label", { class: "escolha" }, c, el("span", {}, el("b", { text: str(n.titulo) }),
+      el("small", { text: [quando(n.dia), n.robo ? n.veiculo : "Analisada", circular.usadas[n.id] && `já saiu na nº ${circular.usadas[n.id]}`].filter(Boolean).join(" · ") })));
   };
-  const grupo = (nome, ns) => (ns.length ? [el("h3", { class: "dia", text: nome }), ...ns.slice(0, qtd).map(linha)] : []);
+  const grupo = (nome, ns) => (ns.length ? [el("h3", { class: "dia", text: nome }), el("div", { class: "grupo" }, ns.slice(0, qtd).map(linha))] : []);
   const md = recentes.filter(n => n.saude), gr = recentes.filter(n => !n.saude);
   if (!recentes.length) return [vazio("Nenhuma notícia nos últimos 7 dias.")];
   return [...grupo("Para médicos", md), ...grupo("Reforma em geral", gr), Math.max(md.length, gr.length) > qtd && el("button", { class: "mais", type: "button", id: "mais", text: "Mostrar mais" })].filter(Boolean);
@@ -507,7 +544,7 @@ function cartaoRevisao(i) {
     campo("Prazo (se houver)", i, "prazo", { type: "date" }),
     el("label", { class: "campo" }, el("span", { text: "Situação" }), sit), tira);
   dentro.addEventListener("input", pinta); pinta();
-  const cartao = el("details", { class: "card" }, el("summary", {}, estado, nome, seta()), dentro);
+  const cartao = el("details", { class: "card" }, el("summary", {}, el("div", {}, estado, nome), seta()), dentro);
   cartao.addEventListener("toggle", () => { if (cartao.open && !i.visto) { i.visto = true; salvaCircular(); pinta() } });
   return cartao;
 }
@@ -517,8 +554,8 @@ function revisao() {
   num.lastChild.value = numeroCircular();
   const prazos = el("input", { type: "checkbox", checked: circular.prazos ? "" : null });
   prazos.addEventListener("change", () => { circular.prazos = prazos.checked; guardaCircular(); $("saida").replaceChildren(...saida()) });
-  return [secao("2. Revise os textos", null, el("div", { class: "lista" }, circular.itens.map(cartaoRevisao))),
-    secao("3. Confira os dados", null, el("div", { class: "lista" }, num, campo("Destinatários", circular, "para", { maxlength: 60 }),
+  return [secao("2. Revise os textos", "Abra cada notícia, confira e ajuste", null, el("div", { class: "lista" }, circular.itens.map(cartaoRevisao))),
+    secao("3. Confira os dados", "O que aparece no alto e no fim do PDF", null, el("div", { class: "lista" }, num, campo("Destinatários", circular, "para", { maxlength: 60 }),
       campo("Resumo do dia (em branco, lista os assuntos)", circular, "resumo", { rows: 3, maxlength: 700 }),
       el("label", { class: "escolha" }, prazos, el("span", {}, el("b", { text: "Incluir os próximos prazos" }), el("small", { text: "Datas dos próximos 90 dias que valem para médicos" }))))),
     el("div", { class: "lista secao", id: "saida" }, saida())];
@@ -552,7 +589,7 @@ function saida() {
       pdf = await montarCircular({
         numero: numeroCircular(), data: hojeSP(), para: circular.para, agenda: [...dias].map(([data, eventos]) => ({ data, eventos })),
         resumo: circular.resumo.trim() || `Nesta edição: ${itens.map(i => i.titulo.trim().replace(/[.;]+$/, "")).join("; ")}.`,
-        itens: itens.map(i => ({ ...i, etiqueta: i.status || (TIPOS[i.tipo] || [""])[0] })),
+        itens: itens.map(i => ({ ...i, etiqueta: i.status || TIPOS[i.tipo] || "" })),
         atencao: `itens “em discussão” ainda não são regra.${semAnalise ? " Itens “imprensa” ou “entidade” devem ser conferidos na fonte oficial." : ""} Dúvidas: procure a coordenação fiscal.`
       });
     } catch { avisa("Não consegui montar o PDF. Verifique a internet e tente de novo.") }
@@ -562,7 +599,7 @@ function saida() {
 }
 function telaCircular() {
   return [capa("Circular MED", "Marque as notícias, revise os textos e gere o PDF"),
-    el("div", { class: "miolo" }, el("div", { class: "coluna" }, secao("1. Escolha as notícias", null, el("p", { class: "obs", text: "Últimos 7 dias. Para incluir uma mais antiga, abra a notícia em Médicos ou Geral." }), el("div", { class: "lista", id: "lista" }, escolhas())),
+    el("div", { class: "miolo" }, el("div", { class: "coluna" }, secao("1. Escolha as notícias", "Últimos 7 dias. Para uma mais antiga, abra a notícia em Médicos ou Geral", null, el("div", { class: "lista", id: "lista" }, escolhas())),
       el("div", { id: "revisao" }, revisao())))];
 }
 
@@ -632,8 +669,9 @@ function mostra() {
 }
 // Redesenha sem tirar do lugar o que está sendo lido: cartões abertos ou fechados como estavam e o primeiro item visível na mesma altura
 function mantem(redesenha) {
-  const itens = () => [...tela.querySelectorAll("summary, .escolha, .prazo")], alto = n => n.getBoundingClientRect().top;
-  const nome = n => (n.querySelector("h3, strong") || n).textContent; // o resto do cartão pode mudar, como a contagem de notícias do tema
+  const itens = () => [...tela.querySelectorAll("summary, .escolha")], alto = n => n.getBoundingClientRect().top;
+  // Só o título identifica: o resto do cartão pode mudar, como a contagem de notícias do tema. A dobra leva junto o nome do cartão em que está
+  const nome = n => { const fora = n.parentNode.parentNode.closest("details"); return (fora ? nome(fora.firstElementChild) + " > " : "") + (n.querySelector("h3, h4") || n).textContent };
   const abertos = new Set(itens().filter(n => n.parentNode.open).map(nome));
   const y = scrollY, ancora = y > 0 && itens().find(n => alto(n) >= cabecalho.offsetHeight), antes = ancora && alto(ancora);
   redesenha();
@@ -654,13 +692,13 @@ tela.addEventListener("click", e => { if (e.target.id !== "mais") return; limite
 
 // Cartões abrem e fecham acompanhando a altura e podem ser invertidos no meio do caminho. Pelo teclado, abrem na hora
 const abrindo = new WeakMap();
-tela.addEventListener("click", e => {
+$("folha").addEventListener("click", e => {
   const s = e.target.closest("summary"); if (!s || !e.detail || calmo.matches) return;
   e.preventDefault();
-  const d = s.parentNode, dentro = d.lastElementChild, visivel = d.open, abre = !visivel || d.classList.contains("fecha");
-  const de = d.offsetHeight, topo = dentro.getBoundingClientRect().top, opacidade = visivel ? getComputedStyle(dentro).opacity : 0;
+  const d = s.parentNode, dentro = d.lastElementChild, alto = () => d.getBoundingClientRect().height, visivel = d.open, abre = !visivel || d.classList.contains("fecha");
+  const de = alto(), topo = dentro.getBoundingClientRect().top, opacidade = visivel ? getComputedStyle(dentro).opacity : 0;
   arr(abrindo.get(d)).forEach(a => a.cancel());
-  d.classList.remove("fecha"); d.open = abre; const para = d.offsetHeight;
+  d.classList.remove("fecha"); d.open = abre; const para = alto();
   d.open = true; d.classList.add("mexe"); d.classList.toggle("fecha", !abre);
   const salto = visivel ? topo - dentro.getBoundingClientRect().top : -8, op = { duration: 350, easing: CURVA, fill: "forwards" };
   const anima = [d.animate({ height: [de + "px", para + "px"] }, op), dentro.animate({ opacity: [opacidade, +abre], transform: [`translateY(${salto}px)`, "none"] }, op)];
@@ -753,6 +791,10 @@ addEventListener("touchmove", e => {
   rastro.push([e.timeStamp, vao.x]); if (rastro.length > 4) rastro.shift();
 }, { passive: false });
 addEventListener("touchend", solta); addEventListener("touchcancel", solta);
+
+$("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas",
+  el("div", {}, el("h4", { text: "Etiquetas" }), el("ul", { class: "legenda" }, Object.keys(SITUACOES).map(k => el("li", {}, etiqueta(k), ` ${SITUACOES[k]}.`)), el("li", {}, el("span", { class: "etq aberto", text: "Previsto" }), " a data depende de decisão ou saiu só na imprensa."))),
+  el("div", {}, el("h4", { text: "Siglas e termos" }), el("ul", { class: "legenda" }, Object.entries(SIGLAS).map(([k, v]) => el("li", {}, el("b", { text: k }), `: ${v}.`))))));
 
 (async () => {
   contaCircular(); bolha.poe(ABAS.indexOf(rota().aba) * 100); addEventListener("hashchange", mostra); mostra();

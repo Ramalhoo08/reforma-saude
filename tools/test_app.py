@@ -1,4 +1,4 @@
-# Testa o app no Edge em modo iPhone: atualizar sem recarregar, puxar com o dedo, transições e a aba Circular.
+# Testa o app no Edge em modo iPhone: atualizar sem recarregar, puxar com o dedo, transições, telas enxutas e a aba Circular.
 # Uso: pip install playwright; python tools/test_app.py (usa o Edge instalado e notícias inventadas, sem internet do robô)
 import asyncio, datetime, functools, http.server, json, threading
 from pathlib import Path
@@ -57,9 +57,22 @@ async def atualizar(nav):
     a.offline, a.versao = False, 'Fri, 01 Jan 2100 00:00:00 GMT'; await p.evaluate('void atualizar()'); await p.wait_for_function('window.mesma === undefined'); confere('Versão nova do app recarrega na mesma aba', p.url.endswith('#medicos/novidades') and not a.erros, str(a.erros))
 
 async def guia(nav):
-    a = App(); p = await a.abre(nav, '#geral/guia'); c = p.locator('#parte .card').first; await c.locator('summary').click(); await p.wait_for_timeout(450)
+    a = App(); p = await a.abre(nav, '#geral/guia'); c = p.locator('#parte .card').first
+    for s in ('> summary', '.dobra > summary'): await c.locator(s).first.click(); await p.wait_for_timeout(450)
     a.robo = robo(12); a.robo['itens'][11]['tema'] = await c.evaluate("d => d.id.replace('tema-', '')"); antes = await c.locator('.topo-card').inner_text(); await p.evaluate('atualizar()'); c = p.locator('#parte .card').first
     confere('Tema aberto continua aberto quando chega notícia dele', await c.evaluate('d => d.open') and await c.locator('.topo-card').inner_text() != antes and not a.erros, str(a.erros))
+    confere('A dobra de dentro também, e só a dele', await p.evaluate("[...tela.querySelectorAll('.dobra[open]')].map(d => d.closest('.card').id).join()") == await c.get_attribute('id'))
+
+async def enxutas(nav):
+    a = App(); p = await a.abre(nav, '#geral/novidades'); a.robo = robo(30); await p.evaluate('atualizar()'); g = p.locator('#lista .grupo').first
+    confere('Dia cheio mostra 3 da imprensa e guarda o resto', await g.locator('> .robo').count() == 3 and await g.locator('.resto .robo').count() == 12)
+    await p.fill('#busca', 'notícia de teste'); confere('A busca mostra tudo', await p.locator('#lista .robo').count() == 15 and await p.locator('.resto').count() == 0)
+    temas = []
+    for r in ('medicos', 'geral'): await p.evaluate(f"location.hash = '#{r}/guia'"); await p.wait_for_timeout(500); temas += await p.evaluate("[...document.querySelectorAll('#parte > .grupo > .card')].map(d => d.id.slice(5))")
+    confere('Todo tema do guia aparece uma vez', sorted(temas) == sorted(await p.evaluate('dados.guia.map(t => t.id)')))
+    await p.evaluate("dados.guia[0].id = 'tema-novo'; location.hash = '#prazos'"); await p.wait_for_timeout(500)
+    confere('Nenhum prazo some ao juntar por data', await p.evaluate("(d => d.length === new Set(d).size && tela.querySelectorAll('.prazo .dobra').length === prazosFuturos().length)([...tela.querySelectorAll('.prazo time')].map(t => t.dateTime))"))
+    await p.evaluate("location.hash = '#medicos/guia'"); await p.wait_for_timeout(500); confere('Tema sem assunto cai em Outros temas', await p.locator('.dia', has_text='Outros temas').count() == 1 and await p.locator('#tema-tema-novo').count() == 1 and not a.erros, str(a.erros))
 
 async def transicoes(nav):
     a = App(); p = await a.abre(nav, '#inicio')
@@ -81,7 +94,7 @@ async def circular(nav):
 async def main():
     async with async_playwright() as pw:
         nav = await pw.chromium.launch(channel='msedge')
-        for r in await asyncio.gather(puxar(nav), dedo_na_tela(nav), atualizar(nav), guia(nav), transicoes(nav), circular(nav), return_exceptions=True):
+        for r in await asyncio.gather(puxar(nav), dedo_na_tela(nav), atualizar(nav), guia(nav), enxutas(nav), transicoes(nav), circular(nav), return_exceptions=True):
             if isinstance(r, Exception): confere(type(r).__name__, False, str(r)[:500])
         await nav.close()
     raise SystemExit(f'{len(falhas)} falhas' if falhas else 0)
