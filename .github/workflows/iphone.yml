@@ -1,16 +1,15 @@
 name: Teste no iPhone simulado
-on: { push: { branches: [teste-iphone-leve] } }
+on: { push: { branches: [teste-iphone-final] } }
 permissions: { contents: write }
-concurrency: { group: "iphone-leve", cancel-in-progress: true }
+concurrency: { group: "iphone-final", cancel-in-progress: true }
 jobs:
   iphone:
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { r: k, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "va,vc" }
-          - { r: l, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vg,va" }
-          - { r: m, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vc,vg" }
+          - { r: n, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vc" }
+          - { r: o, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vg" }
     runs-on: ${{ matrix.maquina }}
     timeout-minutes: 32
     env: { DEVELOPER_DIR: "/Applications/${{ matrix.xcode }}.app/Contents/Developer" }

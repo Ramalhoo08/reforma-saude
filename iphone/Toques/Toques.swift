@@ -77,6 +77,7 @@ final class Toques: XCTestCase {
       aba(2); sleep(3); foto("\(v)_e_geral")
       arrasta(0.7, 0.4, 600, 0.3); sleep(2); foto("\(v)_f_rolado")
       aba(1); sleep(3); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.42)).tap(); sleep(3); foto("\(v)_g_teclado")  // o campo de busca
+      for _ in 0..<3 { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.817)).tap() }; sleep(2); foto("\(v)_i_pagina_curta")  // "zzz": nada encontrado, a página acaba atrás do teclado
       XCUIDevice.shared.press(.home); sleep(2); XCUIDevice.shared.appearance = .dark; sleep(2)
       if abre(v) { foto("\(v)_h_escuro") }
       XCUIDevice.shared.appearance = .light
