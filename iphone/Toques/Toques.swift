@@ -65,16 +65,25 @@ final class Toques: XCTestCase {
   func deFora(_ n: String, _ gesto: () -> Void) { FileManager.default.createFile(atPath: "/tmp/pede_\(n)", contents: nil); gesto() }
   func aba(_ i: Int) { let f = casa.frame; casa.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: 16 + (f.width - 32) / 5 * (Double(i) + 0.5), dy: f.height - 54)).tap() }
   func carregou() { for _ in 0..<150 { if vermelho(0.97, 0.40) < 120 { break }; sleep(1) }; sleep(3) }  // com as notícias na tela, a faixa azul do Início passa daqui
+  func toque(_ x: Double, _ y: Double) { casa.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)).tap() }
   func testTudo() {
     let grupo = (ProcessInfo.processInfo.environment["GRUPO"] ?? "vc").split(separator: ",").map { "d" + $0.suffix(1) }
     XCUIDevice.shared.appearance = .light
     abreNoSafari("troca")
     for v in grupo where abre(v) {
+      let campo = v == "dg" ? 0.42 : 0.447, certo = { self.toque(0.893, 0.568); sleep(3) }  // o "certo" fecha o teclado
       carregou(); foto("\(v)_a_repouso")
-      aba(1); sleep(3); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: v == "dg" ? 0.42 : 0.447)).tap(); sleep(4); foto("\(v)_g_teclado")
-      for _ in 0..<3 { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.817)).tap() }; sleep(3); foto("\(v)_i_pagina_curta")
-      XCUIDevice.shared.press(.home); sleep(2)
-      if abre(v) { sleep(2); foto("\(v)_h_volta"); arrasta(0.5, 0.12, 600, 0.3); sleep(3); foto("\(v)_j_fim"); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.893, dy: 0.568)).tap(); sleep(3); foto("\(v)_m_fechado") }
+      aba(1); sleep(3); toque(0.5, campo); sleep(4); foto("\(v)_b_teclado")
+      for _ in 0..<3 { toque(0.2, 0.817) }; sleep(3); foto("\(v)_c_digitado")
+      certo(); foto("\(v)_d_fechado")
+      toque(0.5, 0.38); sleep(4); toque(0.5, 0.943); sleep(2); foto("\(v)_e_de_novo")  // o segundo toque dispensa a dica do teclado, se ela aparecer
+      arrasta(0.5, 0.36, 300, 0.4); sleep(2); foto("\(v)_f_meio")
+      for _ in 0..<3 { arrasta(0.5, 0.12, 900, 0.1) }; sleep(3); foto("\(v)_g_fim")
+      certo(); foto("\(v)_h_fechado")
+      aba(0); sleep(2); aba(1); sleep(3); toque(0.5, campo); sleep(4)
+      for _ in 0..<9 { arrasta(0.5, 0.1, 2500, 0) }; sleep(3); foto("\(v)_i_fim_longa")
+      arrasta(0.2, 0.5, 300, 0.4); sleep(2); foto("\(v)_j_volta")
+      certo(); foto("\(v)_k_fechado")
     }
   }
 }

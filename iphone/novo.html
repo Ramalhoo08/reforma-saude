@@ -37,7 +37,9 @@
 html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; scroll-padding-top: calc(var(--topo) + 12px) }
 /* A névoa que o iPhone põe no alto dos ícones instalados com a etiqueta antiga usa background-color e ignora a imagem: azul sobre azul, ela some */
 body { margin: 0; background: linear-gradient(var(--zebra), var(--zebra)) var(--titulo); color: var(--texto); font: 400 1rem/1.55 var(--f-corpo); padding-bottom: calc(var(--barra) + 88px) }
-body.fim { background-color: var(--zebra) }
+/* Essa cor também aparece atrás do teclado quando a tela passa do fim da página: a folga evita isso numa lista curta, e ela clareia quando o azul do alto já saiu da vista */
+body:has(.busca:focus) { min-height: calc(100vh + 240px) }
+body.claro { background-color: var(--zebra) }
 h1, h2, h3, h4, p, ul { margin: 0; padding: 0 }
 h1, h2, h3, h4 { font-family: var(--f-titulo); line-height: 1.3; text-wrap: balance }
 ul { list-style: none }
@@ -644,6 +646,7 @@ function sai(nos, r, cls) {
 }
 
 const nav = document.querySelector(".nav"), cabecalho = document.querySelector(".topo");
+const beira = () => Math.max(cabecalho.offsetHeight, tela.firstElementChild.getBoundingClientRect().bottom); // até onde o azul do alto aparece
 const marca = (raiz, hash) => raiz.querySelectorAll("a").forEach(a => (a.hash === hash ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
 let anterior = "", carregando = true, deslizou = false;
 addEventListener("popstate", e => { deslizou = e.hasUAVisualTransition === true }); // o gesto de voltar do iPhone já traz a própria animação
@@ -655,7 +658,7 @@ function mostra() {
   if (mudou) { busca = ""; limite = PASSO }
   const novo = base ? { inicio: telaInicio, medicos: () => telaMedicos(sub, id), geral: () => telaGeral(sub, id), prazos: () => telaPrazos(sub), circular: telaCircular }[aba]() : [capa("Não foi possível carregar", "Verifique a internet e toque no botão de atualizar, no alto da tela.")];
   const parte = base && mudou && aba === abaAntes && $("parte"), lugar = parte || tela, blocos = [tela, tela.nextElementSibling], velhos = [...lugar.childNodes], onde = lugar.getBoundingClientRect();
-  const beira = () => Math.max(cabecalho.offsetHeight, tela.firstElementChild.getBoundingClientRect().bottom), de = beira(); // até onde o azul aparece
+  const de = beira();
   blocos.forEach(n => n.getAnimations().forEach(a => a.cancel()));
   lugar.replaceChildren(...(parte ? novo[1].querySelector("#parte").childNodes : novo));
   const seg = tela.querySelector(".seg"), alvo = id && $("tema-" + id);
@@ -796,9 +799,9 @@ addEventListener("touchmove", e => {
 }, { passive: false });
 addEventListener("touchend", solta); addEventListener("touchcancel", solta);
 
-// Com o teclado aberto, o iPhone rola além do fim da página, e ali o background-color do body aparece atrás das teclas: precisa ser claro
-const fundo = () => { const h = document.documentElement; document.body.classList.toggle("fim", visualViewport.pageTop + h.clientHeight > h.scrollHeight + 1) }; // innerHeight não serve: encolhe com o teclado
-visualViewport.addEventListener("scroll", fundo); visualViewport.addEventListener("resize", fundo);
+// Só com o teclado aberto o alto da página sai da vista: aí o background-color do body fica claro. Com o azul à vista, a névoa do iPhone voltaria
+const fundo = () => document.body.classList.toggle("claro", visualViewport.offsetTop >= beira());
+addEventListener("scroll", fundo, { passive: true }); visualViewport.addEventListener("scroll", fundo);
 
 $("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas",
   el("div", {}, el("h4", { text: "Etiquetas" }), el("ul", { class: "legenda" }, Object.keys(SITUACOES).map(k => el("li", {}, etiqueta(k), ` ${SITUACOES[k]}.`)), el("li", {}, el("span", { class: "etq aberto", text: "Previsto" }), " a data depende de decisão ou saiu só na imprensa."))),
@@ -815,7 +818,7 @@ $("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas"
 })();
 </script>
 <script>
-for (const e of ["scroll", "resize"]) visualViewport.addEventListener(e, () => setTimeout(() => { const v = visualViewport, h = document.documentElement; fetch("/mede?" + new URLSearchParams({ e, pageTop: v.pageTop | 0, offsetTop: v.offsetTop | 0, visual: v.height | 0, inner: innerHeight, client: h.clientHeight, pagina: h.scrollHeight, fim: document.body.className, cor: getComputedStyle(document.body).backgroundColor })) }, 60));
+for (const [alvo, e] of [[window, "scroll"], [visualViewport, "scroll"], [visualViewport, "resize"]]) alvo.addEventListener(e, () => setTimeout(() => { const v = visualViewport, h = document.documentElement; fetch("/mede?" + new URLSearchParams({ e: (alvo === window ? "pagina-" : "visor-") + e, pageTop: v.pageTop | 0, offsetTop: v.offsetTop | 0, azul: beira() | 0, visual: v.height | 0, client: h.clientHeight, pagina: h.scrollHeight, classe: document.body.className, cor: getComputedStyle(document.body).backgroundColor })) }, 60));
 </script>
 </body>
 </html>
