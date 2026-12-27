@@ -335,6 +335,7 @@ def main(saida, anterior=None):
     nomes = sorted({f[0] for f in fontes})
     app = {"geradoEm": agora.strftime("%Y-%m-%d %H:%M"), "fontes": nomes, "falharam": sorted(falhas), "itens": agrupar(acervo)}
     (saida / "acervo.json").write_text(json.dumps(acervo, ensure_ascii=False, indent=0), encoding="utf-8")
+    (saida / "falhas.json").write_text(json.dumps(falhas, ensure_ascii=False, indent=0), encoding="utf-8")  # motivo de cada fonte sem resposta
     (saida / "noticias.json").write_text(json.dumps(app, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"{app['geradoEm']}: {len(acervo)} notícias em {len(app['itens'])} assuntos; {len(nomes) - len(falhas)} de {len(nomes)} fontes responderam")
     for nome, erro in sorted(falhas.items()):
