@@ -1,0 +1,62 @@
+pJ/Metal.xctoolchain --module-name Toques --sdk-root /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 17.0 --bundle-identifier br.teste.Toques --output /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest --target-triple arm64-apple-ios17.0-simulator --binary-file /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Toques --dependency-file /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/Objects-normal/arm64/Toques_dependency_info.dat --stringsdata-file /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/Objects-normal/arm64/Toques.SwiftFileList --metadata-file-list /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/Toques.DependencyMetadataFileList --static-metadata-file-list /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/Toques.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/Objects-normal/arm64/Toques.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-27 18:21:00.643 appintentsmetadataprocessor[7252:29130] Starting App Intents metadata extraction
+2026-12-27 18:21:00.647 appintentsmetadataprocessor[7252:29130] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CopySwiftLibs /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Toques --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Frameworks --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/PlugIns --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/SystemExtensions --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.5gwQpJ/Metal.xctoolchain --toolchain /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+AppIntentsSSUTraining (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Info.plist --temp-dir-path /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/ssu --bundle-id br.teste.Toques --product-path /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest --extracted-metadata-path /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Metadata.appintents --metadata-file-list /tmp/dd/Build/Intermediates.noindex/Toques.build/Debug-iphonesimulator/Toques.build/Toques.DependencyMetadataFileList --source-file /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Info.plist --archive-ssu-assets
+2026-12-27 18:21:00.751 appintentsnltrainingprocessor[7253:29132] Parsing options for appintentsnltrainingprocessor
+2026-12-27 18:21:00.752 appintentsnltrainingprocessor[7253:29132] Starting AppIntents SSU YAML Generation
+2026-12-27 18:21:00.752 appintentsnltrainingprocessor[7253:29132] No AppShortcuts found - Skipping.
+
+MkDir /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    /bin/mkdir -p /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app
+
+CopyPlistFile /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Info.plist /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME Toques-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER br.teste.Toques.xctrunner --macro-expansion TESTPRODUCTNAME Toques --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER br.teste.Toques --copy-value UIDeviceFamily /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Info.plist --outdir /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app -- /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Toques-Runner (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Toques-Runner -extract arm64
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PkgInfo /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app
+
+CodeSign /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest
+
+CodeSign /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app
+/tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest
+
+Touch /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    /usr/bin/touch -c /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest
+
+PruneExplicitPrecompiledModules /tmp/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/dd/SDKExplicitPrecompiledModules
+
+** TEST BUILD SUCCEEDED **
+
