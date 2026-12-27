@@ -509,7 +509,8 @@ function escolhas() {
   const recentes = dados.noticias.filter(n => diasAte(n.dia) >= -7), qtd = limite / 2; // de cada grupo por vez
   const linha = n => {
     const c = el("input", { type: "checkbox", checked: naCircular(n.id) ? "" : null });
-    c.addEventListener("change", () => { marcaCircular(n, c.checked); $("revisao").replaceChildren(...revisao()) });
+    // Mostra a marca primeiro: montar os campos da revisão demora mais que o toque
+    c.addEventListener("change", () => { marcaCircular(n, c.checked); requestAnimationFrame(() => setTimeout(() => $("revisao")?.replaceChildren(...revisao()))) });
     return el("label", { class: "escolha" }, c, el("span", {}, el("b", { text: str(n.titulo) }),
       el("small", { text: [quando(n.dia), n.robo ? n.veiculo : "Analisada", circular.usadas[n.id] && `já saiu na nº ${circular.usadas[n.id]}`].filter(Boolean).join(" · ") })));
   };
