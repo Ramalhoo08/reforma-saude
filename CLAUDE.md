@@ -4,7 +4,7 @@ Site estático publicado pelo GitHub Pages (branch `main`, raiz) em https://rama
 
 ## Como funciona
 - `index.html`: o app inteiro (HTML, CSS e JavaScript puros).
-- `tools/radar.py`: o robô de notícias, sem IA. Roda no GitHub Actions todos os dias, a cada 2 horas, e grava `noticias.json` (o que o app mostra) e `acervo.json` (a memória dele) na branch `radar`. Fonte nova: confira antes o robots.txt dela e, depois de publicar, o `falhas.json` da branch `radar` (alguns sites recusam o GitHub).
+- `tools/radar.py`: o robô de notícias, sem IA. Roda no GitHub Actions todos os dias, de hora em hora (o GitHub atrasa cada execução em horas), e grava `noticias.json` (o que o app mostra) e `acervo.json` (a memória dele) na branch `radar`. Fonte nova: confira antes o robots.txt dela e, depois de publicar, o `falhas.json` da branch `radar` (alguns sites recusam o GitHub).
 - `circular.js`: monta o PDF da Circular MED no próprio aparelho (jsPDF e a letra Poppins vêm de CDN, com versão fixa e hash). O rascunho fica só no `localStorage` do aparelho.
 - `data/painel.json` (o que vale hoje), `data/dossie.json` (guia por tema) e `data/boletins.json` (novidades revisadas): só mudam quando a Orteconte pede uma revisão, que segue `ROTINA.md`. Limites em `tools/validar.py`.
 - **Nenhum agente de IA roda sozinho**, a pedido da Orteconte (26/12/2026). Não religue a rotina na nuvem nem crie outra sem novo pedido.

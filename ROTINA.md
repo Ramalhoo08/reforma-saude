@@ -27,7 +27,7 @@ O erro que mais prejudica o app é texto vencido: um prazo que já passou, uma a
 ```bash
 git fetch -q origin radar && git show origin/radar:noticias.json > /tmp/noticias.json
 ```
-O robô roda sozinho a cada 2 horas. Confira `geradoEm` e `falharam` no arquivo.
+O robô roda sozinho todos os dias. Confira `geradoEm` e `falharam` no arquivo.
 
 ## 2. Pesquisa
 

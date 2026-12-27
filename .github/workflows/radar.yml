@@ -3,7 +3,7 @@ name: Robô de notícias
 # Sem IA: lê as fontes, guarda o que é da reforma e publica na branch radar, que o app consulta.
 on:
   schedule:
-    - cron: "17 */2 * * *" # todos os dias; a cada 2 horas porque o GitHub atrasa agendamentos em horas
+    - cron: "17 * * * *" # todos os dias, de hora em hora: o GitHub atrasa cada execução de 4 a 7 horas e pode pular alguma
   workflow_dispatch:
   push:
     branches: [main]
