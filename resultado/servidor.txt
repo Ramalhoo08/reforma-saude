@@ -1,0 +1,27 @@
+"GET /va/ HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /va/manifest.webmanifest HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /va/icon-180.png?v=3 HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/ HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/manifest.webmanifest HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/icon-180.png?v=3 HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+code 404, message File not found | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+code 404, message File not found | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /apple-touch-icon.png HTTP/1.1" 404 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+code 404, message File not found | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /favicon.ico HTTP/1.1" 404 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /vc/icon-180.png?v=3 HTTP/1.1" 200 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /vc/icon-180.png?v=3 HTTP/1.1" 200 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /vc/icon-180.png?v=3 HTTP/1.1" 200 - | SafariViewService/8625.2.8.10.7 CFNetwork/3896.200.61 Darwin/27.0.0
+"GET /vc/icon-192.png?v=3 HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Safari
+"GET /troca HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+code 404, message File not found | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /favicon.ico HTTP/1.1" 404 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/?disco HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/manifest.webmanifest HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/logo-orteconte.png HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/data/boletins.json HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/data/dossie.json HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vc/data/painel.json HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+code 404, message File not found | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /mede?e=resize&pageTop=0&offsetTop=0&visual=844&inner=844&client=797&pagina=859&fim=&cor=rgb%2823%2C+85%2C+127%29 HTTP/1.1" 404 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1

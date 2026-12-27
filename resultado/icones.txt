@@ -1,0 +1,66 @@
+== /Users/runner/Library/Developer/CoreSimulator/Devices/E0512A00-C77B-4564-9BF2-EE24E6EBFC23/data/Library/WebClips/73AE3959D6644C2A97E351D514ED5F01.webclip/Info.plist
+{
+  "ApplicationBundleVersion" => 1
+  "ClassicMode" => false
+  "ConfigurationIsManaged" => false
+  "ContentMode" => "UIWebClipContentModeRecommended"
+  "Eligibility" => 0
+  "FullScreen" => true
+  "IconIsPrecomposed" => false
+  "IconIsScreenShotBased" => false
+  "IgnoreManifestScope" => false
+  "IsAppClip" => false
+  "Orientations" => 0
+  "PlaceholderBundleIdentifier" => "com.apple.WebKit.PushBundle.73AE3959D6644C2A97E351D514ED5F01"
+  "ScenelessBackgroundLaunch" => false
+  "Title" => "da"
+  "TrustedClientBundleIdentifiers" => [
+    0 => "com.apple.mobilesafari"
+  ]
+  "URL" => "http://localhost:8000/va/?disco"
+  "WebClipStatusBarStyle" => "UIWebClipStatusBarStyleLegacyBlackTranslucent"
+}
+== /Users/runner/Library/Developer/CoreSimulator/Devices/E0512A00-C77B-4564-9BF2-EE24E6EBFC23/data/Library/WebClips/BE9B75497E8D499F8B7E76CF5AEE45C7.webclip/Info.plist
+{
+  "ApplicationBundleVersion" => 1
+  "ClassicMode" => false
+  "ConfigurationIsManaged" => false
+  "ContentMode" => "UIWebClipContentModeRecommended"
+  "Eligibility" => 0
+  "FullScreen" => true
+  "IconIsPrecomposed" => false
+  "IconIsScreenShotBased" => false
+  "IgnoreManifestScope" => false
+  "IsAppClip" => false
+  "Orientations" => 0
+  "PlaceholderBundleIdentifier" => "com.apple.WebKit.PushBundle.BE9B75497E8D499F8B7E76CF5AEE45C7"
+  "ScenelessBackgroundLaunch" => false
+  "Title" => "dg"
+  "TrustedClientBundleIdentifiers" => [
+    0 => "com.apple.mobilesafari"
+  ]
+  "URL" => "http://localhost:8000/vg/?disco"
+  "WebClipStatusBarStyle" => "UIWebClipStatusBarStyleDefault"
+}
+== /Users/runner/Library/Developer/CoreSimulator/Devices/E0512A00-C77B-4564-9BF2-EE24E6EBFC23/data/Library/WebClips/ECE901B515BF4835A914B7E82BB26305.webclip/Info.plist
+{
+  "ApplicationBundleVersion" => 1
+  "ClassicMode" => false
+  "ConfigurationIsManaged" => false
+  "ContentMode" => "UIWebClipContentModeRecommended"
+  "Eligibility" => 0
+  "FullScreen" => true
+  "IconIsPrecomposed" => false
+  "IconIsScreenShotBased" => false
+  "IgnoreManifestScope" => false
+  "IsAppClip" => false
+  "Orientations" => 0
+  "PlaceholderBundleIdentifier" => "com.apple.WebKit.PushBundle.ECE901B515BF4835A914B7E82BB26305"
+  "ScenelessBackgroundLaunch" => false
+  "Title" => "dc"
+  "TrustedClientBundleIdentifiers" => [
+    0 => "com.apple.mobilesafari"
+  ]
+  "URL" => "http://localhost:8000/vc/?disco"
+  "WebClipStatusBarStyle" => "UIWebClipStatusBarStyleLegacyBlackTranslucent"
+}
