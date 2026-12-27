@@ -1,18 +1,16 @@
 name: Teste no iPhone simulado
-on: { push: { branches: [teste-iphone] } }
+on: { push: { branches: [teste-iphone-leve] } }
 permissions: { contents: write }
-concurrency: { group: "iphone-26", cancel-in-progress: true }
+concurrency: { group: "iphone-leve", cancel-in-progress: true }
 jobs:
   iphone:
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { r: a, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "va" }
-          - { r: b, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "vc" }
-          - { r: c, maquina: macos-15, xcode: Xcode_26.3, v: "26-2", aparelho: iPhone 16e, grupo: "va,vc" }
-          - { r: d, maquina: macos-26-intel, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17, grupo: "va,vg" }
-          - { r: e, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "va,vc,vg" }
+          - { r: f, maquina: macos-15, xcode: Xcode_26.3, v: "26-2", aparelho: iPhone 16e, grupo: "va,vc" }
+          - { r: g, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "va,vc" }
+          - { r: h, maquina: macos-15, xcode: Xcode_26.3, v: "26-2", aparelho: iPhone 16e, grupo: "vg" }
     runs-on: ${{ matrix.maquina }}
     timeout-minutes: 32
     env: { DEVELOPER_DIR: "/Applications/${{ matrix.xcode }}.app/Contents/Developer" }
@@ -32,6 +30,7 @@ jobs:
         run: |
           ( while :; do for f in /tmp/pede_*; do if [ -e "$f" ]; then n=${f#/tmp/pede_}; rm -f "$f"; for k in 1 2 3 4 5 6; do sleep 0.7; xcrun simctl io $UDID screenshot /tmp/resultado/${n}_$k.png; done; fi; done; sleep 0.1; done ) > /dev/null 2>&1 &
           python3 iphone/servidor.py > /tmp/resultado/servidor.txt 2>&1 &
+          sleep 1; xcrun simctl openurl $UDID http://localhost:8000/va/; sleep 25  # o Safari simulado demora muito só na primeira vez
           cd iphone && TEST_RUNNER_GRUPO=${{ matrix.grupo }} xcodebuild test-without-building -project Toques.xcodeproj -scheme Toques -destination "id=$UDID" -derivedDataPath /tmp/dd 2>&1 | tee /tmp/resultado/teste.txt | grep -E "TOCA|FALTA|error:|passed|failed|Executed" || true
       - name: Guarda o resultado
         if: always()

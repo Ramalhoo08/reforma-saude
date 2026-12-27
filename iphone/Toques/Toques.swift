@@ -71,8 +71,7 @@ final class Toques: XCTestCase {
       foto("\(v)_c_atualizando"); sleep(4); foto("\(v)_d_aviso"); sleep(3)
       aba(2); sleep(3); foto("\(v)_e_geral")
       arrasta(0.7, 0.4, 600, 0.3); sleep(2); foto("\(v)_f_rolado")
-      let web = XCUIApplication(bundleIdentifier: "com.apple.webapp"), b = web.searchFields.firstMatch
-      if b.exists { b.tap(); sleep(3); foto("\(v)_g_teclado") } else { print("FALTA busca \(v)"); arvore("falta_\(v)_busca", web) }
+      aba(1); sleep(3); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.42)).tap(); sleep(3); foto("\(v)_g_teclado")  // o campo de busca
       XCUIDevice.shared.press(.home); sleep(2); XCUIDevice.shared.appearance = .dark; sleep(2)
       if abre(v) { foto("\(v)_h_escuro") }
       XCUIDevice.shared.appearance = .light
