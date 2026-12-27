@@ -64,22 +64,17 @@ final class Toques: XCTestCase {
   // Pede fotos a quem está de fora: com o dedo segurando a tela, o próprio teste fica parado
   func deFora(_ n: String, _ gesto: () -> Void) { FileManager.default.createFile(atPath: "/tmp/pede_\(n)", contents: nil); gesto() }
   func aba(_ i: Int) { let f = casa.frame; casa.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: 16 + (f.width - 32) / 5 * (Double(i) + 0.5), dy: f.height - 54)).tap() }
+  func carregou() { for _ in 0..<150 { if vermelho(0.97, 0.40) < 120 { break }; sleep(1) }; sleep(3) }  // com as notícias na tela, a faixa azul do Início passa daqui
   func testTudo() {
-    let grupo = (ProcessInfo.processInfo.environment["GRUPO"] ?? "va").split(separator: ",").map(String.init)
+    let grupo = (ProcessInfo.processInfo.environment["GRUPO"] ?? "vc").split(separator: ",").map { "d" + $0.suffix(1) }
     XCUIDevice.shared.appearance = .light
-    grupo.forEach(instala)
     abreNoSafari("troca")
-    for g in grupo {
-      let v = abre(g) ? g : "d" + g.suffix(1); if v != g && !abre(v) { continue }
-      foto("\(v)_a_repouso")
-      aba(2); sleep(3); foto("\(v)_e_geral")
-      arrasta(0.7, 0.4, 600, 0.3); sleep(2); foto("\(v)_f_rolado")
-      aba(1); sleep(3); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: g == "vg" ? 0.42 : 0.447)).tap(); sleep(3); foto("\(v)_g_teclado")  // o campo de busca
-      for _ in 0..<3 { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.817)).tap() }; sleep(2); foto("\(v)_i_pagina_curta")  // "zzz": nada encontrado, a página acaba atrás do teclado
-      XCUIDevice.shared.press(.home); sleep(2); XCUIDevice.shared.appearance = .dark; sleep(2)
-      if abre(v) { foto("\(v)_h_escuro"); arrasta(0.5, 0.12, 600, 0.3); sleep(2); foto("\(v)_j_fim"); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.893, dy: 0.568)).tap(); sleep(3); foto("\(v)_m_fechado") }
-      XCUIDevice.shared.appearance = .light
+    for v in grupo where abre(v) {
+      carregou(); foto("\(v)_a_repouso")
+      aba(1); sleep(3); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: v == "dg" ? 0.42 : 0.447)).tap(); sleep(4); foto("\(v)_g_teclado")
+      for _ in 0..<3 { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.817)).tap() }; sleep(3); foto("\(v)_i_pagina_curta")
+      XCUIDevice.shared.press(.home); sleep(2)
+      if abre(v) { sleep(2); foto("\(v)_h_volta"); arrasta(0.5, 0.12, 600, 0.3); sleep(3); foto("\(v)_j_fim"); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.893, dy: 0.568)).tap(); sleep(3); foto("\(v)_m_fechado") }
     }
-    for v in grupo { abreNoSafari(v + "/"); sleep(10); foto("\(v)_k_safari") }
   }
 }
