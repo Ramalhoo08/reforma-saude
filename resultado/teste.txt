@@ -1,0 +1,123 @@
+pple.springboard to idle
+    t =   291.59s     Find the Application 'com.apple.springboard'
+    t =   291.65s     Check for interrupting elements affecting " " Application
+    t =   291.66s         Wait for com.apple.webapp to idle
+    t =   296.86s     Synthesize event
+    t =   296.87s         Find the Application 'com.apple.springboard'
+    t =   296.91s         Find the Application 'com.apple.springboard'
+    t =   296.95s         Find the Application 'com.apple.springboard'
+    t =   296.97s         Find the Application 'com.apple.springboard'
+    t =   297.01s         Find the Application 'com.apple.springboard'
+    t =   297.48s     Wait for com.apple.springboard to idle
+    t =   297.49s Press Application 'com.apple.springboard'[0.50, 0.50] for 0.0 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.10] with velocity of 2500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   297.49s     Wait for com.apple.springboard to idle
+    t =   297.50s     Find the Application 'com.apple.springboard'
+    t =   297.56s     Check for interrupting elements affecting " " Application
+    t =   297.58s         Wait for com.apple.webapp to idle
+    t =   301.80s     Synthesize event
+    t =   301.82s         Find the Application 'com.apple.springboard'
+    t =   301.90s         Find the Application 'com.apple.springboard'
+    t =   301.95s         Find the Application 'com.apple.springboard'
+    t =   302.00s         Find the Application 'com.apple.springboard'
+    t =   302.05s         Find the Application 'com.apple.springboard'
+    t =   302.52s     Wait for com.apple.springboard to idle
+    t =   302.52s Press Application 'com.apple.springboard'[0.50, 0.50] for 0.0 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.10] with velocity of 2500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   302.52s     Wait for com.apple.springboard to idle
+    t =   302.53s     Find the Application 'com.apple.springboard'
+    t =   302.59s     Check for interrupting elements affecting " " Application
+    t =   302.60s         Wait for com.apple.webapp to idle
+    t =   307.80s     Synthesize event
+    t =   307.80s         Find the Application 'com.apple.springboard'
+    t =   307.85s         Find the Application 'com.apple.springboard'
+    t =   307.88s         Find the Application 'com.apple.springboard'
+    t =   307.92s         Find the Application 'com.apple.springboard'
+    t =   307.95s         Find the Application 'com.apple.springboard'
+    t =   308.40s     Wait for com.apple.springboard to idle
+    t =   308.41s Press Application 'com.apple.springboard'[0.50, 0.50] for 0.0 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.10] with velocity of 2500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   308.41s     Wait for com.apple.springboard to idle
+    t =   308.42s     Find the Application 'com.apple.springboard'
+    t =   308.46s     Check for interrupting elements affecting " " Application
+    t =   308.47s         Wait for com.apple.webapp to idle
+    t =   313.65s     Synthesize event
+    t =   313.66s         Find the Application 'com.apple.springboard'
+    t =   313.68s         Find the Application 'com.apple.springboard'
+    t =   313.71s         Find the Application 'com.apple.springboard'
+    t =   313.76s         Find the Application 'com.apple.springboard'
+    t =   313.81s         Find the Application 'com.apple.springboard'
+    t =   314.32s     Wait for com.apple.springboard to idle
+    t =   314.34s Press Application 'com.apple.springboard'[0.50, 0.50] for 0.0 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.10] with velocity of 2500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   314.35s     Wait for com.apple.springboard to idle
+    t =   314.35s     Find the Application 'com.apple.springboard'
+    t =   314.46s     Check for interrupting elements affecting " " Application
+    t =   314.48s         Wait for com.apple.webapp to idle
+    t =   317.31s     Synthesize event
+    t =   317.31s         Find the Application 'com.apple.springboard'
+    t =   317.33s         Find the Application 'com.apple.springboard'
+    t =   317.37s         Find the Application 'com.apple.springboard'
+    t =   317.40s         Find the Application 'com.apple.springboard'
+    t =   317.44s         Find the Application 'com.apple.springboard'
+    t =   317.88s     Wait for com.apple.springboard to idle
+    t =   317.89s Press Application 'com.apple.springboard'[0.50, 0.50] for 0.0 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.10] with velocity of 2500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   317.89s     Wait for com.apple.springboard to idle
+    t =   317.89s     Find the Application 'com.apple.springboard'
+    t =   317.93s     Check for interrupting elements affecting " " Application
+    t =   317.94s         Wait for com.apple.webapp to idle
+    t =   318.19s     Synthesize event
+    t =   318.19s         Find the Application 'com.apple.springboard'
+    t =   318.21s         Find the Application 'com.apple.springboard'
+    t =   318.25s         Find the Application 'com.apple.springboard'
+    t =   318.27s         Find the Application 'com.apple.springboard'
+    t =   318.30s         Find the Application 'com.apple.springboard'
+    t =   318.73s     Wait for com.apple.springboard to idle
+    t =   318.74s Press Application 'com.apple.springboard'[0.50, 0.50] for 0.0 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.10] with velocity of 2500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   318.74s     Wait for com.apple.springboard to idle
+    t =   318.74s     Find the Application 'com.apple.springboard'
+    t =   318.77s     Check for interrupting elements affecting " " Application
+    t =   318.78s         Wait for com.apple.webapp to idle
+    t =   319.14s     Synthesize event
+    t =   319.15s         Find the Application 'com.apple.springboard'
+    t =   319.17s         Find the Application 'com.apple.springboard'
+    t =   319.20s         Find the Application 'com.apple.springboard'
+    t =   319.23s         Find the Application 'com.apple.springboard'
+    t =   319.27s         Find the Application 'com.apple.springboard'
+    t =   319.71s     Wait for com.apple.springboard to idle
+    t =   323.34s Press Application 'com.apple.springboard'[0.50, 0.20] for 0.0 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.50] with velocity of 300.00 pixels per second, and then hold for 0.4 seconds 
+    t =   323.34s     Wait for com.apple.springboard to idle
+    t =   323.34s     Find the Application 'com.apple.springboard'
+    t =   323.37s     Check for interrupting elements affecting " " Application
+    t =   323.38s         Wait for com.apple.webapp to idle
+    t =   323.56s     Synthesize event
+    t =   323.57s         Find the Application 'com.apple.springboard'
+    t =   323.59s         Find the Application 'com.apple.springboard'
+    t =   323.61s         Find the Application 'com.apple.springboard'
+    t =   323.63s         Find the Application 'com.apple.springboard'
+    t =   323.66s         Find the Application 'com.apple.springboard'
+    t =   325.22s     Wait for com.apple.springboard to idle
+    t =   327.46s Tap Application 'com.apple.springboard'[0.89, 0.57]
+    t =   327.46s     Wait for com.apple.springboard to idle
+    t =   327.46s     Find the Application 'com.apple.springboard'
+    t =   327.50s     Check for interrupting elements affecting " " Application
+    t =   327.51s         Wait for com.apple.webapp to idle
+    t =   328.40s     Synthesize event
+    t =   328.41s         Find the Application 'com.apple.springboard'
+    t =   328.43s         Find the Application 'com.apple.springboard'
+    t =   328.45s         Find the Application 'com.apple.springboard'
+    t =   328.77s     Wait for com.apple.springboard to idle
+    t =   331.96s Tear Down
+Test Case '-[Toques.Toques testTudo]' passed (332.588 seconds).
+Test Suite 'Toques' passed at 2026-12-27 19:27:48.850.
+	 Executed 1 test, with 0 failures (0 unexpected) in 332.588 (332.598) seconds
+Test Suite 'Toques.xctest' passed at 2026-12-27 19:27:48.851.
+	 Executed 1 test, with 0 failures (0 unexpected) in 332.588 (332.599) seconds
+Test Suite 'All tests' passed at 2026-12-27 19:27:48.853.
+	 Executed 1 test, with 0 failures (0 unexpected) in 332.588 (332.602) seconds
+2026-12-27 19:27:50.468 xcodebuild[7455:27176] [MT] IDETestOperationsObserverDebug: 404.073 elapsed -- Testing started completed.
+2026-12-27 19:27:50.468 xcodebuild[7455:27176] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-27 19:27:50.468 xcodebuild[7455:27176] [MT] IDETestOperationsObserverDebug: 404.073 sec, +404.073 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-Toques-2026.12.27_19-21-01-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

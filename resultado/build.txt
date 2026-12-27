@@ -1,0 +1,67 @@
+DeviceFamily /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest/Info.plist --outdir /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Toques-Runner (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Toques-Runner -extract arm64
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/Frameworks
+
+CodeSign /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest
+
+CodeSign /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app
+/tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    builtin-RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest
+
+Touch /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest (in target 'Toques' from project 'Toques')
+    cd /Users/runner/work/reforma-saude/reforma-saude/iphone
+    /usr/bin/touch -c /tmp/dd/Build/Products/Debug-iphonesimulator/Toques-Runner.app/PlugIns/Toques.xctest
+
+** TEST BUILD SUCCEEDED **
+
