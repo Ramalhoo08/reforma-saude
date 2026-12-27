@@ -56,10 +56,10 @@ export async function montarCircular({ numero, data, para, resumo, itens, agenda
   const cabe = h => { if (y + h > FIM) pagina() };
 
   // Uma linha de texto centrada na altura h a partir de y0
-  function linha(texto, x, y0, h, letra, tam, cor, op = {}) {
+  function linha(texto, x, y0, h, letra, tam, cor, { align, charSpace = 0 } = {}) {
     doc.setFont(letra).setFontSize(tam).setTextColor(cor);
-    if (op.align && op.charSpace) x -= op.charSpace * (texto.length - 1) / 2; // a biblioteca centraliza sem contar o espaço entre as letras
-    doc.text(texto, x, y0 + h / 2 + tam * .3528 * .35, op);
+    if (align === "center") x -= (doc.getTextWidth(texto) + charSpace * (texto.length - 1)) / 2; // a biblioteca erra a conta do espaço entre as letras
+    doc.text(texto, x, y0 + h / 2 + tam * .3528 * .35, { charSpace });
   }
   // Quebra trechos [texto, letra] em linhas de [texto, letra, x]: permite negrito no meio da frase
   function quebra(trechos, largura) {
@@ -137,7 +137,8 @@ export async function montarCircular({ numero, data, para, resumo, itens, agenda
     const x = M + L * i / 3.4;
     if (i) doc.line(x, y, x, y + px(68));
     linha(nome, x + px(22), y + px(12), px(18.75), "p700", pt(12.5), AZUL_CLARO, { charSpace: px(1.5) });
-    linha(quebra([[valor, "p400"]], L / 3.4 * (i === 2 ? 1.4 : 1) - px(44))[0].map(t => t[0]).join(""), x + px(22), y + px(30.75), px(23.25), "p400", T, TEXTO);
+    doc.setFont("p400").setFontSize(T); // texto comprido diminui para caber: nada é cortado
+    linha(valor, x + px(22), y + px(30.75), px(23.25), "p400", T * Math.min(1, (L / 3.4 * (i === 2 ? 1.4 : 1) - px(44)) / doc.getTextWidth(valor)), TEXTO);
   });
   y += px(70);
 
@@ -183,5 +184,5 @@ export async function montarCircular({ numero, data, para, resumo, itens, agenda
     doc.setPage(i);
     linha(`Circular MED · Página ${i} de ${paginas} · Documento interno de uso exclusivo · Orteconte Contabilidade`, 105, 286, 4, "p400", 5.6, "#3A4A5A", meio);
   }
-  return { paginas, arquivo: new File([doc.output("blob")], `Circular MED ${numero} - ${data}.pdf`, { type: "application/pdf" }) };
+  return { paginas, arquivo: new File([doc.output("blob")], `Circular MED ${String(numero).replace(/[^\w.-]/g, "-")} - ${data}.pdf`, { type: "application/pdf" }) };
 }

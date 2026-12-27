@@ -6,6 +6,7 @@ junta a mesma notícia publicada por vários veículos e grava noticias.json (ap
 
 Antes de incluir uma fonte, confira o robots.txt dela. Ficaram de fora por isso: Diário Oficial (os atos vêm do site
 do Comitê Gestor), Jornal Contábil e a busca da CNN. O STF recusa robôs: as decisões chegam pela Agência Brasil.
+Contadores.cnt.br, Futuro da Saúde e Saúde Business recusam os servidores do GitHub.
 """
 import gzip
 import html
@@ -13,6 +14,7 @@ import json
 import re
 import sys
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -44,16 +46,21 @@ RSS = [
     ("Folha de S.Paulo", "imprensa", "https://feeds.folha.uol.com.br/mercado/rss091.xml"),
     ("Estadão", "imprensa", "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/"),
     ("CNN Brasil", "imprensa", "https://www.cnnbrasil.com.br/feed/"),
-    ("InfoMoney", "imprensa", "https://www.infomoney.com.br/economia/feed/"),
+    ("InfoMoney", "imprensa", "https://www.infomoney.com.br/tudo-sobre/reforma-tributaria/feed/"),
     ("Exame", "imprensa", "https://exame.com/feed/"),
+    ("Veja", "imprensa", "https://veja.abril.com.br/noticias-sobre/reforma-tributaria/feed/"),
     ("Poder360", "imprensa", "https://www.poder360.com.br/feed/"),
+    ("Poder360", "imprensa", "https://www.poder360.com.br/tag/reforma-tributaria/feed/"),
     ("Gazeta do Povo", "imprensa", "https://www.gazetadopovo.com.br/feed/rss/economia.xml"),
     ("Correio Braziliense", "imprensa", "https://www.correiobraziliense.com.br/rss/noticia/economia/rss.xml"),
     ("JOTA", "imprensa", "https://www.jota.info/feed"),
     ("Conjur", "imprensa", "https://www.conjur.com.br/feed/"),
+    ("Conjur", "imprensa", "https://www.conjur.com.br/tag/reforma-tributaria/feed/"),
     ("Contábeis", "imprensa", "https://www.contabeis.com.br/rss/noticias/"),
     ("Portal Contábil SC", "imprensa", "https://portalcontabilsc.com.br/feed/"),
-    ("Portal da Reforma Tributária", "imprensa", "https://www.reformatributaria.com/feed/"),
+    ("IOB Notícias", "imprensa", "https://noticias.iob.com.br/feed/"),
+    ("Guia Tributário", "imprensa", "https://guiatributario.net/feed/"),
+    ("Portal da Reforma Tributária", "imprensa", "https://www.reformatributaria.com/" + BUSCA),
     ("MundoCoop", "imprensa", "https://mundocoop.com.br/" + BUSCA),
     ("Fenacon", "entidade", "https://fenacon.org.br/" + BUSCA),
     ("CFC", "entidade", "https://cfc.org.br/" + BUSCA),
@@ -62,7 +69,6 @@ RSS = [
 # Veículos da saúde: o que publicam sobre a reforma vai sempre para a área dos médicos
 RSS_SAUDE = [
     ("Medicina S/A", "imprensa", "https://medicinasa.com.br/" + BUSCA),
-    ("Futuro da Saúde", "imprensa", "https://futurodasaude.com.br/" + BUSCA),
     ("Saúde Debate", "imprensa", "https://saudedebate.com.br/" + BUSCA),
     ("Setor Saúde", "imprensa", "https://setorsaude.com.br/feed/"),
     ("Panorama Farmacêutico", "imprensa", "https://panoramafarmaceutico.com.br/feed/"),
@@ -75,6 +81,9 @@ RSS_SAUDE = [
     ("FBH", "entidade", "https://fbh.com.br/" + BUSCA),
     ("CMB (Santas Casas)", "entidade", "https://www.cmb.org.br/feed/"),
     ("SindHosp", "entidade", "https://sindhosp.org.br/" + BUSCA),
+    ("FEHOESP", "entidade", "https://fehoesp360.org.br/" + BUSCA),
+    ("Sinmed-MG", "entidade", "https://sinmedmg.org.br/" + BUSCA),
+    ("Anadem", "entidade", "https://anadem.org.br/" + BUSCA),
     ("Abramed", "entidade", "https://abramed.org.br/" + BUSCA),
     ("Abramge", "entidade", "https://abramge.com.br/" + BUSCA),
     ("Abimo", "entidade", "https://abimo.org.br/" + BUSCA),
@@ -88,7 +97,6 @@ PAGINAS = [
     ("Simples Nacional", "oficial", "https://www8.receita.fazenda.gov.br/SimplesNacional/", r"NoticiaCompleta\.aspx", True),
     ("ANS", "oficial", "https://www.gov.br/ans/pt-br/assuntos/noticias", r"/ans/pt-br/assuntos/noticias/.", False),
     ("Migalhas", "imprensa", "https://www.migalhas.com.br/quentes", r"/quentes/\d+/.", False),
-    ("Contadores.cnt.br", "imprensa", "https://www.contadores.cnt.br/noticias", r"/noticias/\w+/20\d\d/.", False),
 ]
 ATOS = [("Comitê Gestor do IBS", "atos", "https://www.cgibs.gov.br/" + p) for p in ("atos-conjuntos", "resolucoes", "portarias-conjuntas")]
 
@@ -233,6 +241,8 @@ def atos_do_comite(pagina, base):
             atos.append(quadro)
         elif atos:  # às vezes o título, o PDF e a ementa vêm em quadros separados
             atos[-1] += quadro
+    if not atos:
+        raise ValueError("a página veio sem atos")
     saida = []
     for ato in atos:
         titulo, _, corpo = ato.partition("</h4>")
@@ -260,19 +270,34 @@ def coletar(fonte, vistos, agora):
         brutos, sempre, tipo = atos_do_comite(baixar(url), url), True, "oficial"
     elif resto:  # página com lista de notícias: abre as novas para pegar data e resumo
         padrao, sempre = resto
-        meses = [agora] + ([agora.replace(day=1) - timedelta(days=1)] if agora.day <= 3 and "{mes}" in url else [])
-        brutos = []
+        meses = [agora] + ([agora.replace(day=1) - timedelta(days=1)] if agora.day <= 10 and "{mes}" in url else [])
+        achados, brutos, erro = {}, [], None
         for m in meses:
             troca = lambda s: s.replace("{ano}", str(m.year)).replace("{mes}", MESES[m.month - 1])
-            for u, texto in list(links(baixar(troca(url)), troca(url), troca(padrao)).items())[:40]:
-                if u in vistos or not (sempre or da_reforma(texto)):
-                    continue
+            try:
+                achados.update(list(links(baixar(troca(url)), troca(url), troca(padrao)).items())[:40])
+            except urllib.error.HTTPError as e:
+                if e.code != 404 or len(meses) == 1:  # a página do mês só nasce com a primeira notícia
+                    raise
+        if not achados:
+            raise ValueError("a página veio sem notícias")
+        for u, texto in achados.items():
+            if u in vistos or not (sempre or da_reforma(texto)):
+                continue
+            try:
                 titulo, quando, resumo = ficha(u)
-                texto = re.sub(r"^\d\d/\d\d/\d{4}\s*", "", texto)
-                brutos.append((re.sub(r"\s+[-–|]\s+(Migalhas|Contadores.*|Receita Federal|Minist[ée]rio.*)$", "", titulo) or texto, u, quando, resumo))
+            except Exception as e:  # uma notícia fora do ar não derruba a fonte: tenta de novo na próxima leitura
+                erro = e
+                continue
+            texto = re.sub(r"^\d\d/\d\d/\d{4}\s*", "", texto)
+            brutos.append((re.sub(r"\s+[-–|]\s+(Migalhas|Receita Federal|Minist[ée]rio.*)$", "", titulo) or texto, u, quando, resumo))
+        if erro and not brutos:
+            raise erro
     else:
         sempre = False
         brutos = ler_rss(baixar(url))
+        if not brutos:
+            raise ValueError("o canal veio vazio")
     saida = []
     for titulo, u, quando, resumo in brutos:
         if not titulo or not u.startswith("https://") or u in vistos or quando[:10] < INICIO:

@@ -86,7 +86,7 @@ h1 { font-size: 1.0625rem; font-weight: 600; line-height: 1.25 }
 .numeros small { font-size: .8125rem; line-height: 1.4; color: var(--texto-2) }
 
 /* Seções */
-main { outline: none }
+main:focus-visible { outline: none }
 .secao { margin-top: 28px }
 .cab { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px }
 .cab h2 { font-size: 1.1875rem; font-weight: 600; color: var(--titulo) }
@@ -351,7 +351,8 @@ function leitura() {
   const r = dados.robo;
   if (!r) return el("p", { class: "obs", text: "As notícias mais novas não carregaram. Puxe a tela para tentar de novo." });
   const parado = Date.now() - new Date(str(r.geradoEm).replace(" ", "T") + ":00-03:00") > 26 * 36e5;
-  return el("p", { class: "obs" }, parado && el("span", { class: "etq aberto", text: "Sem leitura nova" }), ` Notícias lidas ${carimbo(r.geradoEm)} em ${arr(r.fontes).length} fontes.`);
+  const total = arr(r.fontes).length, falhou = arr(r.falharam).length;
+  return el("p", { class: "obs" }, parado && el("span", { class: "etq aberto", text: "Sem leitura nova" }), ` Notícias lidas ${carimbo(r.geradoEm)} em ${falhou ? total - falhou + " de " : ""}${total} fontes.`);
 }
 function quaisFontes() {
   const r = obj(dados.robo), falhou = arr(r.falharam).filter(str);
@@ -477,7 +478,7 @@ function cartaoRevisao(i) {
 }
 function revisao() {
   if (!circular.itens.length) return [vazio("Marque as notícias acima. Os textos aparecem aqui para você revisar.")];
-  const num = campo("Número da circular", circular, "numero", { inputmode: "numeric", maxlength: 6 });
+  const num = campo("Número da circular", circular, "numero", { inputmode: "numeric", maxlength: 8 });
   num.lastChild.value = numeroCircular();
   const prazos = el("input", { type: "checkbox", checked: circular.prazos ? "" : null });
   prazos.addEventListener("change", () => { circular.prazos = prazos.checked; guardaCircular(); $("saida").replaceChildren(...saida()) });

@@ -1,4 +1,8 @@
 """Teste sem internet do robô de notícias. Uso: python tools/test_radar.py"""
+import urllib.error
+from datetime import datetime
+
+import radar
 from radar import agrupar, atos_do_comite, classificar, cortar, da_reforma, data_sp, ler_rss, limpar, links
 
 # RSS: título, data no horário de São Paulo e resumo sem HTML nem "leia mais"
@@ -55,4 +59,28 @@ assert atos == [
     ("Ato Conjunto RFB/CGIBS nº 26, de 22 de dezembro de 2026", "https://www.cgibs.gov.br/upload/ato26.pdf", "2026-12-23 00:00", "Dispõe sobre a suspensão da CBS."),
     ("Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026", "https://www.cgibs.gov.br/upload/ato27.pdf", "2026-12-23 00:00", "Altera as datas de emissão dos documentos fiscais eletrônicos."),
 ], atos
+
+
+# Virada do ano: a página de janeiro ainda não existe e uma notícia de dezembro está fora do ar; a fonte continua valendo
+def internet_falsa(url):
+    if "/2027/janeiro" in url or url.endswith("/quebrada"):
+        raise urllib.error.HTTPError(url, 404, "Not Found", None, None)
+    if url.endswith("/2026/dezembro"):
+        return '<a href="/n/2026/dezembro/boa">Receita explica a cobrança da CBS</a><a href="/n/2026/dezembro/quebrada">Receita explica a cobrança do IBS</a>'
+    return '<meta property="og:title" content="Receita explica a cobrança da CBS"><meta property="article:published_time" content="2026-12-30T10:00:00-03:00">'
+
+
+def falha(fonte, dia):
+    try:
+        radar.coletar(fonte, set(), dia)
+    except Exception as e:
+        return str(e)
+
+
+radar.baixar = internet_falsa
+receita = ("Receita Federal", "oficial", "https://x.br/n/{ano}/{mes}", r"/n/{ano}/{mes}/.", False)
+assert [(n["titulo"], n["quando"]) for n in radar.coletar(receita, set(), datetime(2027, 1, 2))] == [("Receita explica a cobrança da CBS", "2026-12-30 10:00")]
+assert "404" in falha(receita, datetime(2027, 1, 20)), "depois do dia 10, página do mês inexistente é falha"
+radar.baixar = lambda url: "<rss><channel></channel></rss>"
+assert falha(("InfoMoney", "imprensa", "https://x.br/feed"), datetime(2027, 1, 2)) == "o canal veio vazio", "fonte vazia precisa aparecer como falha"
 print("OK: robô de notícias")
