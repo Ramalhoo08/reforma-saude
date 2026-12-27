@@ -7,24 +7,28 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ios: [{ maquina: macos-26, xcode: Xcode_26.6, v: "26-5" }]
-        grupo: ["va", "vc", "vb,vg"]
-    runs-on: ${{ matrix.ios.maquina }}
-    timeout-minutes: 25
-    env: { DEVELOPER_DIR: "/Applications/${{ matrix.ios.xcode }}.app/Contents/Developer" }
+        include:
+          - { r: a, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "va" }
+          - { r: b, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "vc" }
+          - { r: c, maquina: macos-15, xcode: Xcode_26.3, v: "26-2", aparelho: iPhone 16e, grupo: "va,vc" }
+          - { r: d, maquina: macos-26-intel, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17, grupo: "va,vg" }
+          - { r: e, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "va,vc,vg" }
+    runs-on: ${{ matrix.maquina }}
+    timeout-minutes: 32
+    env: { DEVELOPER_DIR: "/Applications/${{ matrix.xcode }}.app/Contents/Developer" }
     steps:
       - uses: actions/checkout@v4
       - name: Prepara
-        timeout-minutes: 11
+        timeout-minutes: 14
         run: |
           mkdir -p /tmp/resultado; xcodebuild -version | tee /tmp/resultado/xcode.txt; xcrun simctl list devices available > /tmp/resultado/aparelhos.txt
-          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k,v in d.items() if k.endswith('iOS-${{ matrix.ios.v }}') for x in v if x['name']=='iPhone 17e'][0])")
+          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k,v in d.items() if k.endswith('iOS-${{ matrix.v }}') for x in v if x['name']=='${{ matrix.aparelho }}'][0])")
           echo "UDID=$UDID" >> $GITHUB_ENV; defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false; xcrun simctl boot $UDID; python3 iphone/monta.py; ls /tmp/site
           brew install -q xcodegen > /dev/null 2>&1; cd iphone && xcodegen generate -q
           xcodebuild build-for-testing -project Toques.xcodeproj -scheme Toques -destination "id=$UDID" -derivedDataPath /tmp/dd > /tmp/resultado/build.txt 2>&1 || { tail -40 /tmp/resultado/build.txt; exit 1; }
           xcrun simctl bootstatus $UDID -b | tail -1
       - name: Testa
-        timeout-minutes: 12
+        timeout-minutes: 16
         run: |
           ( while :; do for f in /tmp/pede_*; do if [ -e "$f" ]; then n=${f#/tmp/pede_}; rm -f "$f"; for k in 1 2 3 4 5 6; do sleep 0.7; xcrun simctl io $UDID screenshot /tmp/resultado/${n}_$k.png; done; fi; done; sleep 0.1; done ) > /dev/null 2>&1 &
           python3 iphone/servidor.py > /tmp/resultado/servidor.txt 2>&1 &
@@ -35,4 +39,4 @@ jobs:
           for p in ~/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/WebClips/*/Info.plist; do echo "== $p"; plutil -p "$p"; done > /tmp/resultado/icones.txt 2>&1 || true
           mkdir -p resultado; cp /tmp/resultado/* resultado/ || true; for t in teste build; do tail -c 9000 resultado/$t.txt > resultado/t; mv resultado/t resultado/$t.txt; done; ls -la resultado
           git config user.name robo; git config user.email robo@users.noreply.github.com
-          B=resultado-${{ matrix.ios.v }}-${{ strategy.job-index }}; git checkout -q --orphan $B; git rm -rfq --cached .; git add -f resultado; git commit -qm "Resultado do teste"; git push -f origin $B
+          B=resultado-${{ matrix.r }}; git checkout -q --orphan $B; git rm -rfq --cached .; git add -f resultado; git commit -qm "Resultado do teste"; git push -f origin $B

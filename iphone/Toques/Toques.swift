@@ -22,10 +22,11 @@ final class Toques: XCTestCase {
   }
   func abreNoSafari(_ caminho: String) { XCUIDevice.shared.system.open(URL(string: "http://localhost:8000/\(caminho)")!); _ = safari.wait(for: .runningForeground, timeout: 40); sleep(6) }
   func instala(_ v: String) {
-    abreNoSafari(v + "/"); sleep(3); foto("\(v)_0_safari")
+    abreNoSafari(v + "/"); for _ in 0..<40 { if vermelho(0.5, 0.125) < 120 { break }; sleep(1) }; sleep(3); foto("\(v)_0_safari")
     for vez in 1...4 {
       toca(safari, ["MoreMenuButton", "PageMenuButton", "Page Menu", "More"], "\(v)_menu"); sleep(1)
-      if toca(safari, ["Share", "ShareButton"], "\(v)_compartilhar", 5) { break } else if vez == 4 { return }
+      if toca(safari, ["Share", "ShareButton", "Share…", "Share..."], "\(v)_compartilhar\(vez)", 6) { break } else if vez == 4 { return }
+      if let x = acha(safari, ["Close", "Done", "Cancel"]) { x.tap() } else { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.08)).tap() }; sleep(2)
     }
     sleep(3)
     if acha(safari, ["Add to Home Screen"]) == nil { foto("\(v)_folha"); toca(safari, ["View More", "More"], "\(v)_ver_mais"); sleep(2) }
