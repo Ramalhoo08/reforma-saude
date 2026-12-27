@@ -37,6 +37,7 @@
 html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; scroll-padding-top: calc(var(--topo) + 12px) }
 /* A névoa que o iPhone põe no alto dos ícones instalados com a etiqueta antiga usa background-color e ignora a imagem: azul sobre azul, ela some */
 body { margin: 0; background: linear-gradient(var(--zebra), var(--zebra)) var(--titulo); color: var(--texto); font: 400 1rem/1.55 var(--f-corpo); padding-bottom: calc(var(--barra) + 88px) }
+body.fim { background-color: var(--zebra) }
 h1, h2, h3, h4, p, ul { margin: 0; padding: 0 }
 h1, h2, h3, h4 { font-family: var(--f-titulo); line-height: 1.3; text-wrap: balance }
 ul { list-style: none }
@@ -225,8 +226,8 @@ textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-
   .mais.cheio:hover { background: var(--titulo) }
   .atualiza:hover { background: rgb(255 255 255 / .22) }
 }
-/* O texto some aos poucos atrás da barra. Em tela baixa não: ali a faixa azul chega até o fim. A sobra de 50vh cobre o azul do body que o teclado translúcido mostraria depois do fim da página */
-@media (max-width: 979px) and (min-height: 640px) { .topo::after { content: ""; position: fixed; left: 0; right: 0; bottom: -50vh; height: calc(var(--barra) + 40px + 50vh); background: linear-gradient(transparent, var(--zebra) calc((var(--barra) + 40px) * .8)); pointer-events: none } }
+/* O texto some aos poucos atrás da barra. Em tela baixa não: ali a faixa azul chega até o fim */
+@media (max-width: 979px) and (min-height: 640px) { .topo::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: calc(var(--barra) + 40px); background: linear-gradient(transparent, var(--zebra) 80%); pointer-events: none } }
 @media (min-width: 700px) { .numeros { grid-template-columns: repeat(4, 1fr) } }
 @media (min-width: 980px) {
   body { padding-bottom: 40px }
@@ -794,6 +795,10 @@ addEventListener("touchmove", e => {
   rastro.push([e.timeStamp, vao.x]); if (rastro.length > 4) rastro.shift();
 }, { passive: false });
 addEventListener("touchend", solta); addEventListener("touchcancel", solta);
+
+// Com o teclado aberto, o iPhone rola além do fim da página, e ali o background-color do body aparece atrás das teclas: precisa ser claro
+const fundo = () => document.body.classList.toggle("fim", visualViewport.pageTop + innerHeight > document.documentElement.scrollHeight + 1);
+visualViewport.addEventListener("scroll", fundo); visualViewport.addEventListener("resize", fundo);
 
 $("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas",
   el("div", {}, el("h4", { text: "Etiquetas" }), el("ul", { class: "legenda" }, Object.keys(SITUACOES).map(k => el("li", {}, etiqueta(k), ` ${SITUACOES[k]}.`)), el("li", {}, el("span", { class: "etq aberto", text: "Previsto" }), " a data depende de decisão ou saiu só na imprensa."))),

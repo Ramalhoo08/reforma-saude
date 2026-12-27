@@ -72,14 +72,12 @@ final class Toques: XCTestCase {
     for g in grupo {
       let v = abre(g) ? g : "d" + g.suffix(1); if v != g && !abre(v) { continue }
       foto("\(v)_a_repouso")
-      deFora("\(v)_b_puxando") { arrasta(0.35, 0.68, 600, 3.5) }
-      foto("\(v)_c_atualizando"); sleep(4); foto("\(v)_d_aviso"); sleep(3)
       aba(2); sleep(3); foto("\(v)_e_geral")
       arrasta(0.7, 0.4, 600, 0.3); sleep(2); foto("\(v)_f_rolado")
       aba(1); sleep(3); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: g == "vg" ? 0.42 : 0.447)).tap(); sleep(3); foto("\(v)_g_teclado")  // o campo de busca
       for _ in 0..<3 { casa.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.817)).tap() }; sleep(2); foto("\(v)_i_pagina_curta")  // "zzz": nada encontrado, a página acaba atrás do teclado
       XCUIDevice.shared.press(.home); sleep(2); XCUIDevice.shared.appearance = .dark; sleep(2)
-      if abre(v) { foto("\(v)_h_escuro"); arrasta(0.5, 0.12, 600, 0.3); sleep(2); foto("\(v)_j_fim") }
+      if abre(v) { foto("\(v)_h_escuro"); arrasta(0.5, 0.12, 600, 0.3); sleep(2); foto("\(v)_j_fim"); casa.coordinate(withNormalizedOffset: CGVector(dx: 0.893, dy: 0.568)).tap(); sleep(3); foto("\(v)_m_fechado") }
       XCUIDevice.shared.appearance = .light
     }
     for v in grupo { abreNoSafari(v + "/"); sleep(10); foto("\(v)_k_safari") }
