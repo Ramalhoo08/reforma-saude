@@ -8,10 +8,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { r: a, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vc" }
-          - { r: b, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vg" }
-          - { r: c, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "vc,vg" }
-          - { r: h, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vc" }
+          - { r: k, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vc" }
+          - { r: l, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vg" }
+          - { r: m, maquina: macos-26, xcode: Xcode_26.6, v: "26-5", aparelho: iPhone 17e, grupo: "vc,vg" }
+          - { r: n, maquina: xcode-27, xcode: Xcode_27.2, v: "27-2", aparelho: iPhone 17e, grupo: "vc" }
     runs-on: ${{ matrix.maquina }}
     timeout-minutes: 32
     env: { DEVELOPER_DIR: "/Applications/${{ matrix.xcode }}.app/Contents/Developer" }

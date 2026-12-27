@@ -646,7 +646,6 @@ function sai(nos, r, cls) {
 }
 
 const nav = document.querySelector(".nav"), cabecalho = document.querySelector(".topo");
-const beira = () => Math.max(cabecalho.offsetHeight, tela.firstElementChild.getBoundingClientRect().bottom); // até onde o azul do alto aparece
 const marca = (raiz, hash) => raiz.querySelectorAll("a").forEach(a => (a.hash === hash ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
 let anterior = "", carregando = true, deslizou = false;
 addEventListener("popstate", e => { deslizou = e.hasUAVisualTransition === true }); // o gesto de voltar do iPhone já traz a própria animação
@@ -658,7 +657,7 @@ function mostra() {
   if (mudou) { busca = ""; limite = PASSO }
   const novo = base ? { inicio: telaInicio, medicos: () => telaMedicos(sub, id), geral: () => telaGeral(sub, id), prazos: () => telaPrazos(sub), circular: telaCircular }[aba]() : [capa("Não foi possível carregar", "Verifique a internet e toque no botão de atualizar, no alto da tela.")];
   const parte = base && mudou && aba === abaAntes && $("parte"), lugar = parte || tela, blocos = [tela, tela.nextElementSibling], velhos = [...lugar.childNodes], onde = lugar.getBoundingClientRect();
-  const de = beira();
+  const beira = () => Math.max(cabecalho.offsetHeight, tela.firstElementChild.getBoundingClientRect().bottom), de = beira(); // até onde o azul aparece
   blocos.forEach(n => n.getAnimations().forEach(a => a.cancel()));
   lugar.replaceChildren(...(parte ? novo[1].querySelector("#parte").childNodes : novo));
   const seg = tela.querySelector(".seg"), alvo = id && $("tema-" + id);
@@ -800,7 +799,10 @@ addEventListener("touchmove", e => {
 addEventListener("touchend", solta); addEventListener("touchcancel", solta);
 
 // Só com o teclado aberto o alto da página sai da vista: aí o background-color do body fica claro. Com o azul à vista, a névoa do iPhone voltaria
-const fundo = () => document.body.classList.toggle("claro", visualViewport.offsetTop >= beira());
+const fundo = () => { // getBoundingClientRect não serve: com o teclado aberto, o iPhone o conta a partir da parte visível
+  const { offsetTop, pageTop } = visualViewport, alto = cabecalho.offsetHeight;
+  document.body.classList.toggle("claro", offsetTop >= alto && pageTop >= alto + tela.firstElementChild.offsetHeight);
+};
 addEventListener("scroll", fundo, { passive: true }); visualViewport.addEventListener("scroll", fundo);
 
 $("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas",
@@ -818,7 +820,7 @@ $("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas"
 })();
 </script>
 <script>
-for (const [alvo, e] of [[window, "scroll"], [visualViewport, "scroll"], [visualViewport, "resize"]]) alvo.addEventListener(e, () => setTimeout(() => { const v = visualViewport, h = document.documentElement; fetch("/mede?" + new URLSearchParams({ e: (alvo === window ? "pagina-" : "visor-") + e, pageTop: v.pageTop | 0, offsetTop: v.offsetTop | 0, azul: beira() | 0, visual: v.height | 0, client: h.clientHeight, pagina: h.scrollHeight, classe: document.body.className, cor: getComputedStyle(document.body).backgroundColor })) }, 60));
+for (const [alvo, e] of [[window, "scroll"], [visualViewport, "scroll"], [visualViewport, "resize"]]) alvo.addEventListener(e, () => setTimeout(() => { const v = visualViewport, h = document.documentElement; fetch("/mede?" + new URLSearchParams({ e: (alvo === window ? "pagina-" : "visor-") + e, pageTop: v.pageTop | 0, offsetTop: v.offsetTop | 0, azul: cabecalho.offsetHeight + tela.firstElementChild.offsetHeight, visual: v.height | 0, client: h.clientHeight, pagina: h.scrollHeight, classe: document.body.className, cor: getComputedStyle(document.body).backgroundColor })) }, 60));
 </script>
 </body>
 </html>
