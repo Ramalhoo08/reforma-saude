@@ -45,4 +45,5 @@ jobs:
       - name: Mantém o agendamento ligado
         # o GitHub desliga agendamentos de repositórios públicos parados há 60 dias
         continue-on-error: true
-        run: curl -fsS -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/enable"
+        run: |
+          curl -fsS -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/enable"
