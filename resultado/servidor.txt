@@ -1,0 +1,54 @@
+"GET /va/ HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /va/manifest.webmanifest HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /va/icon-180.png?v=3 HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/ HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/manifest.webmanifest HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/icon-180.png?v=3 HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+code 404, message File not found | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+code 404, message File not found | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /apple-touch-icon.png HTTP/1.1" 404 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+code 404, message File not found | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /favicon.ico HTTP/1.1" 404 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /vg/icon-180.png?v=3 HTTP/1.1" 200 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /vg/icon-180.png?v=3 HTTP/1.1" 200 - | NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+"GET /vg/icon-180.png?v=3 HTTP/1.1" 200 - | SafariViewService/8625.2.8.10.7 CFNetwork/3896.200.61 Darwin/27.0.0
+"GET /vg/icon-192.png?v=3 HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Safari
+"GET /troca HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+code 404, message File not found | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /favicon.ico HTTP/1.1" 404 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/?disco HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/manifest.webmanifest HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/logo-orteconte.png HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/data/boletins.json HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/data/dossie.json HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+"GET /vg/data/painel.json HTTP/1.1" 200 - | Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53530)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/reforma-saude/reforma-saude/iphone/servidor.py", line 4, in __init__
+    def __init__(s, *a): super().__init__(*a, directory='/tmp/site')
+                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 754, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 742, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
