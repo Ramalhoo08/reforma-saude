@@ -54,11 +54,13 @@ h1 { font-size: 1.0625rem; font-weight: 600; line-height: 1.25 }
 .topo :focus-visible, .faixa :focus-visible { outline-color: var(--branco) }
 
 /* Navegação: rodapé no celular, barra no topo no computador */
-.nav { position: fixed; inset: auto 0 0 0; z-index: 20; background: var(--branco); border-top: 1px solid var(--borda); display: grid; grid-template-columns: repeat(4, 1fr); padding: 0 var(--lado-d) env(safe-area-inset-bottom, 0px) var(--lado-e) }
+.nav { position: fixed; inset: auto 0 0 0; z-index: 20; background: var(--branco); border-top: 1px solid var(--borda); display: grid; grid-template-columns: repeat(5, 1fr); padding: 0 max(4px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(4px, env(safe-area-inset-left, 0px)) }
 .nav a { position: relative; min-height: 60px; display: grid; gap: 2px; place-content: center; justify-items: center; font: 500 .75rem/1.2 var(--f-titulo); color: var(--texto-2); text-decoration: none; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none }
 .nav a[aria-current] { color: var(--primaria); font-weight: 600 }
 .nav a[aria-current]::before { content: ""; position: absolute; top: -1px; left: 22%; right: 22%; height: 3px; border-radius: 0 0 3px 3px; background: var(--primaria) }
 .nav a:active { background: var(--suave) }
+.conta { position: absolute; top: 5px; left: calc(50% + 7px); min-width: 19px; height: 19px; padding: 0 5px; border-radius: 10px; background: var(--primaria); color: var(--branco); font: 600 .75rem/19px var(--f-titulo); text-align: center }
+.conta:empty { display: none }
 
 /* Faixa azul que continua o topo */
 .faixa { background: var(--titulo); color: var(--branco); padding: 6px 0 22px; border-radius: 0 0 24px 24px }
@@ -68,6 +70,7 @@ h1 { font-size: 1.0625rem; font-weight: 600; line-height: 1.25 }
 .faixa.inicio h2 { font-size: clamp(1.5rem, 6.2vw, 2rem); line-height: 1.22; margin: 10px 0 8px; max-width: 24ch }
 .faixa.inicio p { color: var(--branco); max-width: 68ch }
 .carimbo { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .875rem; color: var(--sobre-azul) }
+.carimbo a { color: var(--branco); padding: 12px 0; margin: -12px 0 }
 .contagem { display: inline-block; margin-top: 14px; padding: 7px 14px; border-radius: 999px; background: var(--branco); color: var(--titulo); font: 600 .875rem/1.4 var(--f-titulo) }
 .mini { margin-top: 4px }
 .mini summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; font-size: .875rem; color: var(--branco); text-decoration: underline; list-style: none }
@@ -114,6 +117,7 @@ main { outline: none }
 .etq { font: 600 .75rem/1 var(--f-titulo); padding: 5px 8px; border-radius: 6px; white-space: nowrap }
 .etq.vigor { background: var(--ok-fundo); color: var(--ok) }
 .etq.regra { background: var(--suave); color: var(--titulo) }
+.etq.neutra { background: var(--rotulo); color: var(--texto-2) }
 .etq.aberto { background: var(--ambar-fundo); color: var(--ambar-texto); box-shadow: inset 0 0 0 1px var(--ambar-borda) }
 .fontes { display: grid; font-size: .875rem }
 .fontes a { display: flex; gap: 6px; align-items: center; min-height: 44px; overflow-wrap: anywhere; line-height: 1.4 }
@@ -132,6 +136,22 @@ main { outline: none }
 .busca:focus { outline: 3px solid var(--primaria); outline-offset: 0; border-color: var(--primaria) }
 .mais { min-height: 48px; border: 1px solid var(--primaria); border-radius: 12px; background: var(--branco); color: var(--primaria); font: 600 .9375rem/1 var(--f-titulo); cursor: pointer }
 .mais:active { background: var(--suave) }
+.mais.cheio { background: var(--primaria); color: var(--branco) }
+.mais.cheio:active { background: var(--titulo) }
+.mais:disabled { opacity: .6 }
+a.mais { display: grid; place-content: center; text-decoration: none }
+
+/* Circular MED */
+.escolha { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; padding: 14px; background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; cursor: pointer; touch-action: manipulation }
+.escolha:has(:checked) { border-color: var(--primaria); background: var(--suave) }
+.escolha input { width: 24px; height: 24px; margin: 0; accent-color: var(--primaria) }
+.escolha b { display: block; font: 600 .9375rem/1.35 var(--f-titulo); color: var(--titulo) }
+.escolha small { display: block; font-size: .8125rem; color: var(--texto-2); margin-top: 4px }
+.escolha .previa { margin-top: 3px; font-size: .875rem }
+.campo { display: grid; gap: 4px }
+.campo > span { font: 600 .8125rem/1.4 var(--f-titulo); color: var(--teal) }
+input[type="date"].busca { -webkit-appearance: none; appearance: none; min-width: 0 }
+textarea.busca { resize: vertical; line-height: 1.5; field-sizing: content; min-height: 72px }
 
 /* Prazos */
 .prazo { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; padding: 12px 14px 12px 12px }
@@ -141,15 +161,9 @@ main { outline: none }
 .prazo strong { display: block; font: 600 .9375rem/1.35 var(--f-titulo); color: var(--titulo) }
 .prazo p { font-size: .9375rem; line-height: 1.45; color: var(--texto-2); margin-top: 3px }
 .prazo .topo-card { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; font-size: .8125rem; margin-top: 6px; color: var(--texto-2) }
-.prazo a { padding: 10px 4px; margin: -10px -4px }
+.prazo a { padding: 12px 4px; margin: -12px -4px }
 .prazo.perto time { background: var(--primaria); color: var(--branco) }
 
-/* Manchetes da imprensa */
-.manchetes { background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; overflow: hidden }
-.manchetes a { display: block; padding: 12px 16px; text-decoration: none; color: var(--texto); line-height: 1.4 }
-.manchetes li + li { border-top: 1px solid var(--borda) }
-.manchetes a:active { background: var(--suave) }
-.manchetes small { display: block; font-size: .8125rem; color: var(--texto-2); margin-top: 2px }
 .obs { font-size: .875rem; line-height: 1.5; color: var(--texto-2) }
 .vazio { background: var(--branco); border: 1px dashed var(--marcador); border-radius: 14px; padding: 20px 16px; color: var(--texto-2) }
 .rodape { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--borda); display: grid; gap: 6px }
@@ -164,11 +178,12 @@ main { outline: none }
 @media (prefers-reduced-motion: no-preference) { .card .seta { transition: transform .16s ease-out } }
 @media (prefers-reduced-motion: reduce) { .gira svg { animation-duration: 2.4s } }
 @media (hover: hover) and (pointer: fine) {
-  .card > summary:hover, .numeros a:hover, .manchetes a:hover, .nav a:hover, .mais:hover { background: var(--suave) }
+  .card > summary:hover, .numeros a:hover, .nav a:hover, .mais:hover, .escolha:hover { background: var(--suave) }
+  .mais.cheio:hover { background: var(--titulo) }
   .atualiza:hover { background: rgb(255 255 255 / .14) }
 }
 @media (min-width: 700px) { .numeros { grid-template-columns: repeat(4, 1fr) } }
-@media (min-width: 900px) {
+@media (min-width: 980px) {
   body { padding-bottom: 40px }
   .topo .miolo { position: relative }
   .marca { flex: none; margin-right: auto }
@@ -177,6 +192,8 @@ main { outline: none }
   .nav a[aria-current] { color: var(--branco); background: rgb(255 255 255 / .16) }
   .nav a[aria-current]::before { display: none }
   .nav a:hover, .nav a:active { background: rgb(255 255 255 / .1) }
+  .conta { position: static }
+  .nav a .conta { background: var(--branco); color: var(--titulo) }
   .atualiza { order: 3 }
   .duas { grid-template-columns: 1fr 1fr; gap: 24px }
   .faixa { border-radius: 0 }
@@ -196,6 +213,7 @@ main { outline: none }
       <a href="#medicos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3H4v5a5 5 0 0 0 10 0V3h-1"/><path d="M9 13v2a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="11" r="2"/></svg>Médicos</a>
       <a href="#geral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9.5 16.500l5-5M10 12h.01M14 16h.01"/></svg>Geral</a>
       <a href="#prazos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.500h16M8 3v4M16 3v4"/></svg>Prazos</a>
+      <a href="#circular"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 4.500v-13L7 10zM18.500 9a4.500 4.500 0 0 1 0 6M8 14.500l1.200 5h2.300"/></svg>Circular<span id="conta" class="conta"></span></a>
     </nav>
     <button id="atualiza" class="atualiza" type="button" aria-label="Atualizar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.300 5.700M20 4v7h-7"/></svg></button>
   </div>
@@ -213,17 +231,18 @@ main { outline: none }
 <noscript><p class="miolo">Ative o JavaScript do navegador para ver as informações.</p></noscript>
 
 <script>
-// Os dados são atualizados por uma rotina automática: tratar como texto não confiável (textContent e só links https)
+// As notícias vêm de um robô que lê outros sites: tratar como texto não confiável (textContent e só links https)
 const $ = id => document.getElementById(id);
 const str = v => (typeof v === "string" ? v : ""), arr = v => (Array.isArray(v) ? v : []), obj = v => (v && typeof v === "object" ? v : {});
 const tela = $("tela");
-const dados = { painel: {}, guia: [], noticias: [], manchetes: null };
+const dados = { painel: {}, guia: [], noticias: [], robo: null, edicao: 0 };
 const PASSO = 20;
 let busca = "", limite = PASSO;
 
-const SUBS = { inicio: [], medicos: ["casos", "novidades", "guia"], geral: ["novidades", "guia", "imprensa"], prazos: ["todos", "medicos", "geral"] };
-const NOMES = { casos: "Seu caso", novidades: "Novidades", guia: "Guia", imprensa: "Na imprensa", todos: "Todos", medicos: "Médicos", geral: "Geral" };
+const SUBS = { inicio: [], medicos: ["novidades", "casos", "guia"], geral: ["novidades", "guia"], prazos: ["todos", "medicos", "geral"], circular: [] };
+const NOMES = { casos: "Seu caso", novidades: "Novidades", guia: "Guia", todos: "Todos", medicos: "Médicos", geral: "Geral" };
 const TEMAS = { consumo: "Consumo", renda: "Renda", obrigacoes: "Obrigações", simples: "Simples", nfse: "Notas fiscais" };
+const TIPOS = { oficial: ["Fonte oficial", "vigor"], entidade: ["Entidade", "regra"], imprensa: ["Imprensa", "neutra"] };
 const ICONES = {
   seta: '<path d="M6 9.500l6 6 6-6"/>', fora: '<path d="M7 17L17 7M9 7h8v8"/>',
   "clinica-simples": '<path d="M5 21V8l7-5 7 5v13zM12 9v5M9.500 11.500h5M9.500 21v-3.500h5V21"/>',
@@ -262,32 +281,42 @@ function etiqueta(status) {
   const t = str(status); if (!t) return null;
   return el("span", { class: "etq " + (t === "em vigor" ? "vigor" : t === "regulamentado" ? "regra" : "aberto"), text: maiuscula(t) });
 }
-function fontes(lista, titulo = true) {
+function fontes(lista, titulo = "") {
   const ls = arr(lista).filter(f => /^https:\/\//i.test(str(obj(f).url)))
     .map(f => el("a", { href: f.url, target: "_blank", rel: "noopener noreferrer" }, icone("fora"), el("span", { text: str(f.nome) || f.url })));
-  return ls.length ? el("div", {}, titulo && el("h4", { text: ls.length > 1 ? "Fontes" : "Fonte" }), el("div", { class: "fontes" }, ls)) : null;
+  return ls.length ? el("div", {}, titulo !== null && el("h4", { text: titulo || (ls.length > 1 ? "Fontes" : "Fonte") }), el("div", { class: "fontes" }, ls)) : null;
 }
 const bloco = (titulo, texto, cls) => (str(texto) ? el("div", { class: cls || null }, el("h4", { text: titulo }), el("p", { text: texto })) : null);
 const pontos = lista => { const l = arr(lista).filter(str); return l.length ? el("ul", { class: "pontos" }, l.map(p => el("li", { text: p }))) : null };
 const seta = () => icone("seta", "seta");
 const vazio = texto => el("p", { class: "vazio", text: texto });
 
+const linkTema = t => el("a", { href: `#${t.publico === "médicos" ? "medicos" : "geral"}/guia/${t.id}`, text: t.titulo });
+const temaDe = n => dados.guia.find(t => t.id === n.guia);
+// Notícia revisada (data/boletins.json) ou trazida pelo robô (n.robo), que só tem título, trecho e fonte
 function cartaoNoticia(n, comData) {
+  const [tipo, cls] = TIPOS[n.tipo] || TIPOS.imprensa, tema = temaDe(n);
   return el("details", { class: "card" },
     el("summary", {},
-      el("div", { class: "topo-card" }, etiqueta(n.status), el("span", { text: TEMAS[n.tema] || "" }), comData && el("time", { datetime: n.dia, text: dataLonga(n.dia) })),
-      el("h3", { text: str(n.titulo) }), el("p", { class: "previa some", text: str(n.impacto) }), seta()),
+      el("div", { class: "topo-card" }, n.robo ? [el("span", { class: "etq " + cls, text: tipo }), el("span", { text: n.veiculo })] : [etiqueta(n.status), el("span", { text: TEMAS[n.tema] || "" })],
+        el("time", { datetime: n.dia, text: comData ? dataLonga(n.dia) : n.hora })),
+      el("h3", { text: str(n.titulo) }), el("p", { class: "previa some", text: n.robo ? n.resumo : str(n.impacto) }), seta()),
     el("div", { class: "dentro" },
-      bloco("O que mudou", n.oQueMudou),
-      bloco(n.saude ? "Impacto para o médico" : "Na prática", n.impacto),
-      bloco("O que fazer", n.acao, "fazer"),
-      ehData(n.prazo) && el("p", {}, el("span", { class: "etq aberto", text: "Prazo: " + dataCurta(n.prazo) })),
-      fontes(n.fontes)));
+      n.robo ? bloco(n.tipo === "oficial" ? "O que diz o órgão" : "Trecho da notícia", n.resumo) : [
+        bloco("O que mudou", n.oQueMudou),
+        bloco(n.saude ? "Impacto para o médico" : "Na prática", n.impacto),
+        bloco("O que fazer", n.acao, "fazer"),
+        ehData(n.prazo) && el("p", {}, el("span", { class: "etq aberto", text: "Prazo: " + dataCurta(n.prazo) }))],
+      fontes(n.fontes, n.robo ? "Ler a notícia completa" : ""),
+      tema && el("div", {}, el("h4", { text: "Entenda o tema no guia" }), el("div", { class: "atalhos" }, linkTema(tema))),
+      botaoCircular(n)));
 }
 function cartaoTema(t, aberto) {
+  const novas = dados.noticias.filter(n => n.guia === t.id), depois = novas.filter(n => n.dia > str(t.atualizadoEm)).length;
   return el("details", { class: "card", id: "tema-" + str(t.id), open: aberto ? "" : null },
-    el("summary", {}, el("div", { class: "topo-card" }, etiqueta(t.status)), el("h3", { text: str(t.titulo) }), el("p", { class: "previa", text: str(t.resumo) }), seta()),
+    el("summary", {}, el("div", { class: "topo-card" }, etiqueta(t.status), depois > 0 && el("span", { text: depois > 1 ? `${depois} notícias depois da revisão` : "1 notícia depois da revisão" })), el("h3", { text: str(t.titulo) }), el("p", { class: "previa", text: str(t.resumo) }), seta()),
     el("div", { class: "dentro" }, pontos(t.pontos), bloco(t.publico === "médicos" ? "Impacto para o médico" : "Na prática", t.impacto), bloco("O que fazer", t.acao, "fazer"), fontes(t.fontes),
+      fontes(novas.slice(0, 5).map(n => ({ url: n.fontes[0].url, nome: `${n.titulo} (${n.veiculo}, ${dataCurta(n.dia).slice(0, 5)})` })), "Notícias deste tema"),
       ehData(t.atualizadoEm) && el("p", { class: "obs", text: "Revisado em " + dataCurta(t.atualizadoEm) })));
 }
 function cartaoPerfil(p) {
@@ -297,7 +326,7 @@ function cartaoPerfil(p) {
     el("div", { class: "dentro" },
       bloco("Hoje", p.hoje), bloco("O que muda", p.muda),
       arr(p.fazer).length ? el("div", { class: "fazer" }, el("h4", { text: "O que fazer" }), pontos(p.fazer)) : null,
-      temas.length ? el("div", {}, el("h4", { text: "Saiba mais no guia" }), el("div", { class: "atalhos" }, temas.map(t => el("a", { href: `#${t.publico === "médicos" ? "medicos" : "geral"}/guia/${t.id}`, text: t.titulo })))) : null,
+      temas.length ? el("div", {}, el("h4", { text: "Saiba mais no guia" }), el("div", { class: "atalhos" }, temas.map(linkTema))) : null,
       ehData(p.atualizadoEm) && el("p", { class: "obs", text: "Revisado em " + dataCurta(p.atualizadoEm) })));
 }
 function cartaoPrazo(p) {
@@ -317,37 +346,36 @@ function secao(titulo, link, ...filhos) {
 function capa(titulo, texto) { return el("div", { class: "faixa" }, el("div", { class: "miolo" }, el("h2", { text: titulo }), el("p", { text: texto }))) }
 function alterna(aba, sub) { return el("nav", { class: "seg", "aria-label": "Mostrar" }, SUBS[aba].map(s => el("a", { href: `#${aba}/${s}`, "aria-current": s === sub ? "page" : null, text: NOMES[s] }))) }
 
-function manchetes(qtd, soSaude) {
-  const caixa = el("div", { class: "lista", "data-manchetes": qtd, "data-saude": soSaude ? "1" : null });
-  preencheManchetes(caixa);
-  return caixa;
+// Quando o robô leu as fontes pela última vez
+function leitura() {
+  const r = dados.robo;
+  if (!r) return el("p", { class: "obs", text: "As notícias mais novas não carregaram. Puxe a tela para tentar de novo." });
+  const parado = Date.now() - new Date(str(r.geradoEm).replace(" ", "T") + ":00-03:00") > 26 * 36e5;
+  return el("p", { class: "obs" }, parado && el("span", { class: "etq aberto", text: "Sem leitura nova" }), ` Notícias lidas ${carimbo(r.geradoEm)} em ${arr(r.fontes).length} fontes.`);
 }
-function preencheManchetes(caixa) {
-  if (!dados.manchetes) return caixa.replaceChildren(el("p", { class: "obs", text: "Buscando as manchetes…" }));
-  const itens = arr(dados.manchetes.itens).filter(m => /^https:\/\//i.test(str(obj(m).link)) && (!caixa.dataset.saude || m.saude)).slice(0, +caixa.dataset.manchetes);
-  if (!itens.length) return caixa.replaceChildren(caixa.dataset.saude ? "" : vazio("As manchetes não carregaram agora. Puxe a tela para tentar de novo."));
-  caixa.replaceChildren(
-    caixa.dataset.saude ? el("h3", { class: "dia", text: "Saúde na imprensa" }) : "",
-    el("ul", { class: "manchetes" }, itens.map(m => { const [d, h] = str(m.quando).split(" ");
-      return el("li", {}, el("a", { href: m.link, target: "_blank", rel: "noopener noreferrer" }, str(m.titulo), el("small", { text: `${str(m.veiculo)} · ${ehData(d) ? (diasAte(d) === 0 ? "hoje" : diasAte(d) === -1 ? "ontem" : dataLonga(d)) : ""}${h ? ", " + h.replace(":", "h") : ""}` }))) })),
-    el("p", { class: "obs", text: `Títulos dos próprios veículos, sem análise da Orteconte. Coletados ${carimbo(dados.manchetes.geradoEm)}.` }));
+function quaisFontes() {
+  const r = obj(dados.robo), falhou = arr(r.falharam).filter(str);
+  return arr(r.fontes).length ? el("details", { class: "card" }, el("summary", {}, el("h3", { text: "Quais fontes são lidas" }), seta()),
+    el("div", { class: "dentro" }, el("p", { text: arr(r.fontes).filter(str).join(", ") + "." }), falhou.length ? el("p", { class: "obs", text: `Não responderam na última leitura: ${falhou.join(", ")}.` }) : null)) : null;
 }
 
 function telaInicio() {
   const p = dados.painel, s = obj(p.situacao), md = dados.noticias.filter(n => n.saude), gr = dados.noticias.filter(n => !n.saude);
+  const depois = dados.noticias.filter(n => n.robo && `${n.dia} ${n.hora.replace("h", ":")}` > str(p.verificadoEm)).length;
   return [
     el("div", { class: "faixa inicio" }, el("div", { class: "miolo" },
-      el("div", { class: "carimbo" }, el("span", { text: `Situação verificada ${carimbo(p.verificadoEm)}` }), etiqueta(s.status)),
+      el("div", { class: "carimbo" }, el("span", { text: `Situação verificada ${carimbo(p.verificadoEm)}` }), etiqueta(s.status),
+        depois > 0 && el("a", { href: "#geral/novidades", text: depois > 1 ? `${depois} notícias depois disso` : "1 notícia depois disso" })),
       el("h2", { text: str(s.titulo) }), el("p", { text: str(s.texto) }),
       ehData(s.data) && diasAte(s.data) > 0 && el("span", { class: "contagem", text: `Faltam ${diasAte(s.data)} dias para ${dataLonga(s.data)}` }),
-      el("details", { class: "mini" }, el("summary", { text: "Ver as fontes" }), fontes(s.fontes, false)))),
+      el("details", { class: "mini" }, el("summary", { text: "Ver as fontes" }), fontes(s.fontes, null)))),
     el("div", { class: "miolo" },
       el("div", { class: "numeros" }, arr(p.numeros).filter(n => /^https:\/\//i.test(str(obj(n.fonte).url))).map(n => el("a", { href: n.fonte.url, target: "_blank", rel: "noopener noreferrer" }, el("strong", { text: str(n.valor) }), el("span", { text: str(n.rotulo) }), el("small", { text: str(n.nota) })))),
-      secao("Próximos prazos", "#prazos", el("ul", { class: "lista tres" }, prazosFuturos().slice(0, 3).map(cartaoPrazo))),
       el("div", { class: "duas" },
         secao("Para médicos", "#medicos/novidades", el("div", { class: "lista" }, md.slice(0, 3).map(n => cartaoNoticia(n, true)))),
         secao("Reforma em geral", "#geral/novidades", el("div", { class: "lista" }, gr.slice(0, 3).map(n => cartaoNoticia(n, true))))),
-      secao("Na imprensa agora", "#geral/imprensa", manchetes(5)))
+      el("div", { class: "secao" }, leitura()),
+      secao("Próximos prazos", "#prazos", el("ul", { class: "lista tres" }, prazosFuturos().slice(0, 3).map(cartaoPrazo))))
   ];
 }
 function listaNoticias(saude) {
@@ -361,7 +389,7 @@ function listaNoticias(saude) {
 function novidades(saude) {
   const campo = el("input", { class: "busca", id: "busca", type: "search", enterkeyhint: "search", placeholder: saude ? "Buscar: convênio, CNPJ, glosa" : "Buscar: Simples, NFS-e, split", "aria-label": "Buscar nas novidades" });
   campo.value = busca;
-  return [campo, saude && !busca && manchetes(4, true), el("div", { class: "lista", id: "lista", "data-saude": saude ? "1" : "" }, listaNoticias(saude))];
+  return [leitura(), campo, el("div", { class: "lista", id: "lista", "data-saude": saude ? "1" : "" }, listaNoticias(saude)), quaisFontes()];
 }
 const guia = (publico, id) => dados.guia.filter(t => t.publico === publico).map(t => cartaoTema(t, t.id === id));
 function telaMedicos(sub, id) {
@@ -371,13 +399,135 @@ function telaMedicos(sub, id) {
 }
 function telaGeral(sub, id) {
   return [capa("Reforma em geral", "O que vale para todas as empresas"),
-    el("div", { class: "miolo" }, el("div", { class: "coluna" }, alterna("geral", sub), sub === "imprensa" ? manchetes(30) : sub === "guia" ? guia("geral", id) : novidades(false)))];
+    el("div", { class: "miolo" }, el("div", { class: "coluna" }, alterna("geral", sub), sub === "guia" ? guia("geral", id) : novidades(false)))];
 }
 function telaPrazos(sub) {
   const lista = prazosFuturos(sub === "medicos" ? "saúde" : sub === "geral" ? "geral" : ""), meses = [...new Set(lista.map(p => p.data.slice(0, 7)))];
   return [capa("Prazos", "Datas que valem a partir de hoje"),
     el("div", { class: "miolo" }, el("div", { class: "coluna" }, alterna("prazos", sub),
       meses.length ? meses.flatMap(m => [el("h3", { class: "dia", text: maiuscula(mesAno(m + "-01")) }), el("ul", { class: "lista" }, lista.filter(p => p.data.startsWith(m)).map(cartaoPrazo))]) : vazio("Nenhum prazo registrado para os próximos meses.")))];
+}
+
+// Circular MED: o rascunho fica só neste aparelho (localStorage) e guarda cópia dos textos, para não depender da notícia continuar na lista
+const novaCircular = () => ({ numero: "", para: "Departamento Fiscal", resumo: "", prazos: true, itens: [], ultima: 0, usadas: {} });
+let circular = novaCircular(), pdf = null;
+try { circular = { ...circular, ...obj(JSON.parse(localStorage.getItem("circular"))) } } catch {}
+const numeroCircular = () => str(circular.numero).trim() || String(Math.max(dados.edicao, circular.ultima) + 1);
+const naCircular = id => circular.itens.some(i => i.id === id);
+const contaCircular = () => { $("conta").textContent = circular.itens.length || "" };
+const salvaCircular = () => { try { localStorage.setItem("circular", JSON.stringify(circular)) } catch { avisa("Este aparelho não deixou salvar o rascunho.") } };
+function guardaCircular() { pdf = null; contaCircular(); salvaCircular() } // mudou o texto: o PDF gerado antes não vale mais
+function marcaCircular(n, por) {
+  if (por && !naCircular(n.id)) {
+    const t = n.robo && temaDe(n), sugere = t && !circular.itens.some(i => i.impacto === t.impacto); // o mesmo texto do guia não se repete
+    circular.itens.push({ id: n.id, saude: n.saude, visto: !n.robo, titulo: str(n.titulo), mudou: str(n.robo ? n.resumo : n.oQueMudou), impacto: str(n.robo ? sugere && t.impacto : n.impacto), acao: str(n.robo ? sugere && t.acao : n.acao),
+      prazo: ehData(n.prazo) ? n.prazo : "", status: str(n.status), tipo: n.robo ? str(n.tipo) : "", fontes: arr(n.fontes).filter(f => /^https:\/\//i.test(str(obj(f).url))).map(f => ({ nome: str(f.nome), url: f.url })),
+      guia: sugere ? `${t.titulo}, revisado em ${dataCurta(t.atualizadoEm)}` : "" });
+  } else if (!por) circular.itens = circular.itens.filter(i => i.id !== n.id);
+  guardaCircular();
+}
+function botaoCircular(n) {
+  const b = el("button", { class: "mais", type: "button" }), pinta = () => { b.textContent = naCircular(n.id) ? "Retirar da circular" : "Incluir na circular" };
+  b.addEventListener("click", () => { const por = !naCircular(n.id); marcaCircular(n, por); pinta(); avisa(por ? "Incluída. Abra Circular para revisar e gerar o PDF." : "Retirada da circular.") });
+  pinta();
+  return b;
+}
+function escolhas() {
+  const recentes = dados.noticias.filter(n => diasAte(n.dia) >= -7), qtd = limite / 4; // 5 de cada grupo por vez
+  const linha = n => {
+    const c = el("input", { type: "checkbox", checked: naCircular(n.id) ? "" : null });
+    c.addEventListener("change", () => { marcaCircular(n, c.checked); $("revisao").replaceChildren(...revisao()) });
+    return el("label", { class: "escolha" }, c, el("span", {}, el("b", { text: str(n.titulo) }), el("span", { class: "previa", text: str(n.robo ? n.resumo : n.impacto) }),
+      el("small", { text: [quando(n.dia), n.robo ? n.veiculo : "Revisada", circular.usadas[n.id] && `já saiu na nº ${circular.usadas[n.id]}`].filter(Boolean).join(" · ") })));
+  };
+  const grupo = (nome, ns) => (ns.length ? [el("h3", { class: "dia", text: nome }), ...ns.slice(0, qtd).map(linha)] : []);
+  const md = recentes.filter(n => n.saude), gr = recentes.filter(n => !n.saude);
+  if (!recentes.length) return [vazio("Nenhuma notícia nos últimos 7 dias.")];
+  return [...grupo("Para médicos", md), ...grupo("Reforma em geral", gr), Math.max(md.length, gr.length) > qtd && el("button", { class: "mais", type: "button", id: "mais", text: "Mostrar mais" })].filter(Boolean);
+}
+function campo(rotulo, dono, chave, attrs = {}) {
+  const c = el(attrs.rows ? "textarea" : "input", { class: "busca", ...attrs });
+  c.value = str(dono[chave]);
+  c.addEventListener("input", () => { dono[chave] = c.value; guardaCircular(); $("saida").replaceChildren(...saida()) });
+  return el("label", { class: "campo" }, el("span", { text: rotulo }), c);
+}
+function cartaoRevisao(i) {
+  const nome = el("h3"), estado = el("div", { class: "topo-card" });
+  const pinta = () => {
+    const falta = [["mudou", "o que mudou"], ["impacto", "impacto"], ["acao", "o que fazer"]].filter(([k]) => !i[k].trim()).map(([, t]) => t);
+    nome.textContent = i.titulo; estado.replaceChildren(el("span", { class: "etq " + (falta.length || !i.visto ? "aberto" : "vigor"), text: falta.length ? "Falta: " + falta.join(", ") : i.visto ? "Pronta" : "Revisar" }));
+  };
+  const sit = el("select", { class: "busca" }, [["", "Não informar"], ["em vigor", "Em vigor"], ["regulamentado", "Regulamentado"], ["em discussão", "Em discussão"]].map(([v, t]) => el("option", { value: v, text: t })));
+  sit.value = i.status; sit.addEventListener("change", () => { i.status = sit.value; guardaCircular(); $("saida").replaceChildren(...saida()) });
+  const tira = el("button", { class: "mais", type: "button", text: "Retirar da circular" });
+  tira.addEventListener("click", () => { marcaCircular(i, false); mostra() });
+  const dentro = el("div", { class: "dentro" }, fontes(i.fontes, "Ler a notícia completa"),
+    campo("Assunto", i, "titulo", { rows: 2, maxlength: 160 }),
+    campo("O que mudou", i, "mudou", { rows: 5, maxlength: 1000 }),
+    i.tipo && i.tipo !== "oficial" && el("p", { class: "obs", text: "Trecho trazido da notícia: resuma com as suas palavras." }),
+    campo("Impacto", i, "impacto", { rows: 4, maxlength: 600 }),
+    campo("O que fazer", i, "acao", { rows: 4, maxlength: 400 }),
+    i.guia && el("p", { class: "obs", text: `Impacto e ação sugeridos pelo guia (${i.guia}). Confira se servem para esta notícia.` }),
+    campo("Prazo (se houver)", i, "prazo", { type: "date" }),
+    el("label", { class: "campo" }, el("span", { text: "Situação" }), sit), tira);
+  dentro.addEventListener("input", pinta); pinta();
+  const cartao = el("details", { class: "card" }, el("summary", {}, estado, nome, seta()), dentro);
+  cartao.addEventListener("toggle", () => { if (cartao.open && !i.visto) { i.visto = true; salvaCircular(); pinta() } });
+  return cartao;
+}
+function revisao() {
+  if (!circular.itens.length) return [vazio("Marque as notícias acima. Os textos aparecem aqui para você revisar.")];
+  const num = campo("Número da circular", circular, "numero", { inputmode: "numeric", maxlength: 6 });
+  num.lastChild.value = numeroCircular();
+  const prazos = el("input", { type: "checkbox", checked: circular.prazos ? "" : null });
+  prazos.addEventListener("change", () => { circular.prazos = prazos.checked; guardaCircular(); $("saida").replaceChildren(...saida()) });
+  return [secao("2. Revise os textos", null, el("div", { class: "lista" }, circular.itens.map(cartaoRevisao))),
+    secao("3. Confira os dados", null, el("div", { class: "lista" }, num, campo("Destinatários", circular, "para", { maxlength: 60 }),
+      campo("Resumo do dia (em branco, lista os assuntos)", circular, "resumo", { rows: 3, maxlength: 700 }),
+      el("label", { class: "escolha" }, prazos, el("span", {}, el("b", { text: "Incluir os próximos prazos" }), el("small", { text: "Datas dos próximos 90 dias que valem para médicos" }))))),
+    el("div", { class: "lista secao", id: "saida" }, saida())];
+}
+function saida() {
+  if (pdf) {
+    const f = pdf.arquivo, partes = [el("p", { role: "status" }, el("b", { text: "PDF pronto. " }), `${f.name}, ${pdf.paginas} ${pdf.paginas > 1 ? "páginas" : "página"}.`)];
+    if (navigator.canShare && navigator.canShare({ files: [f] })) {
+      const b = el("button", { class: "mais cheio", type: "button", text: "Compartilhar ou salvar" });
+      b.addEventListener("click", () => navigator.share({ files: [f] }).catch(e => { if (e.name !== "AbortError") avisa("Não deu para abrir o compartilhamento. Tente de novo.") }));
+      partes.push(b);
+    }
+    if (partes.length < 2 || matchMedia("(hover: hover) and (pointer: fine)").matches) partes.push(el("a", { class: "mais", href: URL.createObjectURL(f), download: f.name, text: "Baixar o PDF" }));
+    const nova = el("button", { class: "mais", type: "button", text: "Começar a próxima circular" });
+    nova.addEventListener("click", () => {
+      if (!confirm("Começar a próxima circular? Os textos desta serão limpos deste aparelho.")) return;
+      const n = numeroCircular(), usadas = Object.fromEntries([...Object.entries(circular.usadas), ...circular.itens.map(i => [i.id, n])].slice(-300));
+      circular = { ...novaCircular(), para: circular.para, prazos: circular.prazos, ultima: parseInt(n) || circular.ultima, usadas };
+      guardaCircular(); mostra(); scrollTo(0, 0);
+    });
+    return [...partes, nova];
+  }
+  const b = el("button", { class: "mais cheio", type: "button", text: "Gerar o PDF" });
+  b.addEventListener("click", async () => {
+    b.disabled = true; b.textContent = "Montando o PDF…";
+    const fim = new Date(emDia(hojeSP()).getTime() + 90 * 864e5).toISOString().slice(0, 10), dias = new Map();
+    if (circular.prazos) for (const p of prazosFuturos("saúde")) if (p.data <= fim) dias.set(p.data, [...(dias.get(p.data) || []), str(p.evento) + (p.situacao === "previsto" ? " (previsto)" : "")]);
+    const itens = [...circular.itens].sort((a, b) => b.saude - a.saude), semAnalise = itens.some(i => !i.status && i.tipo && i.tipo !== "oficial");
+    try {
+      const { montarCircular } = await import("./circular.js");
+      pdf = await montarCircular({
+        numero: numeroCircular(), data: hojeSP(), para: circular.para, agenda: [...dias].map(([data, eventos]) => ({ data, eventos })),
+        resumo: circular.resumo.trim() || `Nesta edição: ${itens.map(i => i.titulo.trim().replace(/[.;]+$/, "")).join("; ")}.`,
+        itens: itens.map(i => ({ ...i, etiqueta: i.status || (TIPOS[i.tipo] || [""])[0] })),
+        atencao: `itens “em discussão” ainda não são regra.${semAnalise ? " Itens “imprensa” ou “entidade” devem ser conferidos na fonte oficial." : ""} Dúvidas: procure a coordenação fiscal.`
+      });
+    } catch { avisa("Não consegui montar o PDF. Verifique a internet e tente de novo.") }
+    if ($("saida")) $("saida").replaceChildren(...saida());
+  });
+  return [b];
+}
+function telaCircular() {
+  return [capa("Circular MED", "Marque as notícias, revise os textos e gere o PDF"),
+    el("div", { class: "miolo" }, el("div", { class: "coluna" }, secao("1. Escolha as notícias", null, el("p", { class: "obs", text: "Últimos 7 dias. Para incluir uma mais antiga, abra a notícia em Médicos ou Geral." }), el("div", { class: "lista", id: "lista" }, escolhas())),
+      el("div", { id: "revisao" }, revisao())))];
 }
 
 // Rotas no endereço (#medicos/guia/tema): o botão voltar funciona e dá para mandar o link de um tema
@@ -392,14 +542,15 @@ function mostra() {
   const { aba, sub, id } = rota(), chave = aba + "/" + sub;
   if (chave !== anterior) { busca = ""; limite = PASSO }
   document.querySelectorAll(".topo .nav a").forEach(a => (a.hash === "#" + aba ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
-  tela.replaceChildren(...{ inicio: telaInicio, medicos: () => telaMedicos(sub, id), geral: () => telaGeral(sub, id), prazos: () => telaPrazos(sub) }[aba]());
+  tela.replaceChildren(...{ inicio: telaInicio, medicos: () => telaMedicos(sub, id), geral: () => telaGeral(sub, id), prazos: () => telaPrazos(sub), circular: telaCircular }[aba]());
   const alvo = id && $("tema-" + id);
   if (alvo) alvo.scrollIntoView(); else if (chave !== anterior) scrollTo(0, 0);
   if (anterior && chave !== anterior) tela.focus({ preventScroll: true });
   anterior = chave;
 }
-tela.addEventListener("input", e => { if (e.target.id !== "busca") return; busca = e.target.value; limite = PASSO; const l = $("lista"); l.replaceChildren(...listaNoticias(l.dataset.saude === "1")) });
-tela.addEventListener("click", e => { if (e.target.id !== "mais") return; limite += PASSO; const l = $("lista"); l.replaceChildren(...listaNoticias(l.dataset.saude === "1")) });
+const refazLista = () => { const l = $("lista"); l.replaceChildren(...(rota().aba === "circular" ? escolhas() : listaNoticias(l.dataset.saude === "1"))) };
+tela.addEventListener("input", e => { if (e.target.id !== "busca") return; busca = e.target.value; limite = PASSO; refazLista() });
+tela.addEventListener("click", e => { if (e.target.id !== "mais") return; limite += PASSO; refazLista() });
 
 // Atualizar: botão, puxar a tela para baixo ou voltar ao app depois de um tempo fora
 const puxa = $("puxa"), giro = puxa.firstElementChild, LIMITE_PUXAR = 70, FORA_MS = 10 * 60e3;
@@ -431,22 +582,35 @@ addEventListener("touchend", () => { if (y0 === null) return; y0 = null; if (dy 
 
 (async () => {
   const pega = (url, op) => fetch(url, { cache: "no-cache", ...op }).then(r => { if (!r.ok) throw new Error(url); return r.json() });
+  // Notícias do robô (branch radar). Espera até 2,5 s para abrir já com elas; se demorar, entram depois
+  const robo = pega("https://raw.githubusercontent.com/Ramalhoo08/reforma-saude/radar/noticias.json").catch(() => null);
   try {
     // shortcut: um arquivo com todos os boletins; dividir por ano quando passar de ~2 MB
     const [boletins, guiaTemas, painel] = await Promise.all([pega("data/boletins.json"), pega("data/dossie.json"), pega("data/painel.json")]);
     dados.painel = obj(painel); dados.guia = arr(guiaTemas).filter(t => str(obj(t).id));
+    dados.edicao = Math.max(0, ...arr(boletins).map(b => +obj(b).edicao || 0));
     dados.noticias = arr(boletins).filter(b => ehData(obj(b).data)).sort((a, b) => b.data.localeCompare(a.data))
-      .flatMap(b => arr(b.itens).map(i => ({ ...obj(i), dia: b.data, saude: str(obj(i).alcance) !== "geral", indice: JSON.stringify(i).toLowerCase() })));
-    $("verificado").textContent = str(dados.painel.verificadoEm) ? `Informações verificadas ${carimbo(dados.painel.verificadoEm)}.` : "";
-    addEventListener("hashchange", mostra);
-    mostra();
+      .flatMap(b => arr(b.itens).map(i => ({ ...obj(i), id: b.data + " " + str(obj(i).titulo), dia: b.data, hora: "", saude: str(obj(i).alcance) !== "geral", indice: JSON.stringify(i).toLowerCase() })));
+    $("verificado").textContent = str(dados.painel.verificadoEm) ? `Situação, guia e prazos revisados ${carimbo(dados.painel.verificadoEm)}. As notícias são lidas todos os dias.` : "";
   } catch {
     tela.replaceChildren(el("div", { class: "faixa" }, el("div", { class: "miolo" }, el("h2", { text: "Não foi possível carregar" }), el("p", { text: "Verifique a internet e toque no botão de atualizar, no alto da tela." }))));
     return;
   }
-  // Manchetes vêm do robô do GitHub (branch radar), que coleta ao longo do dia
-  dados.manchetes = await pega("https://raw.githubusercontent.com/Ramalhoo08/reforma-saude/radar/manchetes.json").catch(() => ({ itens: [] }));
-  document.querySelectorAll("[data-manchetes]").forEach(preencheManchetes);
+  const junta = r => {
+    if (!Array.isArray(obj(r).itens)) return;
+    dados.robo = r;
+    const novas = r.itens.map(obj).filter(n => str(n.titulo) && /^https:\/\//i.test(str(n.url)) && ehData(str(n.quando).slice(0, 10))).map(n => ({
+      robo: true, id: n.url, titulo: n.titulo, resumo: str(n.resumo), veiculo: str(n.veiculo), tipo: str(n.tipo), guia: str(n.tema), saude: n.saude === true,
+      dia: n.quando.slice(0, 10), hora: n.quando.slice(11) === "00:00" ? "" : n.quando.slice(11).replace(":", "h"),
+      fontes: [{ nome: n.veiculo, url: n.url }, ...arr(n.tambem).map(t => ({ nome: obj(t).veiculo, url: obj(t).url }))], indice: JSON.stringify(n).toLowerCase() }));
+    dados.noticias = [...dados.noticias, ...novas].sort((a, b) => b.dia.localeCompare(a.dia) || !!a.robo - !!b.robo || b.hora.localeCompare(a.hora));
+  };
+  let cedo = true;
+  await Promise.race([robo.then(r => { junta(r); if (!cedo && dados.robo) mostra() }), new Promise(ok => setTimeout(ok, 2500))]);
+  cedo = false;
+  contaCircular();
+  addEventListener("hashchange", mostra);
+  mostra();
 })();
 </script>
 </body>
