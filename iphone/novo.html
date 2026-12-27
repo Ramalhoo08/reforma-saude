@@ -797,7 +797,7 @@ addEventListener("touchmove", e => {
 addEventListener("touchend", solta); addEventListener("touchcancel", solta);
 
 // Com o teclado aberto, o iPhone rola além do fim da página, e ali o background-color do body aparece atrás das teclas: precisa ser claro
-const fundo = () => document.body.classList.toggle("fim", visualViewport.pageTop + innerHeight > document.documentElement.scrollHeight + 1);
+const fundo = () => { const h = document.documentElement; document.body.classList.toggle("fim", visualViewport.pageTop + h.clientHeight > h.scrollHeight + 1) }; // innerHeight não serve: encolhe com o teclado
 visualViewport.addEventListener("scroll", fundo); visualViewport.addEventListener("resize", fundo);
 
 $("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas",
@@ -813,6 +813,9 @@ $("legenda").append(dobra("card", null, "O que significam as siglas e etiquetas"
   carregando = false; mostra();
   if (base && !primeiro && await robo) { monta(await robo); redesenha() }
 })();
+</script>
+<script>
+for (const e of ["scroll", "resize"]) visualViewport.addEventListener(e, () => setTimeout(() => { const v = visualViewport, h = document.documentElement; fetch("/mede?" + new URLSearchParams({ e, pageTop: v.pageTop | 0, offsetTop: v.offsetTop | 0, visual: v.height | 0, inner: innerHeight, client: h.clientHeight, pagina: h.scrollHeight, fim: document.body.className, cor: getComputedStyle(document.body).backgroundColor })) }, 60));
 </script>
 </body>
 </html>
