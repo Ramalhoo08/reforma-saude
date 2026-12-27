@@ -36,6 +36,7 @@ class App:
 
 async def puxar(nav):
     a = App(); p = await a.abre(nav, '#inicio')
+    confere('Nada deixa o iPhone pôr névoa no alto do app', await p.evaluate("!document.querySelector('[content=black-translucent]') && getComputedStyle(document.body).backgroundColor === getComputedStyle(cabecalho).backgroundColor && !!document.elementFromPoint(195, 4).closest('.topo')"))
     v = await a.puxa(384); confere('A tela acompanha o dedo', v == sorted(v) and 20 < v[-1] < 64, f'{v[-1]:.0f} px')
     await a.dedo('touchEnd'); await p.wait_for_timeout(700); confere('Puxão curto só volta', await p.evaluate('vao.x === 0 && !ocupado'))
     v = await a.puxa(480); await a.dedo('touchEnd'); confere('Puxão longo atualiza', v[-1] > 64 and await p.evaluate('ocupado'))

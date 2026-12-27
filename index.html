@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Reforma Saúde">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default"> <!-- com black-translucent o iPhone cobre o alto do app instalado com uma névoa -->
 <link rel="apple-touch-icon" href="icon-180.png?v=3">
 <link rel="icon" href="icon-180.png?v=3">
 <link rel="manifest" href="manifest.webmanifest">
@@ -28,13 +28,15 @@
   --f-titulo: "Poppins", "Segoe UI", system-ui, sans-serif;
   --f-corpo: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --lado-e: max(16px, env(safe-area-inset-left, 0px)); --lado-d: max(16px, env(safe-area-inset-right, 0px));
-  --topo: calc(64px + env(safe-area-inset-top, 0px));
+  --alto: calc(env(safe-area-inset-top, 0px) * 1.5); /* a metade a mais deixa a marca abaixo da névoa dos ícones antigos; nos novos isto é zero */
+  --topo: calc(64px + var(--alto));
   --barra: max(12px, calc(env(safe-area-inset-bottom, 0px) - 12px)); /* da barra de vidro até a borda de baixo */
   --curva: cubic-bezier(.32, .72, 0, 1); /* desaceleração das telas do iPhone */
 }
 * { box-sizing: border-box }
 html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; scroll-padding-top: calc(var(--topo) + 12px) }
-body { margin: 0; background: var(--zebra); color: var(--texto); font: 400 1rem/1.55 var(--f-corpo); padding-bottom: calc(var(--barra) + 88px) }
+/* A névoa que o iPhone põe no alto dos ícones instalados com a etiqueta antiga usa background-color e ignora a imagem: azul sobre azul, ela some */
+body { margin: 0; background: linear-gradient(var(--zebra), var(--zebra)) var(--titulo); color: var(--texto); font: 400 1rem/1.55 var(--f-corpo); padding-bottom: calc(var(--barra) + 88px) }
 h1, h2, h3, h4, p, ul { margin: 0; padding: 0 }
 h1, h2, h3, h4 { font-family: var(--f-titulo); line-height: 1.3; text-wrap: balance }
 ul { list-style: none }
@@ -46,7 +48,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .coluna { max-width: 760px; margin: 0 auto; display: grid; gap: 12px }
 
 /* Topo com a marca */
-.topo { position: sticky; top: 0; z-index: 20; background: var(--titulo); color: var(--branco); padding-top: env(safe-area-inset-top, 0px) }
+.topo { position: sticky; top: 0; z-index: 20; background: var(--titulo); color: var(--branco); padding-top: var(--alto) }
 .topo .miolo { height: 64px; display: flex; align-items: center; gap: 12px }
 .topo img { height: 32px; width: auto; filter: brightness(0) invert(1) }
 .marca { flex: 1; min-width: 0 }

@@ -25,6 +25,7 @@ Site estático publicado pelo GitHub Pages (branch `main`, raiz) em https://rama
 
 ## Movimento e vidro (pedido de 27/12/2026: como no iPhone)
 - O que o dedo move usa `mola()`; as demais transições usam a curva `--curva`. Toda animação pode ser interrompida e respeita "Reduzir movimento".
+- Alto da tela no iPhone: desde o iOS 26, e com mais força no 27, o sistema cobre o topo do app instalado com uma névoa que vai até uns 43 pt abaixo da barra de status. Para ela não aparecer, `.topo` fica grudado, opaco e de ponta a ponta, a etiqueta `status-bar-style` nunca é `black-translucent` e o `background-color` do `body` é o azul do topo (quem pinta o fundo claro é a imagem). A etiqueta fica gravada no ícone: nos instalados antes de 27/12/2026 a névoa continua lá, azul sobre azul, e por isso `--alto` desce a marca. Isso só aparece no app instalado pelo Safari, nunca no navegador do computador.
 - Vidro só no que flutua: barra de baixo, botão de atualizar, gota do puxão e aviso. O texto da barra precisa de contraste de 4,5:1 até por cima da faixa azul.
 
 ## Antes de publicar
