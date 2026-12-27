@@ -5,6 +5,7 @@ Site estático publicado pelo GitHub Pages (branch `main`, raiz) em https://rama
 ## Como funciona
 - `index.html`: o app inteiro (HTML, CSS e JavaScript puros).
 - `tools/radar.py`: o robô de notícias, sem IA. Roda no GitHub Actions todos os dias, de hora em hora (o GitHub atrasa cada execução em horas), e grava `noticias.json` (o que o app mostra) e `acervo.json` (a memória dele) na branch `radar`. Fonte nova: confira antes o robots.txt dela e, depois de publicar, o `falhas.json` da branch `radar` (alguns sites recusam o GitHub).
+- Atualizar (botão, puxar a tela ou voltar ao app depois de 10 min) não recarrega a página: `atualizar()` busca os dados e `redesenha()` troca o conteúdo sem perder a posição de leitura nem o que está sendo digitado. Só recarrega quando saiu versão nova do app, pela hora da publicação que o GitHub Pages põe em todos os arquivos.
 - `circular.js`: monta o PDF da Circular MED no próprio aparelho (jsPDF e a letra Poppins vêm de CDN, com versão fixa e hash). O rascunho fica só no `localStorage` do aparelho.
 - `data/painel.json` (o que vale hoje), `data/dossie.json` (guia por tema) e `data/boletins.json` (novidades revisadas): só mudam quando a Orteconte pede uma revisão, que segue `ROTINA.md`. Limites em `tools/validar.py`.
 - **Nenhum agente de IA roda sozinho**, a pedido da Orteconte (26/12/2026). Não religue a rotina na nuvem nem crie outra sem novo pedido.
@@ -17,5 +18,9 @@ Site estático publicado pelo GitHub Pages (branch `main`, raiz) em https://rama
 - Texto pequeno nunca em `#6B7B8C` nem `#598BC8` (contraste insuficiente).
 - O ícone (estetoscópio sobre documento) foi aprovado em 19/10/2026: não troque sem pedido.
 
+## Movimento e vidro (pedido de 27/12/2026: como no iPhone)
+- O que o dedo move usa `mola()`; as demais transições usam a curva `--curva`. Toda animação pode ser interrompida e respeita "Reduzir movimento".
+- Vidro só no que flutua: barra de baixo, botão de atualizar, gota do puxão e aviso. O texto da barra precisa de contraste de 4,5:1 até por cima da faixa azul.
+
 ## Antes de publicar
-`python tools/test_radar.py` e `python tools/validar.py`. Para ver localmente: `python -m http.server 8765`. Confira em 375, 768 e 1280 px, e gere um PDF na aba Circular.
+`python tools/test_radar.py`, `python tools/validar.py` (depois de uma revisão de conteúdo) e `python tools/test_app.py` (telas e gestos; pede `pip install playwright` e usa o Edge). Para ver localmente: `python -m http.server 8765`. Confira em 375, 768 e 1280 px, e gere um PDF na aba Circular.
