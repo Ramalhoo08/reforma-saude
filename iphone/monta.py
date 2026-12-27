@@ -16,5 +16,5 @@ DESCE = [('--topo: calc(64px + env(safe-area-inset-top, 0px));', '--topo: calc(6
 SEM = [(',viewport-fit=cover', '')]
 faz('va', 'va')                       # como está no ar
 faz('vb', 'vb', *TAG)                 # só a etiqueta nova
-faz('ve', 've', *TAG, *AZUL, *DESCE)  # etiqueta nova e os dois ajustes
-for v, t in {'vc': AZUL, 'vd': AZUL + DESCE, 'vf': AZUL + SEM}.items(): faz(v + '_velho', v); faz(v + '_novo', v, *t)  # instalada como está no ar e atualizada depois
+faz('vg', 'vg', *TAG, *AZUL)          # etiqueta nova e o fundo azul
+for v, t in {'vc': AZUL}.items(): faz(v + '_velho', v); faz(v + '_novo', v, *t)  # instalada como está no ar e atualizada depois

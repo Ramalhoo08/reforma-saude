@@ -23,9 +23,10 @@ final class Toques: XCTestCase {
   func abreNoSafari(_ caminho: String) { XCUIDevice.shared.system.open(URL(string: "http://localhost:8000/\(caminho)")!); _ = safari.wait(for: .runningForeground, timeout: 40); sleep(6) }
   func instala(_ v: String) {
     abreNoSafari(v + "/"); sleep(3); foto("\(v)_0_safari")
-    guard toca(safari, ["MoreMenuButton", "PageMenuButton", "Page Menu", "More"], "\(v)_menu") else { return }
-    sleep(1)
-    guard toca(safari, ["Share", "ShareButton"], "\(v)_compartilhar") else { return }
+    for vez in 1...4 {
+      toca(safari, ["MoreMenuButton", "PageMenuButton", "Page Menu", "More"], "\(v)_menu"); sleep(1)
+      if toca(safari, ["Share", "ShareButton"], "\(v)_compartilhar", 5) { break } else if vez == 4 { return }
+    }
     sleep(3)
     if acha(safari, ["Add to Home Screen"]) == nil { foto("\(v)_folha"); toca(safari, ["View More", "More"], "\(v)_ver_mais"); sleep(2) }
     for _ in 0..<5 { if let e = acha(safari, ["Add to Home Screen"]), e.isHittable { break }; safari.swipeUp(); sleep(1) }
@@ -34,26 +35,46 @@ final class Toques: XCTestCase {
     guard toca(safari, ["Add"], "\(v)_confirma") else { return }
     sleep(4); foto("\(v)_2_casa")
   }
+  // Cor de um ponto da tela, para saber se o app já apareceu
+  func vermelho(_ fx: Double, _ fy: Double) -> UInt8 {
+    let img = XCUIScreen.main.screenshot().image.cgImage!, d = UnsafeMutablePointer<UInt8>.allocate(capacity: 4); defer { d.deallocate() }
+    let c = CGContext(data: d, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+    c.draw(img, in: CGRect(x: -fx * Double(img.width), y: -(1 - fy) * Double(img.height), width: Double(img.width), height: Double(img.height))); return d[0]
+  }
   func abre(_ v: String) -> Bool {
-    XCUIDevice.shared.press(.home); sleep(2)
-    for _ in 0..<4 { let i = casa.icons[v].firstMatch; if i.exists && i.isHittable { i.tap(); sleep(9); return true }; casa.swipeLeft(); sleep(1) }
+    for _ in 0..<3 {
+      XCUIDevice.shared.press(.home); sleep(2); XCUIDevice.shared.press(.home); sleep(2)
+      for _ in 0..<3 {
+        let i = casa.icons[v].firstMatch; for _ in 0..<6 { if i.exists && i.isHittable { break }; usleep(400_000) }
+        if i.exists && i.isHittable { i.tap(); sleep(4); for _ in 0..<25 { if vermelho(0.5, 0.125) < 120 { break }; sleep(1) }; sleep(4); return true }
+        casa.swipeLeft(); sleep(1)
+      }
+    }
     print("FALTA icone \(v)"); foto("falta_\(v)_icone"); arvore("falta_\(v)_icone", casa); return false
   }
   func arrasta(_ de: Double, _ ate: Double, _ vel: Double, _ segura: Double) {
     let p = { (y: Double) in self.casa.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: y)) }
     p(de).press(forDuration: 0.03, thenDragTo: p(ate), withVelocity: XCUIGestureVelocity(rawValue: vel), thenHoldForDuration: segura)
   }
+  // Pede fotos a quem está de fora: com o dedo segurando a tela, o próprio teste fica parado
+  func deFora(_ n: String, _ gesto: () -> Void) { FileManager.default.createFile(atPath: "/tmp/pede_\(n)", contents: nil); gesto() }
+  func aba(_ i: Int) { let f = casa.frame; casa.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: 16 + (f.width - 32) / 5 * (Double(i) + 0.5), dy: f.height - 54)).tap() }
   func testTudo() {
     let grupo = (ProcessInfo.processInfo.environment["GRUPO"] ?? "va").split(separator: ",").map(String.init)
     XCUIDevice.shared.appearance = .light
     grupo.forEach(instala)
-    abreNoSafari("troca"); foto("troca")
+    abreNoSafari("troca")
     for v in grupo where abre(v) {
-      foto("\(v)_3_claro")
-      arrasta(0.7, 0.35, 600, 0.3); sleep(2); foto("\(v)_4_rolado")
-      XCUIDevice.shared.appearance = .dark; sleep(3); foto("\(v)_5_escuro"); XCUIDevice.shared.appearance = .light; sleep(1)
-      for _ in 0..<5 { arrasta(0.8, 0.12, 3500, 0) }
-      sleep(3); foto("\(v)_6_fim")
+      foto("\(v)_a_repouso")
+      deFora("\(v)_b_puxando") { arrasta(0.35, 0.68, 600, 3.5) }
+      foto("\(v)_c_atualizando"); sleep(4); foto("\(v)_d_aviso"); sleep(3)
+      aba(2); sleep(3); foto("\(v)_e_geral")
+      arrasta(0.7, 0.4, 600, 0.3); sleep(2); foto("\(v)_f_rolado")
+      let web = XCUIApplication(bundleIdentifier: "com.apple.webapp"), b = web.searchFields.firstMatch
+      if b.exists { b.tap(); sleep(3); foto("\(v)_g_teclado") } else { print("FALTA busca \(v)"); arvore("falta_\(v)_busca", web) }
+      XCUIDevice.shared.press(.home); sleep(2); XCUIDevice.shared.appearance = .dark; sleep(2)
+      if abre(v) { foto("\(v)_h_escuro") }
+      XCUIDevice.shared.appearance = .light
     }
   }
 }
